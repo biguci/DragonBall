@@ -141,6 +141,16 @@ lệnh xóa đã bị automatic approval review chặn ở lượt trước. Kh�
 
 # Điểm tiếp tục
 
+CI cuối trên code commit8e26d010b9fbf1ef55cfbb835edc5b83c31d195c đã hoàn tất:
+- https://github.com/biguci/DragonBall/actions/runs/50530004802:
+  verify-managed success, bao gồm C#/MoonSharp và20 HLSL entrypoint;
+  preflight failure, build-ios skipped. Artifact17326915772 tải và kiểm digest:
+  186b8657dac85cb21b203471971e99da42304ef80c4a41dfa36061c46e3487da.
+  Report Ubuntu xác nhận scene có,0 Resources thiếu,46 managed script class thiếu.
+- https://github.com/biguci/DragonBall/actions/runs/50530007312: build tool patch mới success.
+main vàcodex/ios-offline-recovery đã nhận code/assets đầy đủ; repo public.
+Không có Unity/Xcode compilation, IPA hoặc kiểm tra iPhone. Không báo hoàn tất port.
+
 Cần tiếp tục khôi phục implementation của46 lớp, đặc biệt
 OriginalOnlyNavigation/OriginalBattle/OriginalState. Native address index, raw decompile và
 source runtime Lua/data đã sẵn. Để kiểm tra bằng Unity và build theo đường GitHub được Ele chọn,

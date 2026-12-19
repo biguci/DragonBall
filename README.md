@@ -103,6 +103,10 @@ License cần được Unity cấp qua tài khoản và phương thức kích ho
 đăng nhập GitHub không tự tạo license Unity.
 Unity Personal kích hoạt bằng đăng nhập Hub theo [hướng dẫn Unity](https://docs.unity.com/en-us/hub/manage-license).
 
+[Lượt kiểm tra code đầy đủ mới nhất](https://github.com/biguci/DragonBall/actions/runs/50530004802):
+Windows C#/HLSL đạt; Ubuntu xác nhận 0 Resources thiếu và 46 lớp còn thiếu, nên macOS bị skip.
+[Biên dịch công cụ khôi phục C#](https://github.com/biguci/DragonBall/actions/runs/50530007312) đạt.
+
 Artifact IPA, khi build thật thành công, mang tên `DragonBall-offline-unsigned.ipa`;
 cần ký trước khi cài lên iPhone. Chưa có artifact này trong repo hoặc trên máy.
 

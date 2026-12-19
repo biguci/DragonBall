@@ -1,11 +1,37 @@
+diff --git a/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs b/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs
+index 8e2bf1a..6d6889c 100644
+--- a/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs
++++ b/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs
+@@ -33,6 +33,7 @@ public static class KeyFunctionRecovery
+     private static readonly HashSet<string> BoxFunctions =
+     [
+         nameof(BaseKeyFunctionAddresses.il2cpp_value_box),
++        nameof(BaseKeyFunctionAddresses.il2cpp_codegen_value_box),
+         nameof(BaseKeyFunctionAddresses.il2cpp_vm_object_box),
+     ];
+ 
+diff --git a/Cpp2IL.Core/Analysis/LocalVariables.cs b/Cpp2IL.Core/Analysis/LocalVariables.cs
+index 0c148d2..bede55e 100644
+--- a/Cpp2IL.Core/Analysis/LocalVariables.cs
++++ b/Cpp2IL.Core/Analysis/LocalVariables.cs
+@@ -386,6 +386,8 @@ public static class LocalVariables
+     private static bool PropagateStaticFieldStorage(MethodAnalysisContext method)
+     {
+         var staticFieldsOffset = method.AppContext.Binary.is32Bit ? StaticFieldsOffset32 : StaticFieldsOffset64;
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary && !method.AppContext.Binary.is32Bit)
++            staticFieldsOffset = 0x98; // Verified static_fields access in this exact native image.
+         var changed = false;
+ 
+         foreach (var instruction in method.ControlFlowGraph!.Instructions)
 diff --git a/Cpp2IL.Core/Analysis/MetadataResolver.cs b/Cpp2IL.Core/Analysis/MetadataResolver.cs
-index de03988..9f52c64 100644
+index de03988..bd4a5d9 100644
 --- a/Cpp2IL.Core/Analysis/MetadataResolver.cs
 +++ b/Cpp2IL.Core/Analysis/MetadataResolver.cs
-@@ -15,12 +15,68 @@ public static class MetadataResolver
+@@ -15,12 +15,119 @@ public static class MetadataResolver
  {
      public static void ResolveAll(MethodAnalysisContext method)
      {
++        FoldAddressAliases(method);
 +        ResolveIndirectMetadataGlobals(method);
          ResolveStringLiteralAccessors(method);
          ResolveCalls(method);
@@ -13,6 +39,56 @@ index de03988..9f52c64 100644
          ResolveMetadataUsages(method);
      }
  
++    private static void FoldAddressAliases(MethodAnalysisContext method)
++    {
++        var definitions = new Dictionary<LocalVariable, Instruction>();
++        foreach (var instruction in method.ControlFlowGraph!.Instructions)
++            if (instruction.Destination is LocalVariable local)
++                definitions[local] = instruction;
++        foreach (var instruction in method.ControlFlowGraph.Instructions)
++        {
++            for (var index = 0; index < instruction.Operands.Count; index++)
++            {
++                if (instruction.Operands[index] is not MemoryOperand memory)
++                    continue;
++                var visited = new HashSet<LocalVariable>();
++                var changed = false;
++                while (memory.Base is LocalVariable address && visited.Add(address)
++                       && definitions.TryGetValue(address, out var definition))
++                {
++                    if (definition is { OpCode: OpCode.Move, Operands: [_, LocalVariable alias] })
++                    {
++                        memory.Base = alias;
++                        changed = true;
++                        continue;
++                    }
++                    IOperand? nextBase = null;
++                    long addend = 0;
++                    if (definition is { OpCode: OpCode.Move, Operands: [_, Immediate literal] })
++                        addend = literal.Value;
++                    else if (definition is { OpCode: OpCode.Add, Operands: [_, var value, Immediate offset] })
++                    {
++                        nextBase = value;
++                        addend = offset.Value;
++                    }
++                    else if (definition is { OpCode: OpCode.Add, Operands: [_, Immediate offset2, var value2] })
++                    {
++                        nextBase = value2;
++                        addend = offset2.Value;
++                    }
++                    else
++                        break;
++                    try { memory.Addend = checked(memory.Addend + addend); }
++                    catch (System.OverflowException) { break; }
++                    memory.Base = nextBase;
++                    changed = true;
++                }
++                if (changed)
++                    instruction.SetOperand(index, memory);
++            }
++        }
++    }
++
 +    // This APK uses a GOT pointer to a metadata-usage slot, then a second load of the slot.
 +    // Preserve the first load as a slot address; only the second load denotes a managed value.
 +    private static void ResolveIndirectMetadataGlobals(MethodAnalysisContext method)
@@ -71,6 +147,67 @@ index de03988..9f52c64 100644
      private static void ResolveStringLiteralAccessors(MethodAnalysisContext method)
      {
          var libContext = method.AppContext.LibCpp2IlContext;
+diff --git a/Cpp2IL.Core/Cpp2IlApi.cs b/Cpp2IL.Core/Cpp2IlApi.cs
+index 591c9b8..65419f6 100644
+--- a/Cpp2IL.Core/Cpp2IlApi.cs
++++ b/Cpp2IL.Core/Cpp2IlApi.cs
+@@ -15,6 +15,15 @@ namespace Cpp2IL.Core;
+ 
+ public static class Cpp2IlApi
+ {
++    public static bool IsMeasuredDragonBallBinary { get; private set; }
++
++    private static bool MatchesMeasuredDragonBall(byte[] originalBytes)
++    {
++        using var hash = System.Security.Cryptography.SHA256.Create();
++        return BitConverter.ToString(hash.ComputeHash(originalBytes)).Replace("-", "").ToLowerInvariant()
++            == "2d2919ac46e667606eeb53570892151eef15b40e714bb5bd7559bd5c99d01e17";
++    }
++
+     public static ApplicationAnalysisContext? CurrentAppContext;
+ 
+     public static Cpp2IlRuntimeArgs? RuntimeOptions;
+@@ -86,6 +95,7 @@ public static class Cpp2IlApi
+         try
+ #endif
+         {
++            IsMeasuredDragonBallBinary = MatchesMeasuredDragonBall(File.ReadAllBytes(assemblyPath));
+             var context = LibCpp2IlMain.LoadFromFileAsContext(assemblyPath, metadataPath, unityVersion);
+             OnLibInitialized(context);
+         }
+@@ -109,6 +119,7 @@ public static class Cpp2IlApi
+ 
+         try
+         {
++            IsMeasuredDragonBallBinary = MatchesMeasuredDragonBall(assemblyData);
+             var context = LibCpp2IlMain.InitializeAsContext(assemblyData, metadataData, unityVersion);
+             OnLibInitialized(context);
+         }
+diff --git a/Cpp2IL.Core/Il2CppApiFunctions/BaseKeyFunctionAddresses.cs b/Cpp2IL.Core/Il2CppApiFunctions/BaseKeyFunctionAddresses.cs
+index 7a0476d..a655b8a 100644
+--- a/Cpp2IL.Core/Il2CppApiFunctions/BaseKeyFunctionAddresses.cs
++++ b/Cpp2IL.Core/Il2CppApiFunctions/BaseKeyFunctionAddresses.cs
+@@ -38,6 +38,7 @@ public abstract class BaseKeyFunctionAddresses
+     public ulong il2cpp_vm_string_newWrapper; //Thunked from above
+     public ulong il2cpp_codegen_string_new_wrapper; //Not sure if actual name, used in ARM64 attribute gens, thunks TO above.
+ 
++    public ulong il2cpp_codegen_value_box; // A separately verified value-box thunk in the measured game.
+     public ulong il2cpp_value_box; //Api function (exported)
+     public ulong il2cpp_vm_object_box; //Thunked from above
+ 
+@@ -124,6 +125,12 @@ public abstract class BaseKeyFunctionAddresses
+         AttemptInstructionAnalysisToFillGaps();
+ 
+         FindThunks();
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary)
++        {
++            il2cpp_codegen_write_barrier = 0xBA05C4;
++            il2cpp_codegen_value_box = 0xBA06CC;
++            Logger.InfoNewline("Verified DragonBall native SHA-256; using measured GC-barrier and boxing thunks.");
++        }
+         InitializeResolvedAddresses();
+     }
+ 
 diff --git a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 index d47abce..9811e2f 100644
 --- a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs

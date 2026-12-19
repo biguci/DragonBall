@@ -1,0 +1,146 @@
+
+jiemian_wukong.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt01
+  rotate: false
+  xy: 682, 226
+  size: 97, 71
+  orig: 97, 71
+  offset: 0, 0
+  index: -1
+belt02
+  rotate: false
+  xy: 2, 38
+  size: 100, 31
+  orig: 100, 31
+  offset: 0, 0
+  index: -1
+cloud_body
+  rotate: false
+  xy: 2, 192
+  size: 395, 317
+  orig: 395, 317
+  offset: 0, 0
+  index: -1
+cloud_tail
+  rotate: false
+  xy: 399, 233
+  size: 281, 276
+  orig: 281, 276
+  offset: 0, 0
+  index: -1
+down_body
+  rotate: false
+  xy: 682, 299
+  size: 150, 81
+  orig: 150, 81
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 399, 182
+  size: 81, 49
+  orig: 81, 49
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: true
+  xy: 104, 40
+  size: 29, 56
+  orig: 29, 56
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 549, 194
+  size: 37, 54
+  orig: 37, 54
+  offset: 0, 0
+  index: -1
+hair03
+  rotate: false
+  xy: 2, 71
+  size: 169, 119
+  orig: 169, 119
+  offset: 0, 0
+  index: -1
+hair04
+  rotate: true
+  xy: 300, 87
+  size: 103, 95
+  orig: 103, 95
+  offset: 0, 0
+  index: -1
+hair05
+  rotate: false
+  xy: 781, 220
+  size: 69, 77
+  orig: 69, 77
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 173, 71
+  size: 119, 125
+  orig: 119, 125
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 482, 193
+  size: 65, 38
+  orig: 65, 38
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 2
+  size: 67, 34
+  orig: 67, 34
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 397, 71
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 397, 127
+  size: 58, 53
+  orig: 58, 53
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 956, 425
+  size: 84, 66
+  orig: 84, 66
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 605, 186
+  size: 52, 45
+  orig: 52, 45
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 842, 413
+  size: 112, 96
+  orig: 112, 96
+  offset: 0, 0
+  index: -1
+up_body
+  rotate: false
+  xy: 682, 382
+  size: 158, 127
+  orig: 158, 127
+  offset: 0, 0
+  index: -1

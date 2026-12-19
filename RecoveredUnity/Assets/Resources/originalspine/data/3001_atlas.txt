@@ -1,0 +1,55 @@
+
+3001.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B1
+  rotate: false
+  xy: 2, 80
+  size: 148, 172
+  orig: 148, 172
+  offset: 0, 0
+  index: -1
+B2
+  rotate: false
+  xy: 152, 219
+  size: 87, 33
+  orig: 87, 33
+  offset: 0, 0
+  index: -1
+B3
+  rotate: true
+  xy: 101, 13
+  size: 65, 32
+  orig: 65, 32
+  offset: 0, 0
+  index: -1
+B4
+  rotate: false
+  xy: 152, 149
+  size: 42, 28
+  orig: 42, 28
+  offset: 0, 0
+  index: -1
+B5
+  rotate: false
+  xy: 2, 12
+  size: 97, 66
+  orig: 97, 66
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 2, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 152, 179
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

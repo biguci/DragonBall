@@ -1,0 +1,167 @@
+
+2007.png
+size: 256,128
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+body
+  rotate: false
+  xy: 2, 68
+  size: 100, 58
+  orig: 100, 58
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 175, 22
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: false
+  xy: 225, 78
+  size: 29, 9
+  orig: 29, 9
+  offset: 0, 0
+  index: -1
+face_happy
+  rotate: false
+  xy: 151, 63
+  size: 27, 23
+  orig: 27, 23
+  offset: 0, 0
+  index: -1
+face_hurt
+  rotate: false
+  xy: 104, 58
+  size: 45, 28
+  orig: 45, 28
+  offset: 0, 0
+  index: -1
+face_normal
+  rotate: false
+  xy: 180, 52
+  size: 33, 16
+  orig: 33, 16
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 10
+  size: 56, 98
+  orig: 56, 98
+  offset: 0, 0
+  index: -1
+head02
+  rotate: false
+  xy: 102, 32
+  size: 42, 24
+  orig: 42, 24
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 157, 10
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 215, 52
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 124, 9
+  size: 21, 31
+  orig: 21, 31
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 146, 32
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+left_leg02
+  rotate: false
+  xy: 234, 63
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 185, 31
+  size: 19, 20
+  orig: 19, 20
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 182, 70
+  size: 41, 20
+  orig: 41, 20
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 229, 89
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 166, 32
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 182, 92
+  size: 34, 45
+  orig: 34, 45
+  offset: 0, 0
+  index: -1
+right_hand02
+  rotate: false
+  xy: 102, 2
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 207, 36
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+right_leg02
+  rotate: false
+  xy: 234, 47
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 229, 109
+  size: 17, 25
+  orig: 17, 25
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 104, 88
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+1008c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_down
+  rotate: true
+  xy: 472, 460
+  size: 202, 81
+  orig: 202, 81
+  offset: 0, 0
+  index: -1
+back_up
+  rotate: false
+  xy: 159, 664
+  size: 355, 285
+  orig: 355, 285
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 516, 667
+  size: 324, 282
+  orig: 324, 282
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 159, 422
+  size: 240, 311
+  orig: 240, 311
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 712, 514
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 2, 2
+  size: 100, 219
+  orig: 100, 219
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 2, 223
+  size: 188, 132
+  orig: 188, 132
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 555, 514
+  size: 155, 151
+  orig: 155, 151
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 839, 519
+  size: 124, 155
+  orig: 124, 155
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 2, 413
+  size: 155, 536
+  orig: 155, 536
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 842, 645
+  size: 174, 113
+  orig: 174, 113
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 842, 760
+  size: 156, 189
+  orig: 156, 189
+  offset: 0, 0
+  index: -1

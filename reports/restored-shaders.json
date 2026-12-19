@@ -1,0 +1,39 @@
+[
+  {
+    "path": "RecoveredUnity/Assets/Resources/originalshaders/llnt_uiadditive.shader",
+    "sha256": "f1624257c49f540744ef22dc7a11ed091a0d08a3c4451ee38cd895a34c907073",
+    "evidence": [
+      "reports/native-shaders/llnt_uiadditive.gles0.txt",
+      "reports/native-shaders/llnt_uiadditive.gles1.txt",
+      "reports/native-shaders/llnt_uiadditive.shader.txt"
+    ],
+    "unity_compiled": false,
+    "device_verified": false
+  },
+  {
+    "path": "RecoveredUnity/Assets/Resources/originalshaders/llnt_uinative141.shader",
+    "sha256": "668070a7fc5010a8aa1e8eb2f866e764ec1cfe10a929f19db13ac6443c8e215a",
+    "evidence": [
+      "reports/native-shaders/llnt_uinative141.gles0.txt",
+      "reports/native-shaders/llnt_uinative141.gles1.txt",
+      "reports/native-shaders/llnt_uinative141.gles2.txt",
+      "reports/native-shaders/llnt_uinative141.gles3.txt",
+      "reports/native-shaders/llnt_uinative141.shader.txt"
+    ],
+    "unity_compiled": false,
+    "device_verified": false
+  },
+  {
+    "path": "RecoveredUnity/Assets/Resources/originalshaders/llnt_uisequence15.shader",
+    "sha256": "e74a258aa747695a1cb834c6258d9b072aed41193f3a11348439791bf887eb54",
+    "evidence": [
+      "reports/native-shaders/llnt_uisequence15.gles0.txt",
+      "reports/native-shaders/llnt_uisequence15.gles1.txt",
+      "reports/native-shaders/llnt_uisequence15.gles2.txt",
+      "reports/native-shaders/llnt_uisequence15.gles3.txt",
+      "reports/native-shaders/llnt_uisequence15.shader.txt"
+    ],
+    "unity_compiled": false,
+    "device_verified": false
+  }
+]

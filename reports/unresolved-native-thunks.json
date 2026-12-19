@@ -1,0 +1,1549 @@
+[
+  {
+    "rva": "0xa8fc40",
+    "file_offset": "0xa8bc40",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FC40: str x30, [sp, #-0x10]!",
+      "A8FC44: bl #0x1cc8330",
+      "A8FC48: bl #0x1cc8350",
+      "A8FC4C: stp x30, x19, [sp, #-0x10]!",
+      "A8FC50: mov x19, x0"
+    ]
+  },
+  {
+    "rva": "0xa8fc4c",
+    "file_offset": "0xa8bc4c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FC4C: stp x30, x19, [sp, #-0x10]!",
+      "A8FC50: mov x19, x0",
+      "A8FC54: ldr x0, [x0]",
+      "A8FC58: mov x1, xzr",
+      "A8FC5C: bl #0x1261abc"
+    ]
+  },
+  {
+    "rva": "0xa8fc80",
+    "file_offset": "0xa8bc80",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FC80: stp x30, x19, [sp, #-0x10]!",
+      "A8FC84: mov x19, x0",
+      "A8FC88: ldr x0, [x0]",
+      "A8FC8C: mov x1, xzr",
+      "A8FC90: bl #0x12822b8"
+    ]
+  },
+  {
+    "rva": "0xa8fcb4",
+    "file_offset": "0xa8bcb4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FCB4: ldr w8, [x0, #0x18]",
+      "A8FCB8: cmp w1, w8",
+      "A8FCBC: b.hs #0xa8fcd0",
+      "A8FCC0: add x0, x0, x1, lsl #3",
+      "A8FCC4: mov x1, x2"
+    ]
+  },
+  {
+    "rva": "0xa8fcd8",
+    "file_offset": "0xa8bcd8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FCD8: str x30, [sp, #-0x10]!",
+      "A8FCDC: ldr w9, [x0, #0x1c]",
+      "A8FCE0: ldr x8, [x0, #0x10]",
+      "A8FCE4: add w9, w9, #1",
+      "A8FCE8: str w9, [x0, #0x1c]"
+    ]
+  },
+  {
+    "rva": "0xa8fd3c",
+    "file_offset": "0xa8bd3c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FD3C: stp x30, x21, [sp, #-0x20]!",
+      "A8FD40: stp x20, x19, [sp, #0x10]",
+      "A8FD44: adrp x21, #0x1dc3000",
+      "A8FD48: mov x19, x0",
+      "A8FD4C: ldr x21, [x21, #0xc50]"
+    ]
+  },
+  {
+    "rva": "0xa8fdf0",
+    "file_offset": "0xa8bdf0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FDF0: str x30, [sp, #-0x10]!",
+      "A8FDF4: cbz x1, #0xa8fe10",
+      "A8FDF8: ldr x8, [x0]",
+      "A8FDFC: mov x0, x1",
+      "A8FE00: ldr x8, [x8, #0x40]"
+    ]
+  },
+  {
+    "rva": "0xa8fe58",
+    "file_offset": "0xa8be58",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FE58: stp x30, x19, [sp, #-0x10]!",
+      "A8FE5C: mov x19, x0",
+      "A8FE60: ldr x0, [x0]",
+      "A8FE64: mov x1, xzr",
+      "A8FE68: bl #0x1282658"
+    ]
+  },
+  {
+    "rva": "0xa8fe8c",
+    "file_offset": "0xa8be8c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FE8C: stp x30, x19, [sp, #-0x10]!",
+      "A8FE90: mov x19, x0",
+      "A8FE94: ldr x0, [x0]",
+      "A8FE98: mov x1, xzr",
+      "A8FE9C: bl #0x1281b44"
+    ]
+  },
+  {
+    "rva": "0xa8fec0",
+    "file_offset": "0xa8bec0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FEC0: stp x30, x19, [sp, #-0x10]!",
+      "A8FEC4: mov x19, x0",
+      "A8FEC8: ldr x0, [x0]",
+      "A8FECC: mov x1, xzr",
+      "A8FED0: bl #0x12610f4"
+    ]
+  },
+  {
+    "rva": "0xa8fef4",
+    "file_offset": "0xa8bef4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FEF4: str x30, [sp, #-0x10]!",
+      "A8FEF8: ldr x8, [x0]",
+      "A8FEFC: ldr x8, [x8]",
+      "A8FF00: strb wzr, [x8, #0x190]",
+      "A8FF04: ldr x8, [x0, #8]"
+    ]
+  },
+  {
+    "rva": "0xa8ff28",
+    "file_offset": "0xa8bf28",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A8FF28: sub sp, sp, #0x20",
+      "A8FF2C: str d8, [sp, #0x10]",
+      "A8FF30: str x30, [sp, #0x18]",
+      "A8FF34: add x0, sp, #8",
+      "A8FF38: fmov d8, d0"
+    ]
+  },
+  {
+    "rva": "0xa9027c",
+    "file_offset": "0xa8c27c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A9027C: str x30, [sp, #-0x10]!",
+      "A90280: ldr x8, [x0]",
+      "A90284: ldr x8, [x8]",
+      "A90288: cbz x8, #0xa902b0",
+      "A9028C: ldr x9, [x0, #8]"
+    ]
+  },
+  {
+    "rva": "0xa902c0",
+    "file_offset": "0xa8c2c0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A902C0: str x30, [sp, #-0x10]!",
+      "A902C4: ldr x8, [x0]",
+      "A902C8: ldr x8, [x8]",
+      "A902CC: strb wzr, [x8, #0x3dc]",
+      "A902D0: ldr x8, [x0, #8]"
+    ]
+  },
+  {
+    "rva": "0xa902f4",
+    "file_offset": "0xa8c2f4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A902F4: str x30, [sp, #-0x10]!",
+      "A902F8: ldr x8, [x0]",
+      "A902FC: ldr x8, [x8]",
+      "A90300: cbz x8, #0xa90328",
+      "A90304: ldr x9, [x0, #8]"
+    ]
+  },
+  {
+    "rva": "0xa90338",
+    "file_offset": "0xa8c338",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A90338: ldp w2, w8, [x0, #0x18]",
+      "A9033C: add w8, w8, #1",
+      "A90340: cmp w2, #1",
+      "A90344: stp wzr, w8, [x0, #0x18]",
+      "A90348: b.lt #0xa9035c"
+    ]
+  },
+  {
+    "rva": "0xa90360",
+    "file_offset": "0xa8c360",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A90360: str x30, [sp, #-0x20]!",
+      "A90364: stp x20, x19, [sp, #0x10]",
+      "A90368: ldr x8, [x0]",
+      "A9036C: mov x19, x0",
+      "A90370: ldr x20, [x8]"
+    ]
+  },
+  {
+    "rva": "0xa90430",
+    "file_offset": "0xa8c430",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "A90430: str x30, [sp, #-0x10]!",
+      "A90434: ldr x8, [x0]",
+      "A90438: ldr x8, [x8]",
+      "A9043C: ldr w9, [x8, #0x240]",
+      "A90440: sub w9, w9, #1"
+    ]
+  },
+  {
+    "rva": "0xba0624",
+    "file_offset": "0xb9c624",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BA0624: b #0xbfb35c",
+      "BA0628: ldr w0, [x0, #0x10c]",
+      "BA062C: b #0xbd46d8",
+      "BA0630: b #0xbad520",
+      "BA0634: mov w1, w1"
+    ]
+  },
+  {
+    "rva": "0xba063c",
+    "file_offset": "0xb9c63c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BA063C: mov x2, xzr",
+      "BA0640: b #0xbf4600",
+      "BA0644: b #0xbfb584",
+      "BA0648: b #0xbfb418",
+      "BA064C: str x30, [sp, #-0x10]!"
+    ]
+  },
+  {
+    "rva": "0xba06c8",
+    "file_offset": "0xb9c6c8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BA06C8: b #0xbf54d0",
+      "BA06CC: b #0xbf4a5c",
+      "BA06D0: b #0xbf571c",
+      "BA06D4: stp x30, x21, [sp, #-0x20]!",
+      "BA06D8: stp x20, x19, [sp, #0x10]"
+    ]
+  },
+  {
+    "rva": "0xba0a34",
+    "file_offset": "0xb9ca34",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BA0A34: b #0xbebe14",
+      "BA0A38: b #0xbebeb0",
+      "BA0A3C: sub sp, sp, #0x50",
+      "BA0A40: stp x30, x21, [sp, #0x30]",
+      "BA0A44: stp x20, x19, [sp, #0x40]"
+    ]
+  },
+  {
+    "rva": "0xba0c68",
+    "file_offset": "0xb9cc68",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BA0C68: b #0xbee200",
+      "BA0C6C: mov w1, #1",
+      "BA0C70: b #0xbed14c",
+      "BA0C74: b #0xbdd0d4",
+      "BA0C78: b #0xbac434"
+    ]
+  },
+  {
+    "rva": "0xbce9f0",
+    "file_offset": "0xbca9f0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BCE9F0: str x30, [sp, #-0x10]!",
+      "BCE9F4: bl #0xbd3614",
+      "BCE9F8: ldrb w8, [x0, #0x10]",
+      "BCE9FC: cbz w8, #0xbcea0c",
+      "BCEA00: ldr x0, [x0]"
+    ]
+  },
+  {
+    "rva": "0xbd02b8",
+    "file_offset": "0xbcc2b8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "BD02B8: stp x30, x23, [sp, #-0x30]!",
+      "BD02BC: stp x22, x21, [sp, #0x10]",
+      "BD02C0: stp x20, x19, [sp, #0x20]",
+      "BD02C4: ldr x21, [x0]",
+      "BD02C8: mov x22, x0"
+    ]
+  },
+  {
+    "rva": "0xc7feec",
+    "file_offset": "0xc7beec",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "C7FEEC: paciasp ",
+      "C7FEF0: stp x29, x30, [sp, #-0x20]!",
+      "C7FEF4: stp x28, x19, [sp, #0x10]",
+      "C7FEF8: mov x29, sp",
+      "C7FEFC: sub sp, sp, #0x480"
+    ]
+  },
+  {
+    "rva": "0xce4f48",
+    "file_offset": "0xce0f48",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "CE4F48: stp x19, x30, [sp, #-0x20]!",
+      "CE4F4C: str x22, [sp, #0x10]",
+      "CE4F50: bl #0xe82228",
+      "CE4F54: ldr w8, [x21, #0x10]",
+      "CE4F58: mov w9, #0x24b9"
+    ]
+  },
+  {
+    "rva": "0xce4fe8",
+    "file_offset": "0xce0fe8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "CE4FE8: ldr w8, [x21, #0x10]",
+      "CE4FEC: mov w9, #0x24b9",
+      "CE4FF0: sub w8, w8, w9",
+      "CE4FF4: cmp w8, #0xa",
+      "CE4FF8: b.hi #0xce5004"
+    ]
+  },
+  {
+    "rva": "0xdec588",
+    "file_offset": "0xde8588",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "DEC588: str x30, [sp, #-0x10]!",
+      "DEC58C: ldr w9, [x0, #0x1c]",
+      "DEC590: ldr x8, [x0, #0x10]",
+      "DEC594: add w9, w9, #1",
+      "DEC598: str w9, [x0, #0x1c]"
+    ]
+  },
+  {
+    "rva": "0xdec5ec",
+    "file_offset": "0xde85ec",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "DEC5EC: sub sp, sp, #0x30",
+      "DEC5F0: stp d9, d8, [sp, #0x10]",
+      "DEC5F4: stp x30, x19, [sp, #0x20]",
+      "DEC5F8: fmov s9, s0",
+      "DEC5FC: adrp x19, #0x1f10000"
+    ]
+  },
+  {
+    "rva": "0xe47f98",
+    "file_offset": "0xe43f98",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "E47F98: stp d11, d10, [sp, #-0x30]!",
+      "E47F9C: stp d9, d8, [sp, #0x10]",
+      "E47FA0: str x30, [sp, #0x20]",
+      "E47FA4: fmov s8, s3",
+      "E47FA8: fmov s9, s2"
+    ]
+  },
+  {
+    "rva": "0xe9a700",
+    "file_offset": "0xe96700",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "E9A700: ldr w8, [x0, #0x10]",
+      "E9A704: mov w9, #0x24b9",
+      "E9A708: sub w8, w8, w9",
+      "E9A70C: cmp w8, #0xa",
+      "E9A710: b.ls #0xe9a718"
+    ]
+  },
+  {
+    "rva": "0xe9a730",
+    "file_offset": "0xe96730",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "E9A730: mov w8, w21",
+      "E9A734: b #0xe9a73c",
+      "E9A738: mov w8, w26",
+      "E9A73C: mov w9, #0x24b9",
+      "E9A740: sub w8, w8, w9"
+    ]
+  },
+  {
+    "rva": "0xe9a738",
+    "file_offset": "0xe96738",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "E9A738: mov w8, w26",
+      "E9A73C: mov w9, #0x24b9",
+      "E9A740: sub w8, w8, w9",
+      "E9A744: cmp w8, #0xa",
+      "E9A748: b.ls #0xe9a750"
+    ]
+  },
+  {
+    "rva": "0xeccec4",
+    "file_offset": "0xec8ec4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "ECCEC4: stp x30, x21, [sp, #-0x20]!",
+      "ECCEC8: stp x20, x19, [sp, #0x10]",
+      "ECCECC: ldr x8, [x2, #0x38]",
+      "ECCED0: mov x19, x2",
+      "ECCED4: mov w20, w1"
+    ]
+  },
+  {
+    "rva": "0xf3a0bc",
+    "file_offset": "0xf360bc",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "F3A0BC: sub sp, sp, #0x30",
+      "F3A0C0: str x30, [sp, #0x10]",
+      "F3A0C4: stp x20, x19, [sp, #0x20]",
+      "F3A0C8: ldr x8, [x1, #0x38]",
+      "F3A0CC: mov x19, x0"
+    ]
+  },
+  {
+    "rva": "0xf614f8",
+    "file_offset": "0xf5d4f8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "F614F8: sub sp, sp, #0x30",
+      "F614FC: str x30, [sp, #0x10]",
+      "F61500: stp x20, x19, [sp, #0x20]",
+      "F61504: ldr x8, [x1, #0x38]",
+      "F61508: mov x19, x0"
+    ]
+  },
+  {
+    "rva": "0x11504c0",
+    "file_offset": "0x114c4c0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "11504C0: mov x1, xzr",
+      "11504C4: b #0x18c31cc",
+      "11504C8: stp x30, x21, [sp, #-0x20]!",
+      "11504CC: stp x20, x19, [sp, #0x10]",
+      "11504D0: mov x21, x2"
+    ]
+  },
+  {
+    "rva": "0x11508b8",
+    "file_offset": "0x114c8b8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "11508B8: mov x1, xzr",
+      "11508BC: b #0x18c31cc",
+      "11508C0: stp x30, x21, [sp, #-0x20]!",
+      "11508C4: stp x20, x19, [sp, #0x10]",
+      "11508C8: mov x21, x2"
+    ]
+  },
+  {
+    "rva": "0x11eb228",
+    "file_offset": "0x11e7228",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "11EB228: ldr w8, [x0, #0x20]",
+      "11EB22C: ldr w9, [x0, #0x28]",
+      "11EB230: sub w0, w8, w9",
+      "11EB234: ret ",
+      "11EB238: stp x30, x21, [sp, #-0x20]!"
+    ]
+  },
+  {
+    "rva": "0x11ebcbc",
+    "file_offset": "0x11e7cbc",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "11EBCBC: str x30, [sp, #-0x20]!",
+      "11EBCC0: stp x20, x19, [sp, #0x10]",
+      "11EBCC4: ldr w20, [x0, #0x20]",
+      "11EBCC8: mov x19, x0",
+      "11EBCCC: cmp w20, #1"
+    ]
+  },
+  {
+    "rva": "0x12610f4",
+    "file_offset": "0x125d0f4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "12610F4: ret ",
+      "12610F8: str x30, [sp, #-0x40]!",
+      "12610FC: stp x24, x23, [sp, #0x10]",
+      "1261100: stp x22, x21, [sp, #0x20]",
+      "1261104: stp x20, x19, [sp, #0x30]"
+    ]
+  },
+  {
+    "rva": "0x1261abc",
+    "file_offset": "0x125dabc",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1261ABC: ret ",
+      "1261AC0: str x30, [sp, #-0x30]!",
+      "1261AC4: stp x22, x21, [sp, #0x10]",
+      "1261AC8: stp x20, x19, [sp, #0x20]",
+      "1261ACC: ldr x8, [x1, #0x38]"
+    ]
+  },
+  {
+    "rva": "0x1281b44",
+    "file_offset": "0x127db44",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1281B44: ret ",
+      "1281B48: stp x29, x30, [sp, #-0x60]!",
+      "1281B4C: stp x28, x27, [sp, #0x10]",
+      "1281B50: stp x26, x25, [sp, #0x20]",
+      "1281B54: stp x24, x23, [sp, #0x30]"
+    ]
+  },
+  {
+    "rva": "0x12822b8",
+    "file_offset": "0x127e2b8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "12822B8: ret ",
+      "12822BC: str x30, [sp, #-0x40]!",
+      "12822C0: stp x24, x23, [sp, #0x10]",
+      "12822C4: stp x22, x21, [sp, #0x20]",
+      "12822C8: stp x20, x19, [sp, #0x30]"
+    ]
+  },
+  {
+    "rva": "0x1282658",
+    "file_offset": "0x127e658",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1282658: ret ",
+      "128265C: str x30, [sp, #-0x40]!",
+      "1282660: stp x24, x23, [sp, #0x10]",
+      "1282664: stp x22, x21, [sp, #0x20]",
+      "1282668: stp x20, x19, [sp, #0x30]"
+    ]
+  },
+  {
+    "rva": "0x133bfac",
+    "file_offset": "0x1337fac",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "133BFAC: stp x30, x19, [sp, #-0x10]!",
+      "133BFB0: ldr w2, [x0, #0x24]",
+      "133BFB4: mov x19, x0",
+      "133BFB8: cmp w2, #1",
+      "133BFBC: b.lt #0x133bff4"
+    ]
+  },
+  {
+    "rva": "0x1cc817c",
+    "file_offset": "0x1cc417c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CC817C: ldr x19, [x19, #0x968]",
+      "1CC8180: b #0xd9a014",
+      "1CC8184: ldr x8, [x8, #0x268]",
+      "1CC8188: b #0xe85014",
+      "1CC818C: ldr x25, [x25, #0x390]"
+    ]
+  },
+  {
+    "rva": "0x1cc8214",
+    "file_offset": "0x1cc4214",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CC8214: ldr x22, [x22, #0xce0]",
+      "1CC8218: b #0xc9400c",
+      "1CC821C: ldr x8, [x8, #0x688]",
+      "1CC8220: b #0x102e00c",
+      "1CC8224: ldr x10, [x10, #0x530]"
+    ]
+  },
+  {
+    "rva": "0x1cc8330",
+    "file_offset": "0x1cc4330",
+    "mapped": true,
+    "verified_plt_import": "__cxa_begin_catch",
+    "instructions": [
+      "1CC8330: adrp x16, #0x1dfc000",
+      "1CC8334: ldr x17, [x16, #0xdd8]",
+      "1CC8338: add x16, x16, #0xdd8",
+      "1CC833C: br x17",
+      "1CC8340: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc8340",
+    "file_offset": "0x1cc4340",
+    "mapped": true,
+    "verified_plt_import": "__cxa_end_catch",
+    "instructions": [
+      "1CC8340: adrp x16, #0x1dfc000",
+      "1CC8344: ldr x17, [x16, #0xde0]",
+      "1CC8348: add x16, x16, #0xde0",
+      "1CC834C: br x17",
+      "1CC8350: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc8360",
+    "file_offset": "0x1cc4360",
+    "mapped": true,
+    "verified_plt_import": "modf",
+    "instructions": [
+      "1CC8360: adrp x16, #0x1dfc000",
+      "1CC8364: ldr x17, [x16, #0xdf0]",
+      "1CC8368: add x16, x16, #0xdf0",
+      "1CC836C: br x17",
+      "1CC8370: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc8370",
+    "file_offset": "0x1cc4370",
+    "mapped": true,
+    "verified_plt_import": "__cxa_allocate_exception",
+    "instructions": [
+      "1CC8370: adrp x16, #0x1dfc000",
+      "1CC8374: ldr x17, [x16, #0xdf8]",
+      "1CC8378: add x16, x16, #0xdf8",
+      "1CC837C: br x17",
+      "1CC8380: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc8380",
+    "file_offset": "0x1cc4380",
+    "mapped": true,
+    "verified_plt_import": "__cxa_throw",
+    "instructions": [
+      "1CC8380: adrp x16, #0x1dfc000",
+      "1CC8384: ldr x17, [x16, #0xe00]",
+      "1CC8388: add x16, x16, #0xe00",
+      "1CC838C: br x17",
+      "1CC8390: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc8390",
+    "file_offset": "0x1cc4390",
+    "mapped": true,
+    "verified_plt_import": "powf",
+    "instructions": [
+      "1CC8390: adrp x16, #0x1dfc000",
+      "1CC8394: ldr x17, [x16, #0xe08]",
+      "1CC8398: add x16, x16, #0xe08",
+      "1CC839C: br x17",
+      "1CC83A0: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc83a0",
+    "file_offset": "0x1cc43a0",
+    "mapped": true,
+    "verified_plt_import": "sinf",
+    "instructions": [
+      "1CC83A0: adrp x16, #0x1dfc000",
+      "1CC83A4: ldr x17, [x16, #0xe10]",
+      "1CC83A8: add x16, x16, #0xe10",
+      "1CC83AC: br x17",
+      "1CC83B0: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc83b0",
+    "file_offset": "0x1cc43b0",
+    "mapped": true,
+    "verified_plt_import": "atan2f",
+    "instructions": [
+      "1CC83B0: adrp x16, #0x1dfc000",
+      "1CC83B4: ldr x17, [x16, #0xe18]",
+      "1CC83B8: add x16, x16, #0xe18",
+      "1CC83BC: br x17",
+      "1CC83C0: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc83c0",
+    "file_offset": "0x1cc43c0",
+    "mapped": true,
+    "verified_plt_import": "memcpy",
+    "instructions": [
+      "1CC83C0: adrp x16, #0x1dfc000",
+      "1CC83C4: ldr x17, [x16, #0xe20]",
+      "1CC83C8: add x16, x16, #0xe20",
+      "1CC83CC: br x17",
+      "1CC83D0: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc83d0",
+    "file_offset": "0x1cc43d0",
+    "mapped": true,
+    "verified_plt_import": "ldexpf",
+    "instructions": [
+      "1CC83D0: adrp x16, #0x1dfc000",
+      "1CC83D4: ldr x17, [x16, #0xe28]",
+      "1CC83D8: add x16, x16, #0xe28",
+      "1CC83DC: br x17",
+      "1CC83E0: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cc83e0",
+    "file_offset": "0x1cc43e0",
+    "mapped": true,
+    "verified_plt_import": "sincosf",
+    "instructions": [
+      "1CC83E0: adrp x16, #0x1dfc000",
+      "1CC83E4: ldr x17, [x16, #0xe30]",
+      "1CC83E8: add x16, x16, #0xe30",
+      "1CC83EC: br x17",
+      "1CC83F0: adrp x16, #0x1dfc000"
+    ]
+  },
+  {
+    "rva": "0x1cca784",
+    "file_offset": "0x1cc6784",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCA784: str q0, [x19, #0x10]",
+      "1CCA788: mov w10, #0x2710",
+      "1CCA78C: str x10, [x19, #0x18]",
+      "1CCA790: b #0xe7df10",
+      "1CCA794: mov w21, #0x1950"
+    ]
+  },
+  {
+    "rva": "0x1ccacec",
+    "file_offset": "0x1cc6cec",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCACEC: str x19, [x9, #0x90]",
+      "1CCACF0: adrp x10, #0x212e000",
+      "1CCACF4: add x10, x10, #0xf70",
+      "1CCACF8: ldr w12, [x19, #0x18]",
+      "1CCACFC: cmp w12, #0x14"
+    ]
+  },
+  {
+    "rva": "0x1ccad5c",
+    "file_offset": "0x1cc6d5c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAD5C: stp x16, x17, [sp, #-0x10]!",
+      "1CCAD60: adrp x16, #0x212e000",
+      "1CCAD64: ldrb w17, [x16, #0xf70]",
+      "1CCAD68: cbz w17, #0x1ccad78",
+      "1CCAD6C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccadd4",
+    "file_offset": "0x1cc6dd4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCADD4: stp x16, x17, [sp, #-0x10]!",
+      "1CCADD8: adrp x16, #0x212e000",
+      "1CCADDC: ldrb w17, [x16, #0xf70]",
+      "1CCADE0: cbz w17, #0x1ccadf0",
+      "1CCADE4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccae4c",
+    "file_offset": "0x1cc6e4c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAE4C: stp x16, x17, [sp, #-0x10]!",
+      "1CCAE50: adrp x16, #0x212e000",
+      "1CCAE54: ldrb w17, [x16, #0xf70]",
+      "1CCAE58: cbz w17, #0x1ccae68",
+      "1CCAE5C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccae74",
+    "file_offset": "0x1cc6e74",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAE74: stp x16, x17, [sp, #-0x10]!",
+      "1CCAE78: adrp x16, #0x212e000",
+      "1CCAE7C: ldrb w17, [x16, #0xf70]",
+      "1CCAE80: cbz w17, #0x1ccae90",
+      "1CCAE84: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccae9c",
+    "file_offset": "0x1cc6e9c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAE9C: stp x16, x17, [sp, #-0x10]!",
+      "1CCAEA0: adrp x16, #0x212e000",
+      "1CCAEA4: ldrb w17, [x16, #0xf70]",
+      "1CCAEA8: cbz w17, #0x1ccaeb8",
+      "1CCAEAC: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccaec4",
+    "file_offset": "0x1cc6ec4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAEC4: stp x16, x17, [sp, #-0x10]!",
+      "1CCAEC8: adrp x16, #0x212e000",
+      "1CCAECC: ldrb w17, [x16, #0xf70]",
+      "1CCAED0: cbz w17, #0x1ccaee0",
+      "1CCAED4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccaf14",
+    "file_offset": "0x1cc6f14",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAF14: stp x16, x17, [sp, #-0x10]!",
+      "1CCAF18: adrp x16, #0x212e000",
+      "1CCAF1C: ldrb w17, [x16, #0xf70]",
+      "1CCAF20: cbz w17, #0x1ccaf30",
+      "1CCAF24: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccaf3c",
+    "file_offset": "0x1cc6f3c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAF3C: stp x16, x17, [sp, #-0x10]!",
+      "1CCAF40: adrp x16, #0x212e000",
+      "1CCAF44: ldrb w17, [x16, #0xf70]",
+      "1CCAF48: cbz w17, #0x1ccaf58",
+      "1CCAF4C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccaf64",
+    "file_offset": "0x1cc6f64",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAF64: stp x16, x17, [sp, #-0x10]!",
+      "1CCAF68: adrp x16, #0x212e000",
+      "1CCAF6C: ldrb w17, [x16, #0xf70]",
+      "1CCAF70: cbz w17, #0x1ccaf80",
+      "1CCAF74: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccafb4",
+    "file_offset": "0x1cc6fb4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAFB4: stp x16, x17, [sp, #-0x10]!",
+      "1CCAFB8: adrp x16, #0x212e000",
+      "1CCAFBC: ldrb w17, [x16, #0xf70]",
+      "1CCAFC0: cbz w17, #0x1ccafd4",
+      "1CCAFC4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccafe4",
+    "file_offset": "0x1cc6fe4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCAFE4: stp x16, x17, [sp, #-0x10]!",
+      "1CCAFE8: adrp x16, #0x212e000",
+      "1CCAFEC: ldrb w17, [x16, #0xf70]",
+      "1CCAFF0: cbz w17, #0x1ccb000",
+      "1CCAFF4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb00c",
+    "file_offset": "0x1cc700c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB00C: stp x16, x17, [sp, #-0x10]!",
+      "1CCB010: adrp x16, #0x212e000",
+      "1CCB014: ldrb w17, [x16, #0xf70]",
+      "1CCB018: cbz w17, #0x1ccb028",
+      "1CCB01C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb034",
+    "file_offset": "0x1cc7034",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB034: stp x16, x17, [sp, #-0x10]!",
+      "1CCB038: adrp x16, #0x212e000",
+      "1CCB03C: ldrb w17, [x16, #0xf70]",
+      "1CCB040: cbz w17, #0x1ccb050",
+      "1CCB044: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb05c",
+    "file_offset": "0x1cc705c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB05C: stp x16, x17, [sp, #-0x10]!",
+      "1CCB060: adrp x16, #0x212e000",
+      "1CCB064: ldrb w17, [x16, #0xf70]",
+      "1CCB068: cbz w17, #0x1ccb078",
+      "1CCB06C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb084",
+    "file_offset": "0x1cc7084",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB084: stp x16, x17, [sp, #-0x10]!",
+      "1CCB088: adrp x16, #0x212e000",
+      "1CCB08C: ldrb w17, [x16, #0xf70]",
+      "1CCB090: cbz w17, #0x1ccb0a0",
+      "1CCB094: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb0ac",
+    "file_offset": "0x1cc70ac",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB0AC: stp x16, x17, [sp, #-0x10]!",
+      "1CCB0B0: adrp x16, #0x212e000",
+      "1CCB0B4: ldrb w17, [x16, #0xf70]",
+      "1CCB0B8: cbz w17, #0x1ccb0c8",
+      "1CCB0BC: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb0d4",
+    "file_offset": "0x1cc70d4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB0D4: stp x16, x17, [sp, #-0x10]!",
+      "1CCB0D8: adrp x16, #0x212e000",
+      "1CCB0DC: ldrb w17, [x16, #0xf70]",
+      "1CCB0E0: cbz w17, #0x1ccb0f0",
+      "1CCB0E4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb0fc",
+    "file_offset": "0x1cc70fc",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB0FC: stp x16, x17, [sp, #-0x10]!",
+      "1CCB100: adrp x16, #0x212e000",
+      "1CCB104: ldrb w17, [x16, #0xf70]",
+      "1CCB108: cbz w17, #0x1ccb118",
+      "1CCB10C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb124",
+    "file_offset": "0x1cc7124",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB124: stp x16, x17, [sp, #-0x10]!",
+      "1CCB128: adrp x16, #0x212e000",
+      "1CCB12C: ldrb w17, [x16, #0xf70]",
+      "1CCB130: cbz w17, #0x1ccb140",
+      "1CCB134: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb14c",
+    "file_offset": "0x1cc714c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB14C: stp x16, x17, [sp, #-0x10]!",
+      "1CCB150: adrp x16, #0x212e000",
+      "1CCB154: ldrb w17, [x16, #0xf70]",
+      "1CCB158: cbz w17, #0x1ccb168",
+      "1CCB15C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb2e4",
+    "file_offset": "0x1cc72e4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB2E4: stp x16, x17, [sp, #-0x10]!",
+      "1CCB2E8: adrp x16, #0x212e000",
+      "1CCB2EC: ldrb w17, [x16, #0xf70]",
+      "1CCB2F0: cbz w17, #0x1ccb300",
+      "1CCB2F4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb334",
+    "file_offset": "0x1cc7334",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB334: stp x16, x17, [sp, #-0x10]!",
+      "1CCB338: adrp x16, #0x212e000",
+      "1CCB33C: ldrb w17, [x16, #0xf70]",
+      "1CCB340: cbz w17, #0x1ccb350",
+      "1CCB344: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb35c",
+    "file_offset": "0x1cc735c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB35C: stp x16, x17, [sp, #-0x10]!",
+      "1CCB360: adrp x16, #0x212e000",
+      "1CCB364: ldrb w17, [x16, #0xf70]",
+      "1CCB368: cbz w17, #0x1ccb378",
+      "1CCB36C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb384",
+    "file_offset": "0x1cc7384",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB384: stp x16, x17, [sp, #-0x10]!",
+      "1CCB388: adrp x16, #0x212e000",
+      "1CCB38C: ldrb w17, [x16, #0xf70]",
+      "1CCB390: cbz w17, #0x1ccb3a0",
+      "1CCB394: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb4f4",
+    "file_offset": "0x1cc74f4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB4F4: stp x16, x17, [sp, #-0x10]!",
+      "1CCB4F8: adrp x16, #0x212e000",
+      "1CCB4FC: ldrb w17, [x16, #0xf70]",
+      "1CCB500: cbz w17, #0x1ccb510",
+      "1CCB504: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb5bc",
+    "file_offset": "0x1cc75bc",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB5BC: stp x16, x17, [sp, #-0x10]!",
+      "1CCB5C0: adrp x16, #0x212e000",
+      "1CCB5C4: ldrb w17, [x16, #0xf70]",
+      "1CCB5C8: cbz w17, #0x1ccb5d8",
+      "1CCB5CC: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb634",
+    "file_offset": "0x1cc7634",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB634: stp x16, x17, [sp, #-0x10]!",
+      "1CCB638: adrp x16, #0x212e000",
+      "1CCB63C: ldrb w17, [x16, #0xf70]",
+      "1CCB640: cbz w17, #0x1ccb650",
+      "1CCB644: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb774",
+    "file_offset": "0x1cc7774",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB774: stp x16, x17, [sp, #-0x10]!",
+      "1CCB778: adrp x16, #0x212e000",
+      "1CCB77C: ldrb w17, [x16, #0xf70]",
+      "1CCB780: cbz w17, #0x1ccb790",
+      "1CCB784: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb79c",
+    "file_offset": "0x1cc779c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB79C: stp x16, x17, [sp, #-0x10]!",
+      "1CCB7A0: adrp x16, #0x212e000",
+      "1CCB7A4: ldrb w17, [x16, #0xf70]",
+      "1CCB7A8: cbz w17, #0x1ccb7b8",
+      "1CCB7AC: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb7c4",
+    "file_offset": "0x1cc77c4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB7C4: stp x16, x17, [sp, #-0x10]!",
+      "1CCB7C8: adrp x16, #0x212e000",
+      "1CCB7CC: ldrb w17, [x16, #0xf70]",
+      "1CCB7D0: cbz w17, #0x1ccb7e0",
+      "1CCB7D4: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccb7ec",
+    "file_offset": "0x1cc77ec",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCB7EC: stp x16, x17, [sp, #-0x10]!",
+      "1CCB7F0: adrp x16, #0x212e000",
+      "1CCB7F4: ldrb w17, [x16, #0xf70]",
+      "1CCB7F8: cbz w17, #0x1ccb808",
+      "1CCB7FC: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccba5c",
+    "file_offset": "0x1cc7a5c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCBA5C: stp x16, x17, [sp, #-0x10]!",
+      "1CCBA60: adrp x16, #0x212e000",
+      "1CCBA64: ldrb w17, [x16, #0xf70]",
+      "1CCBA68: cbz w17, #0x1ccba7c",
+      "1CCBA6C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccc104",
+    "file_offset": "0x1cc8104",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCC104: stp x16, x17, [sp, #-0x10]!",
+      "1CCC108: adrp x16, #0x212e000",
+      "1CCC10C: ldrb w17, [x16, #0xf70]",
+      "1CCC110: cbz w17, #0x1ccc11c",
+      "1CCC114: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccc280",
+    "file_offset": "0x1cc8280",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCC280: stp x16, x17, [sp, #-0x10]!",
+      "1CCC284: adrp x16, #0x212e000",
+      "1CCC288: ldrb w17, [x16, #0xf70]",
+      "1CCC28C: cbz w17, #0x1ccc298",
+      "1CCC290: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccc4e8",
+    "file_offset": "0x1cc84e8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCC4E8: stp x16, x17, [sp, #-0x10]!",
+      "1CCC4EC: adrp x16, #0x212e000",
+      "1CCC4F0: ldrb w17, [x16, #0xf70]",
+      "1CCC4F4: cbz w17, #0x1ccc500",
+      "1CCC4F8: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccc5e0",
+    "file_offset": "0x1cc85e0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCC5E0: stp x16, x17, [sp, #-0x10]!",
+      "1CCC5E4: adrp x16, #0x212e000",
+      "1CCC5E8: ldrb w17, [x16, #0xf70]",
+      "1CCC5EC: cbz w17, #0x1ccc600",
+      "1CCC5F0: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1ccc64c",
+    "file_offset": "0x1cc864c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCC64C: stp x16, x17, [sp, #-0x10]!",
+      "1CCC650: adrp x16, #0x212e000",
+      "1CCC654: ldrb w17, [x16, #0xf70]",
+      "1CCC658: cbz w17, #0x1ccc67c",
+      "1CCC65C: ldp x16, x17, [sp], #0x10"
+    ]
+  },
+  {
+    "rva": "0x1cccb94",
+    "file_offset": "0x1cc8b94",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCCB94: adrp x8, #0x1dc6000",
+      "1CCCB98: ldr x8, [x8, #0x8f8]",
+      "1CCCB9C: ldr x8, [x8]",
+      "1CCCBA0: cmp x19, x8",
+      "1CCCBA4: b.eq #0x1cccbcc"
+    ]
+  },
+  {
+    "rva": "0x1cccbe0",
+    "file_offset": "0x1cc8be0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCCBE0: mov x1, xzr",
+      "1CCCBE4: mov w2, #0x28",
+      "1CCCBE8: b #0x1cccb60",
+      "1CCCBEC: ldr w8, [x0, #0x10]",
+      "1CCCBF0: cmp w8, #0x28"
+    ]
+  },
+  {
+    "rva": "0x1cccd5c",
+    "file_offset": "0x1cc8d5c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCCD5C: ldr x8, [x0, #0x1b8]",
+      "1CCCD60: cbnz x8, #0x1cccd88",
+      "1CCCD64: stp x19, x30, [sp, #-0x10]!",
+      "1CCCD68: mov x19, x0",
+      "1CCCD6C: adrp x8, #0x1dc3000"
+    ]
+  },
+  {
+    "rva": "0x1cccd8c",
+    "file_offset": "0x1cc8d8c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCCD8C: csel w1, w9, w8, eq",
+      "1CCCD90: mov w10, #0x5fa2",
+      "1CCCD94: movk w10, #1, lsl #16",
+      "1CCCD98: cmp w21, w10",
+      "1CCCD9C: add w10, w10, #4"
+    ]
+  },
+  {
+    "rva": "0x1cccdb0",
+    "file_offset": "0x1cc8db0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCCDB0: cbz x1, #0x1cccddc",
+      "1CCCDB4: ldr w8, [x1, #0x18]",
+      "1CCCDB8: cmp w8, #3",
+      "1CCCDBC: b.lo #0x1cccddc",
+      "1CCCDC0: ldr w8, [x1, #0x28]"
+    ]
+  },
+  {
+    "rva": "0x1ccd098",
+    "file_offset": "0x1cc9098",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD098: stp x19, x30, [sp, #-0x20]!",
+      "1CCD09C: stp x20, x21, [sp, #0x10]",
+      "1CCD0A0: mov x19, x0",
+      "1CCD0A4: mov w20, w1",
+      "1CCD0A8: bl #0x1ccd090"
+    ]
+  },
+  {
+    "rva": "0x1ccd0e4",
+    "file_offset": "0x1cc90e4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD0E4: stp x30, xzr, [sp, #-0x10]!",
+      "1CCD0E8: bl #0x1cccfd0",
+      "1CCD0EC: cbz x0, #0x1ccd14c",
+      "1CCD0F0: str w1, [sp, #8]",
+      "1CCD0F4: mov x1, x0"
+    ]
+  },
+  {
+    "rva": "0x1ccd47c",
+    "file_offset": "0x1cc947c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD47C: stp x19, x30, [sp, #-0x50]!",
+      "1CCD480: stp x20, x21, [sp, #0x10]",
+      "1CCD484: stp x22, x24, [sp, #0x20]",
+      "1CCD488: stp x25, x26, [sp, #0x30]",
+      "1CCD48C: stp x27, x28, [sp, #0x40]"
+    ]
+  },
+  {
+    "rva": "0x1ccd834",
+    "file_offset": "0x1cc9834",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD834: mov x0, x26",
+      "1CCD838: ldr x1, [sp]",
+      "1CCD83C: mov x2, x22",
+      "1CCD840: mov x3, x21",
+      "1CCD844: bl #0x1ccd67c"
+    ]
+  },
+  {
+    "rva": "0x1ccd86c",
+    "file_offset": "0x1cc986c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD86C: cbz x21, #0x1ccd8dc",
+      "1CCD870: stp x0, x1, [sp, #-0x30]!",
+      "1CCD874: stp x2, x3, [sp, #0x10]",
+      "1CCD878: stp x22, x30, [sp, #0x20]",
+      "1CCD87C: mov x0, x20"
+    ]
+  },
+  {
+    "rva": "0x1ccd8e0",
+    "file_offset": "0x1cc98e0",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD8E0: ldr w19, [x0, #0x28]",
+      "1CCD8E4: ldr w20, [x0, #0x40]",
+      "1CCD8E8: b #0xd12d04",
+      "1CCD8EC: mov w0, w19",
+      "1CCD8F0: mov x1, xzr"
+    ]
+  },
+  {
+    "rva": "0x1ccd934",
+    "file_offset": "0x1cc9934",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCD934: str d1, [x19, #0x20]",
+      "1CCD938: mov w16, #0xf0",
+      "1CCD93C: str w16, [x19, #0x20]",
+      "1CCD940: b #0xe7f190",
+      "1CCD944: stp x19, x30, [sp, #-0x60]!"
+    ]
+  },
+  {
+    "rva": "0x1ccdb80",
+    "file_offset": "0x1cc9b80",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCDB80: ldr x8, [sp, #8]",
+      "1CCDB84: ldr x0, [x8]",
+      "1CCDB88: mov x1, x20",
+      "1CCDB8C: bl #0x1ccda94",
+      "1CCDB90: cbz x0, #0x1ccdbb0"
+    ]
+  },
+  {
+    "rva": "0x1ccdbb4",
+    "file_offset": "0x1cc9bb4",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCDBB4: str x30, [sp, #-0x10]!",
+      "1CCDBB8: ldr x0, [x26, #0x10]",
+      "1CCDBBC: ldr x1, [x29]",
+      "1CCDBC0: mov x2, xzr",
+      "1CCDBC4: bl #0x1782dc8"
+    ]
+  },
+  {
+    "rva": "0x1ccde98",
+    "file_offset": "0x1cc9e98",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "1CCDE98: ldr x8, [sp, #8]",
+      "1CCDE9C: ldr x0, [x8]",
+      "1CCDEA0: bl #0x1ccde2c",
+      "1CCDEA4: tbz w0, #0, #0x1ccdebc",
+      "1CCDEA8: adrp x0, #0x1ccd000"
+    ]
+  },
+  {
+    "rva": "0x21302b8",
+    "file_offset": "0x1f0c2b8",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "21302B8: stp x0, x30, [sp, #-0x10]!",
+      "21302BC: bl #0xc84d88",
+      "21302C0: bl #0x21300b8",
+      "21302C4: ldp x0, x30, [sp], #0x10",
+      "21302C8: sub sp, sp, #0x40"
+    ]
+  },
+  {
+    "rva": "0x2130364",
+    "file_offset": "0x1f0c364",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "2130364: nop ",
+      "2130368: adr x8, #0x212f010",
+      "213036C: ldp x9, x10, [x8]",
+      "2130370: cbz x9, #0x2130390",
+      "2130374: cmp x10, x0"
+    ]
+  },
+  {
+    "rva": "0x2131254",
+    "file_offset": "0x1f0d254",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "2131254: str d14, [sp, #-0x80]!",
+      "2131258: stp x22, x21, [sp, #0x60]",
+      "213125C: nop ",
+      "2131260: adr x22, #0x2130360",
+      "2131264: stp d13, d12, [sp, #0x10]"
+    ]
+  },
+  {
+    "rva": "0x213342c",
+    "file_offset": "0x1f0f42c",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "213342C: stp x29, x30, [sp, #-0x30]!",
+      "2133430: str x21, [sp, #0x10]",
+      "2133434: mov x8, #-0x3e80",
+      "2133438: nop ",
+      "213343C: adr x21, #0x2132f10"
+    ]
+  },
+  {
+    "rva": "0x2133a98",
+    "file_offset": "0x1f0fa98",
+    "mapped": true,
+    "verified_plt_import": null,
+    "instructions": [
+      "2133A98: stp x29, x30, [sp, #-0x20]!",
+      "2133A9C: stp x20, x19, [sp, #0x10]",
+      "2133AA0: nop ",
+      "2133AA4: adr x20, #0x2132f10",
+      "2133AA8: sub x8, x20, #0x493, lsl #12"
+    ]
+  }
+]

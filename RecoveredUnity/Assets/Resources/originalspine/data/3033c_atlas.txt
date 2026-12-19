@@ -1,0 +1,83 @@
+
+3033c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 198, 257
+  size: 233, 212
+  orig: 233, 212
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 576, 219
+  size: 90, 154
+  orig: 90, 154
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 170, 212
+  orig: 170, 212
+  offset: 0, 0
+  index: -1
+jacket
+  rotate: true
+  xy: 737, 299
+  size: 63, 194
+  orig: 63, 194
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 198, 138
+  size: 117, 172
+  orig: 117, 172
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 737, 364
+  size: 105, 207
+  orig: 105, 207
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 732, 205
+  size: 92, 153
+  orig: 92, 153
+  offset: 0, 0
+  index: -1
+left_thigh
+  rotate: true
+  xy: 174, 20
+  size: 116, 149
+  orig: 116, 149
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 576, 311
+  size: 159, 158
+  orig: 159, 158
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 2, 216
+  size: 194, 253
+  orig: 194, 253
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 433, 275
+  size: 141, 194
+  orig: 141, 194
+  offset: 0, 0
+  index: -1

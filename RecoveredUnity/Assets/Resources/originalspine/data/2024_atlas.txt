@@ -1,0 +1,153 @@
+
+2024.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 65, 88
+  size: 53, 64
+  orig: 53, 64
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 241, 235
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: true
+  xy: 120, 128
+  size: 24, 6
+  orig: 24, 6
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 153
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 62, 26
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 42, 6
+  size: 17, 10
+  orig: 17, 10
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 91, 50
+  size: 21, 15
+  orig: 21, 15
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 64, 49
+  size: 18, 25
+  orig: 18, 25
+  offset: 0, 0
+  index: -1
+left_leg02
+  rotate: true
+  xy: 65, 69
+  size: 17, 27
+  orig: 17, 27
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 209, 231
+  size: 23, 30
+  orig: 23, 30
+  offset: 0, 0
+  index: -1
+model_happy
+  rotate: false
+  xy: 2, 80
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+model_hurt
+  rotate: false
+  xy: 65, 154
+  size: 61, 70
+  orig: 61, 70
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 173, 230
+  size: 34, 24
+  orig: 34, 24
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 42, 49
+  size: 29, 20
+  orig: 29, 20
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: false
+  xy: 241, 245
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 42, 18
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 94, 67
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+right_leg02
+  rotate: false
+  xy: 113, 226
+  size: 19, 28
+  orig: 19, 28
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 134, 231
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 2, 2
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 2, 226
+  size: 109, 28
+  orig: 109, 28
+  offset: 0, 0
+  index: -1

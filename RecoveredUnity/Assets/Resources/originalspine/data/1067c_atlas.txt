@@ -1,0 +1,76 @@
+
+1067c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 383
+  size: 320, 256
+  orig: 320, 256
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 669, 771
+  size: 109, 110
+  orig: 109, 110
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 2, 2
+  size: 138, 191
+  orig: 138, 191
+  offset: 0, 0
+  index: -1
+left_arm2
+  rotate: false
+  xy: 776, 898
+  size: 96, 87
+  orig: 96, 87
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 305, 730
+  size: 212, 255
+  orig: 212, 255
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 2, 705
+  size: 301, 280
+  orig: 301, 280
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 519, 883
+  size: 255, 102
+  orig: 255, 102
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 2, 195
+  size: 175, 186
+  orig: 175, 186
+  offset: 0, 0
+  index: -1
+rigt_foot
+  rotate: false
+  xy: 519, 765
+  size: 148, 116
+  orig: 148, 116
+  offset: 0, 0
+  index: -1
+rigt_foot2
+  rotate: false
+  xy: 179, 262
+  size: 77, 119
+  orig: 77, 119
+  offset: 0, 0
+  index: -1

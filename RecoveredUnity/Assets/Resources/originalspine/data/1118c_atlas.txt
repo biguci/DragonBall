@@ -1,0 +1,104 @@
+
+1118c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 50
+  size: 159, 258
+  orig: 159, 258
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 328, 343
+  size: 138, 166
+  orig: 138, 166
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 528, 330
+  size: 84, 66
+  orig: 84, 66
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 833, 409
+  size: 100, 180
+  orig: 100, 180
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 833, 359
+  size: 48, 57
+  orig: 48, 57
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 656, 392
+  size: 117, 175
+  orig: 117, 175
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 328, 237
+  size: 104, 162
+  orig: 104, 162
+  offset: 0, 0
+  index: -1
+pectoral
+  rotate: true
+  xy: 446, 79
+  size: 156, 68
+  orig: 156, 68
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 348, 2
+  size: 90, 70
+  orig: 90, 70
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: false
+  xy: 262, 26
+  size: 84, 183
+  orig: 84, 183
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 468, 343
+  size: 53, 58
+  orig: 53, 58
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 468, 398
+  size: 111, 186
+  orig: 111, 186
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 348, 74
+  size: 96, 161
+  orig: 96, 161
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 2, 211
+  size: 324, 298
+  orig: 324, 298
+  offset: 0, 0
+  index: -1

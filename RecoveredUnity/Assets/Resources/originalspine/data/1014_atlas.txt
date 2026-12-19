@@ -1,0 +1,153 @@
+
+1014.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 80, 93
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 115, 71
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: false
+  xy: 49, 30
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+face_happy
+  rotate: false
+  xy: 49, 68
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+face_hurt
+  rotate: false
+  xy: 2, 9
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+face_normal
+  rotate: false
+  xy: 24, 10
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 30
+  size: 45, 56
+  orig: 45, 56
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 71, 29
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 56, 2
+  size: 6, 7
+  orig: 6, 7
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 105, 70
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+left_hand03
+  rotate: false
+  xy: 71, 68
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 88, 66
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 85, 49
+  size: 11, 15
+  orig: 11, 15
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 69, 48
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 46, 2
+  size: 7, 8
+  orig: 7, 8
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 109, 81
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+right_hand02
+  rotate: false
+  xy: 88, 81
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+right_hand03
+  rotate: false
+  xy: 49, 46
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 46, 11
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 86, 33
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 2, 88
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,12 @@
+10950c.png
+size: 768,1318
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+portrait
+  rotate: false
+  xy: 4, 4
+  size: 760, 1310
+  orig: 760, 1310
+  offset: 0, 0
+  index: -1

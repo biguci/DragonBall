@@ -1,0 +1,76 @@
+
+1075c.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/arm_left
+  rotate: false
+  xy: 273, 332
+  size: 165, 150
+  orig: 165, 150
+  offset: 0, 0
+  index: -1
+pic/arm_right
+  rotate: false
+  xy: 273, 213
+  size: 186, 117
+  orig: 186, 117
+  offset: 0, 0
+  index: -1
+pic/body
+  rotate: true
+  xy: 2, 2
+  size: 206, 239
+  orig: 206, 239
+  offset: 0, 0
+  index: -1
+pic/hair01
+  rotate: false
+  xy: 440, 413
+  size: 53, 69
+  orig: 53, 69
+  offset: 0, 0
+  index: -1
+pic/hair02
+  rotate: true
+  xy: 341, 90
+  size: 121, 116
+  orig: 121, 116
+  offset: 0, 0
+  index: -1
+pic/hair03
+  rotate: true
+  xy: 243, 31
+  size: 31, 75
+  orig: 31, 75
+  offset: 0, 0
+  index: -1
+pic/hair04
+  rotate: true
+  xy: 459, 165
+  size: 46, 51
+  orig: 46, 51
+  offset: 0, 0
+  index: -1
+pic/hair05
+  rotate: false
+  xy: 243, 64
+  size: 96, 144
+  orig: 96, 144
+  offset: 0, 0
+  index: -1
+pic/hair06
+  rotate: true
+  xy: 440, 355
+  size: 56, 49
+  orig: 56, 49
+  offset: 0, 0
+  index: -1
+pic/head
+  rotate: false
+  xy: 2, 210
+  size: 269, 272
+  orig: 269, 272
+  offset: 0, 0
+  index: -1

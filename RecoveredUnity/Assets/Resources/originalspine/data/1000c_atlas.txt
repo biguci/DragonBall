@@ -1,0 +1,76 @@
+
+1000c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt01
+  rotate: false
+  xy: 2, 2
+  size: 113, 94
+  orig: 113, 94
+  offset: 0, 0
+  index: -1
+belt02
+  rotate: true
+  xy: 495, 173
+  size: 88, 60
+  orig: 88, 60
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 98
+  size: 279, 407
+  orig: 279, 407
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 283, 263
+  size: 285, 242
+  orig: 285, 242
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 570, 186
+  size: 173, 135
+  orig: 173, 135
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 570, 323
+  size: 200, 182
+  orig: 200, 182
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 283, 10
+  size: 127, 119
+  orig: 127, 119
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 931, 411
+  size: 68, 94
+  orig: 68, 94
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 772, 334
+  size: 157, 171
+  orig: 157, 171
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 283, 131
+  size: 210, 130
+  orig: 210, 130
+  offset: 0, 0
+  index: -1

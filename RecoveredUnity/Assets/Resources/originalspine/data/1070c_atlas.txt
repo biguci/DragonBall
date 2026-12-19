@@ -1,0 +1,20 @@
+
+1070c.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+upper
+  rotate: false
+  xy: 2, 2
+  size: 423, 500
+  orig: 423, 500
+  offset: 0, 0
+  index: -1
+lower
+  rotate: false
+  xy: 2, 506
+  size: 423, 438
+  orig: 423, 438
+  offset: 0, 0
+  index: -1

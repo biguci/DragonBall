@@ -1,0 +1,118 @@
+
+10955c.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cape
+  rotate: false
+  xy: 4, 4
+  size: 436, 742
+  orig: 436, 742
+  offset: 0, 0
+  index: -1
+left_upper_arm
+  rotate: false
+  xy: 444, 4
+  size: 167, 288
+  orig: 167, 288
+  offset: 0, 0
+  index: -1
+left_boot
+  rotate: false
+  xy: 615, 4
+  size: 191, 256
+  orig: 191, 256
+  offset: 0, 0
+  index: -1
+right_boot
+  rotate: false
+  xy: 810, 4
+  size: 132, 253
+  orig: 132, 253
+  offset: 0, 0
+  index: -1
+chest
+  rotate: false
+  xy: 4, 750
+  size: 238, 228
+  orig: 238, 228
+  offset: 0, 0
+  index: -1
+right_upper_arm
+  rotate: false
+  xy: 246, 750
+  size: 147, 221
+  orig: 147, 221
+  offset: 0, 0
+  index: -1
+waist
+  rotate: false
+  xy: 397, 750
+  size: 189, 188
+  orig: 189, 188
+  offset: 0, 0
+  index: -1
+left_forearm
+  rotate: false
+  xy: 590, 750
+  size: 74, 181
+  orig: 74, 181
+  offset: 0, 0
+  index: -1
+helmet
+  rotate: false
+  xy: 4, 982
+  size: 403, 165
+  orig: 403, 165
+  offset: 0, 0
+  index: -1
+left_lower_leg
+  rotate: false
+  xy: 411, 982
+  size: 91, 145
+  orig: 91, 145
+  offset: 0, 0
+  index: -1
+left_hand_pistol
+  rotate: false
+  xy: 506, 982
+  size: 54, 139
+  orig: 54, 139
+  offset: 0, 0
+  index: -1
+right_forearm
+  rotate: false
+  xy: 564, 982
+  size: 126, 135
+  orig: 126, 135
+  offset: 0, 0
+  index: -1
+right_lower_leg
+  rotate: false
+  xy: 694, 982
+  size: 95, 135
+  orig: 95, 135
+  offset: 0, 0
+  index: -1
+left_thigh
+  rotate: false
+  xy: 793, 982
+  size: 135, 132
+  orig: 135, 132
+  offset: 0, 0
+  index: -1
+right_thigh
+  rotate: false
+  xy: 4, 1151
+  size: 118, 130
+  orig: 118, 130
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 126, 1151
+  size: 70, 57
+  orig: 70, 57
+  offset: 0, 0
+  index: -1

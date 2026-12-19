@@ -1,0 +1,118 @@
+
+1077c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/L_effect01
+  rotate: true
+  xy: 2, 2
+  size: 88, 136
+  orig: 88, 136
+  offset: 0, 0
+  index: -1
+pic/L_effect02
+  rotate: true
+  xy: 960, 417
+  size: 93, 58
+  orig: 93, 58
+  offset: 0, 0
+  index: -1
+pic/L_effect03
+  rotate: false
+  xy: 583, 278
+  size: 72, 74
+  orig: 72, 74
+  offset: 0, 0
+  index: -1
+pic/L_effect04
+  rotate: false
+  xy: 508, 202
+  size: 73, 116
+  orig: 73, 116
+  offset: 0, 0
+  index: -1
+pic/R_effect01
+  rotate: true
+  xy: 588, 129
+  size: 73, 48
+  orig: 73, 48
+  offset: 0, 0
+  index: -1
+pic/R_effect02
+  rotate: false
+  xy: 960, 386
+  size: 57, 29
+  orig: 57, 29
+  offset: 0, 0
+  index: -1
+pic/R_effect03
+  rotate: true
+  xy: 508, 109
+  size: 91, 78
+  orig: 91, 78
+  offset: 0, 0
+  index: -1
+pic/body
+  rotate: false
+  xy: 548, 354
+  size: 150, 156
+  orig: 150, 156
+  offset: 0, 0
+  index: -1
+pic/hair01
+  rotate: false
+  xy: 583, 204
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+pic/hair02
+  rotate: true
+  xy: 657, 279
+  size: 73, 44
+  orig: 73, 44
+  offset: 0, 0
+  index: -1
+pic/head
+  rotate: false
+  xy: 841, 387
+  size: 117, 123
+  orig: 117, 123
+  offset: 0, 0
+  index: -1
+pic/left_hand
+  rotate: false
+  xy: 315, 320
+  size: 231, 190
+  orig: 231, 190
+  offset: 0, 0
+  index: -1
+pic/left_leg
+  rotate: false
+  xy: 2, 92
+  size: 311, 418
+  orig: 311, 418
+  offset: 0, 0
+  index: -1
+pic/pelvis
+  rotate: false
+  xy: 700, 368
+  size: 139, 142
+  orig: 139, 142
+  offset: 0, 0
+  index: -1
+pic/right_hand
+  rotate: false
+  xy: 140, 15
+  size: 150, 75
+  orig: 150, 75
+  offset: 0, 0
+  index: -1
+pic/right_leg
+  rotate: false
+  xy: 315, 103
+  size: 191, 215
+  orig: 191, 215
+  offset: 0, 0
+  index: -1

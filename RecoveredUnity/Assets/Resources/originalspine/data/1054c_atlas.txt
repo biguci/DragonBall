@@ -1,0 +1,118 @@
+
+1054c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body01
+  rotate: false
+  xy: 225, 151
+  size: 217, 201
+  orig: 217, 201
+  offset: 0, 0
+  index: -1
+body02
+  rotate: false
+  xy: 2, 75
+  size: 221, 382
+  orig: 221, 382
+  offset: 0, 0
+  index: -1
+clothes
+  rotate: true
+  xy: 225, 354
+  size: 103, 395
+  orig: 103, 395
+  offset: 0, 0
+  index: -1
+clothes02
+  rotate: true
+  xy: 928, 466
+  size: 44, 51
+  orig: 44, 51
+  offset: 0, 0
+  index: -1
+clothes03
+  rotate: true
+  xy: 873, 467
+  size: 43, 53
+  orig: 43, 53
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 2, 5
+  size: 68, 125
+  orig: 68, 125
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 452, 52
+  size: 73, 97
+  orig: 73, 97
+  offset: 0, 0
+  index: -1
+huan
+  rotate: false
+  xy: 444, 190
+  size: 154, 162
+  orig: 154, 162
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 129, 15
+  size: 56, 58
+  orig: 56, 58
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 225, 45
+  size: 104, 122
+  orig: 104, 122
+  offset: 0, 0
+  index: -1
+left_should
+  rotate: true
+  xy: 756, 463
+  size: 47, 115
+  orig: 47, 115
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 452, 2
+  size: 48, 60
+  orig: 48, 60
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: false
+  xy: 349, 28
+  size: 101, 121
+  orig: 101, 121
+  offset: 0, 0
+  index: -1
+right_should
+  rotate: true
+  xy: 444, 151
+  size: 37, 113
+  orig: 37, 113
+  offset: 0, 0
+  index: -1
+weapon01
+  rotate: true
+  xy: 632, 461
+  size: 49, 122
+  orig: 49, 122
+  offset: 0, 0
+  index: -1
+weapon02
+  rotate: true
+  xy: 2, 459
+  size: 51, 628
+  orig: 51, 628
+  offset: 0, 0
+  index: -1

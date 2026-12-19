@@ -1,0 +1,153 @@
+
+1074c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/arm_left
+  rotate: false
+  xy: 708, 221
+  size: 153, 93
+  orig: 153, 93
+  offset: 0, 0
+  index: -1
+pic/arm_right
+  rotate: true
+  xy: 698, 104
+  size: 115, 128
+  orig: 115, 128
+  offset: 0, 0
+  index: -1
+pic/body
+  rotate: false
+  xy: 461, 283
+  size: 245, 227
+  orig: 245, 227
+  offset: 0, 0
+  index: -1
+pic/earring_left
+  rotate: false
+  xy: 844, 38
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
+pic/earring_right
+  rotate: false
+  xy: 502, 62
+  size: 20, 12
+  orig: 20, 12
+  offset: 0, 0
+  index: -1
+pic/effect01
+  rotate: true
+  xy: 430, 21
+  size: 53, 70
+  orig: 53, 70
+  offset: 0, 0
+  index: -1
+pic/effect02
+  rotate: false
+  xy: 430, 76
+  size: 105, 202
+  orig: 105, 202
+  offset: 0, 0
+  index: -1
+pic/effect03
+  rotate: false
+  xy: 708, 316
+  size: 161, 194
+  orig: 161, 194
+  offset: 0, 0
+  index: -1
+pic/effect04
+  rotate: false
+  xy: 537, 2
+  size: 117, 102
+  orig: 117, 102
+  offset: 0, 0
+  index: -1
+pic/effect05
+  rotate: false
+  xy: 537, 106
+  size: 159, 175
+  orig: 159, 175
+  offset: 0, 0
+  index: -1
+pic/effect06
+  rotate: false
+  xy: 190, 280
+  size: 269, 230
+  orig: 269, 230
+  offset: 0, 0
+  index: -1
+pic/hair00
+  rotate: true
+  xy: 949, 276
+  size: 54, 62
+  orig: 54, 62
+  offset: 0, 0
+  index: -1
+pic/hair01
+  rotate: false
+  xy: 844, 53
+  size: 73, 66
+  orig: 73, 66
+  offset: 0, 0
+  index: -1
+pic/hair02
+  rotate: true
+  xy: 2, 6
+  size: 45, 108
+  orig: 45, 108
+  offset: 0, 0
+  index: -1
+pic/hair03
+  rotate: true
+  xy: 656, 7
+  size: 95, 109
+  orig: 95, 109
+  offset: 0, 0
+  index: -1
+pic/hair04
+  rotate: true
+  xy: 871, 332
+  size: 178, 139
+  orig: 178, 139
+  offset: 0, 0
+  index: -1
+pic/hair05
+  rotate: true
+  xy: 767, 5
+  size: 97, 75
+  orig: 97, 75
+  offset: 0, 0
+  index: -1
+pic/hair06
+  rotate: false
+  xy: 871, 274
+  size: 76, 56
+  orig: 76, 56
+  offset: 0, 0
+  index: -1
+pic/head
+  rotate: true
+  xy: 828, 121
+  size: 98, 93
+  orig: 98, 93
+  offset: 0, 0
+  index: -1
+pic/leg_left
+  rotate: false
+  xy: 2, 53
+  size: 186, 457
+  orig: 186, 457
+  offset: 0, 0
+  index: -1
+pic/leg_right
+  rotate: true
+  xy: 190, 61
+  size: 217, 238
+  orig: 217, 238
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+1010c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 86
+  size: 246, 356
+  orig: 246, 356
+  offset: 0, 0
+  index: -1
+bosom
+  rotate: false
+  xy: 132, 15
+  size: 113, 69
+  orig: 113, 69
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 360, 110
+  size: 44, 89
+  orig: 44, 89
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 888, 347
+  size: 56, 148
+  orig: 56, 148
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 2, 2
+  size: 82, 128
+  orig: 82, 128
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 2, 334
+  size: 161, 578
+  orig: 161, 578
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 582, 330
+  size: 165, 304
+  orig: 165, 304
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 360, 156
+  size: 196, 176
+  orig: 196, 176
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+1040.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 14
+  size: 39, 41
+  orig: 39, 41
+  offset: 0, 0
+  index: -1
+body01
+  rotate: true
+  xy: 69, 60
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 92, 50
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: false
+  xy: 206, 111
+  size: 30, 15
+  orig: 30, 15
+  offset: 0, 0
+  index: -1
+face_happy
+  rotate: false
+  xy: 105, 69
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+face_hurt
+  rotate: true
+  xy: 43, 24
+  size: 31, 18
+  orig: 31, 18
+  offset: 0, 0
+  index: -1
+face_normal
+  rotate: false
+  xy: 173, 109
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 57
+  size: 65, 69
+  orig: 65, 69
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 43, 7
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 2, 2
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 63, 9
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+left_hand2(3)
+  rotate: true
+  xy: 173, 93
+  size: 14, 27
+  orig: 14, 27
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 128, 49
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+left_leg02
+  rotate: false
+  xy: 79, 46
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 105, 52
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 173, 79
+  size: 22, 12
+  orig: 22, 12
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 238, 108
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 138, 77
+  size: 9, 4
+  orig: 9, 4
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 63, 22
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+right_hand2(6)
+  rotate: false
+  xy: 147, 98
+  size: 24, 28
+  orig: 24, 28
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 63, 36
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+right_leg02
+  rotate: false
+  xy: 9, 3
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 147, 81
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 69, 88
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

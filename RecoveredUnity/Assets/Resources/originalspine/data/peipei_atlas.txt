@@ -1,0 +1,62 @@
+
+peipei.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body01
+  rotate: false
+  xy: 343, 230
+  size: 162, 275
+  orig: 162, 275
+  offset: 0, 0
+  index: -1
+body02
+  rotate: false
+  xy: 132, 124
+  size: 130, 74
+  orig: 130, 74
+  offset: 0, 0
+  index: -1
+body03
+  rotate: true
+  xy: 264, 149
+  size: 83, 75
+  orig: 83, 75
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 343, 47
+  size: 181, 149
+  orig: 181, 149
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 132, 200
+  size: 80, 305
+  orig: 80, 305
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 123
+  size: 128, 382
+  orig: 128, 382
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 264, 234
+  size: 71, 271
+  orig: 71, 271
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 2, 18
+  size: 103, 339
+  orig: 103, 339
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,13 @@
+
+monsterDirection.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+monsterDirection
+  rotate: false
+  xy: 2, 2
+  size: 79, 69
+  orig: 79, 69
+  offset: 0, 0
+  index: -1

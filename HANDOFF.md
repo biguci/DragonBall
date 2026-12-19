@@ -13,8 +13,11 @@ Unity 6000.6.7f1, changeset b22767f04f04 (Unity Releases API đã trả đúng p
 IL2CPP metadata 108, native Android ARM64.
 
 ĐÃ GIẢI QUYẾT lỗi xuất scene. Không lặp lại kết luận cũ rằng generation23 còn chặn scene.
-- tools/normalize_scene.py re-encode bốn serialized file 23 sang22 bằng UnityPy;
-  đọc lại và so sánh payload từng object và tất cả external-reference paths.
+- tools/normalize_scene.py re-encode serialized file 23 sang22 bằng UnityPy;
+  đọc lại và so sánh payload, type ID từng object và tất cả external-reference paths.
+- Lượt --all-assets --resume đã kiểm tra8777 file, gồm cả tên hash ngắn và builtins.
+  .local/full-export22-complete/ExportedProject là export đầy đủ8771 Resources path.
+  reports/full-normalization.json giữ bằng chứng. Không dùng export8745 file cũ làm nguồn nữa.
 - python tools/normalize_scene.py <APK> exit0, output .local/normalized-scene22.
 - python tools/export_reference.py .local/normalized-scene22 --assetripper .tools/assetripper/AssetRipper.GUI.Free.exe --output .local/scene-export22 exit0.
 - AssetRipper xuất đúng một scene, 10 object. Server đã đóng trong finally.
@@ -42,6 +45,11 @@ bằng Unity-Technologies/uGUI branch6000.6, rồi thêm vào package manifest.
 
 python tools/inspect_sources.py <APK> exit0: 263 Lua compile-only, 0 lỗi.
 python tools/check_combat_lua.py exit0: 9/9 fixture Lua đạt.
+Lượt đầy đủ mới: python tools/scan_unity.py <APK> exit0,8777 file,0 thất bại.
+python tools/promote_resources.py <APK> exit0:12835 exported assets +48 raw TextAsset,
+không tạo alias thay thế; bỏ3 shader dummy và dùng3 shader đã dựng từGLES.
+python tools/preflight_ios.py sau promote exit2:0 Resources path thiếu,46 lớp còn thiếu.
+Full import report ở reports/full-resources.json; số byte promoted không bao gồm48 raw data.
 Chỉ mục managed đã sửa khóa type có namespace/nested owner, không gộp các <>c:
 793 TypeDef và3959 MethodDef thật, không phải số774/3883 của bản index trước.
 reports/native-methods.json chứa3959 địa chỉ native từ Cpp2IL AddressAttribute.
@@ -53,7 +61,7 @@ Python source mới đã compile() kiểm tra cú pháp. Không có Unity Editor
 python tools/preflight_ios.py exit2 (lỗi đúng):
 - scene_present=true;
 - 46 lớp MonoScript tham chiếu còn thiếu;
-- 8723 đường dẫn Resources còn thiếu;
+- đủ8771/8771 Resources paths trong project,0 đường dẫn còn thiếu;
 - gameplay body restoration chưa hoàn tất.
 Không đổi ready flag để đi qua gate. Không tạo ứng dụng camera trống và gọi là game.
 
@@ -62,7 +70,34 @@ Không đổi ready flag để đi qua gate. Không tạo ứng dụng camera tr
 OriginalOnlyNavigation là component khởi động của scene, script guid8e26a2326dbad96286467ead552fd161.
 Nó có1636 phương thức, chưa khôi phục implementation. OriginalBattle vàOriginalState cũng chưa đủ.
 Cpp2IL IL-recovery còn NoteDecompilerIssue, kiểu sai và mất tham chiếu native;
-OriginalOnlyNavigation::.cctor dài66416 byte bị bỏ qua.
+OriginalOnlyNavigation::.cctor dài66416 byte; patch đã nâng giới hạn30000→300000 để phân tích.
+Các DLL chẩn đoán chưa phải DLL runtime hợp lệ.
+
+Lượt mới: bản vá Cpp2IL build bằng Actions (net472 win-x64), chạy riêng type/serial.
+OriginalState:53 hàm, exit0; ILSpy exit0,339 NoteDecompilerIssue (trước496).
+OriginalBattle:175 hàm, exit0; ILSpy exit0,2454 issue (trước3554).
+OriginalOnlyNavigation:1636 hàm, exit0; ILSpy exit0,10946 issue (trước25344 và exit70).
+reports/native-recovery/*.diagnostic.cs.txt giữ raw source ngoài Assets;
+reports/managed-recovery-progress.json có hash và native unresolved call addresses.
+python tools/inspect_unresolved_thunks.py <APK> exit0:119 target chưa giải,
+11 PLT import xác nhận bằng ADRP/LDR/BR + ELF relocation, không đoán theo thứ tự.
+0x1CC8330 là__cxa_begin_catch,0x1CC8340 là__cxa_end_catch; các lỗi đó thuộc
+native exception handling, không phải thiếu hai phương thức gameplay.
+reports/unresolved-native-thunks.json lưu lệnh thật. Cần khôi phục CFG/EH và generic
+sharing; không xóa các call này để che lỗi decompiler.
+Nested constructor có thể là stub trong v3 do filter type; patch mới hỗ trợ cả+ và/.
+Không promote những file diagnostic này hoặc coi counter100% củaCpp2IL là source đúng.
+
+Patch chỉ áp dụng GC-barrier0xBA05C4, value-box0xBA06CC, static storage0x98 cho native SHA256
+2d2919ac46e667606eeb53570892151eef15b40e714bb5bd7559bd5c99d01e17.
+SHA được tính trước khiLibCpp2IL áp relocation. GOT/metadata-slot pass và SSA address folding
+cũng nằm trong ci/cpp2il-fixes/metadata-slots.patch.
+Lượt parallel toàn bộ v2 bị OutOfMemory, sau đó serial/type chạy đạt với gcServer=false.
+
+Ba shaderUI dựng lại từ GLES nguồn ở reports/native-shaders/;
+tools/restore_ui_shaders.py tạo ShaderLab và giữGUID củaexport đầy đủ.
+python Verification/check_shaders.py exit0:20/20 HLSL entrypoint biên dịch,0 diagnostics.
+Không phải Unity/Metal compilation hoặc kiểm tra iPhone.
 Không copy các .cs rỗng trong .local/scene-export22/ExportedProject/Assets/Scripts vào Assets.
 Các .cs.txt decompile chỉ là evidence.
 
@@ -78,18 +113,23 @@ rg workspace có4 lỗi access denied trong dependency dirs của project khác;
 - macos-15 chỉ chạy khi source sẵn sàng, cài Unity+iOS, activate license, exportXcode,
   xcodebuild physical iPhone unsigned, ci/package_ipa.py kiểm tra Mach-O và UnityFramework rồi zipIPA.
 Installer ci/install_unity_macos.py dùng UnityCLI1.4.0 official checksum, fixed Editor/changeset.
-Cần secret UNITY_LICENSE hợp lệ cho host build. Chưa truy cập được repo để biết secret có tồn tại không.
+Cần secret UNITY_LICENSE hợp lệ cho host build. API đã kiểm tra: hiện không có Actions secret.
+Ele nói không có license, yêu cầu tự tạo. Unity Personal cần kích hoạt qua tài khoảnUnity/Hub;
+không cóHub/license trên máy, chưa có tài khoảnUnity được xác thực. GitHub auth không cấp licenseUnity.
 Cú pháp UnityCLI đã đọc từ binary thật. Trên Windows, thử crossOS dry-run trả2
 CROSS_OS_INSTALL_UNSUPPORTED dù help ghi dry-run hỗ trợ. Không coi đó là cài macOS thành công.
 ci/install_unity_macos.py --plan exit0 chỉ in config; chưa cài Editor.
-Workflow chưa push/chạy; chưa có Xcode build và IPA.
+Workflow đã push/chạy; run50524712125 thất bại preflight, macOS build chưa chạy.
+Chưa có Xcode build và IPA. Không tạo license giả hoặc đổi preflight để tạo app trống.
 
 Origin https://github.com/biguci/DragonBall.git, local branch codex/ios-offline-recovery.
-Git CLI không có credential, GH_TOKEN/GITHUB_TOKEN không có. GCM github list không có account.
-ls-remote với URL thường và usernamebiguci đều lỗi thiếu credentials khi tắt prompt.
-GitHub API unauthenticated trả404; không kết luận repo không tồn tại.
+Git CLI đã xác thực qua GCM device login tài khoảnbiguci. Repo ban đầuprivate/empty,
+đã public theo yêu cầuEle bằng API PATCH private=false. HEAD đã push main vàcodex/ios-offline-recovery.
+tools/github_project.py dùng credentialGCM trong RAM, không in/lưu token.
+Build recovery-tool run50527850291 success, artifact17324859250 được download/kiểm SHA256:
+07bf1f492eea480fab3a3d16acca2705f657969f06ee59313641ca429943c655.
 Node_repl/CUA lỗi kernel assets os error3; reset node_repl rồi thử lại vẫn lỗi.
-Phiên GCM device login trước không xuất code, đã dừng đúng PID của phiên do agent tạo.
+GCM device login mới đã hoàn tất exit0; không lặp lại kết luận cũ auth blocked.
 Không đọc cookie/token Chrome. Ele đã mở Chrome/GitHub nhưng công cụ điều khiển chưa dùng được.
 
 # Dung lượng và artifact
@@ -101,7 +141,7 @@ lệnh xóa đã bị automatic approval review chặn ở lượt trước. Kh�
 
 # Điểm tiếp tục
 
-Cần tiếp tục khôi phục implementation của46 lớp và Resources còn thiếu, đặc biệt
+Cần tiếp tục khôi phục implementation của46 lớp, đặc biệt
 OriginalOnlyNavigation/OriginalBattle/OriginalState. Native address index, raw decompile và
 source runtime Lua/data đã sẵn. Để kiểm tra bằng Unity và build theo đường GitHub được Ele chọn,
-cần có xác thực GitHub cho repo và license build hợp lệ; không yêu cầu lại máy Mac riêng.
+cần source hoàn chỉnh và license build hợp lệ; GitHub đã đăng nhập, không yêu cầu lại máy Mac riêng.

@@ -1,6 +1,6 @@
 # DragonBall — khôi phục project iOS offline
 
-**Đã xuất scene và khôi phục tám lớp C#; chưa có game build được hoặc IPA.**
+**Repo đã public, scene và dữ liệu gốc đã xuất; tám lớp C# đã kiểm tra. Chưa có game build được hoặc IPA.**
 
 APK nguồn: `DRAGONBALL.apk`, 492.466.263 byte, Unity `6000.6.7f1`, IL2CPP metadata `108`.
 SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
@@ -13,7 +13,11 @@ SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
 - `OriginalLayout`, `OriginalNode`, `OriginalMailAttachment14`, `OriginalSummon141`,
   `PetOwn15`, `RuneLv15`: khai báo dữ liệu và constructor đã đối chiếu native.
 - MoonSharp DLL thật **2.0.0.0**, cùng phiên bản assembly quan sát trong APK.
-- 48 TextAsset runtime, 16.854.213 byte; 263 Lua nguyên bản được giữ riêng.
+- 48 TextAsset runtime, 16.854.213 byte, giữ byte gốc; 263 Lua nguyên bản được giữ riêng.
+- Project có đủ 8.771/8.771 đường dẫn Resources từ 8.777 serialized file; container phiên bản 23
+  được chuyển sang 22 sau khi so sánh payload, type ID và external-reference paths.
+- Ba shader UI được dựng lại từ các variant GLES gốc, không dùng shader rỗng của exporter.
+  20/20 entry point HLSL biên dịch bằng Windows D3DCompiler; chưa kiểm tra Unity/Metal.
 
 Các script gameplay rỗng do AssetRipper sinh ra không được đưa vào project.
 `reports/native-recovery/*.cs.txt` chỉ là tham chiếu decompile lỗi, không phải source build.
@@ -51,7 +55,7 @@ python tools/preflight_ios.py
 - Lua nguyên bản: **263/263** không lỗi cú pháp; kiểm tra công thức runtime bằng Lupa: **9/9** đạt.
 - `actionlint v1.7.12`: workflow hợp lệ, exit code `0`.
 - `preflight_ios.py`: exit code **2**, đúng với project chưa hoàn tất:
-  **46 lớp MonoScript** và **8.723 đường dẫn Resources** còn thiếu.
+  **46 lớp MonoScript** chưa được khôi phục; **0 đường dẫn Resources còn thiếu**.
 
 Kiểm tra C# là thực thi .NET/MoonSharp độc lập, chưa phải Unity Editor hoặc iPhone.
 Vector2 fixture nằm ngoài `Assets` và chỉ mô hình hóa lưu trữ hai float.
@@ -64,8 +68,17 @@ cần thiết khác cũng chưa đủ. Các lớp dữ liệu và bridge đã kh
 những hệ thống này.
 
 Cpp2IL tạo được IL phục vụ phân tích nhưng còn lệnh `NoteDecompilerIssue`, kiểu sai và
-tham chiếu native chưa giải; static constructor của `OriginalOnlyNavigation` dài
-66.416 byte bị công cụ bỏ qua. Mã đó không được dùng làm gameplay.
+tham chiếu native chưa giải. Bản vá nâng giới hạn static constructor của
+`OriginalOnlyNavigation` từ 30.000 lên 300.000 byte để phân tích hàm dài 66.416 byte.
+Đầu ra giải mã chưa đủ đúng để dùng làm gameplay.
+
+`ci/cpp2il-fixes/metadata-slots.patch` bổ sung indirect metadata, address folding,
+GC barrier/boxing và static field offset chỉ cho SHA-256 native đã đo. Cpp2IL vá được
+build thành công trên Actions. Chạy riêng `OriginalState` xử lý 53 hàm, exit 0, nhưng
+ILSpy vẫn có 339 `NoteDecompilerIssue`: con số "100% decompiled" của Cpp2IL không
+có nghĩa source hoàn chỉnh. Các DLL phân tích và stub không nằm trong Unity Assets.
+`OriginalBattle` còn 2.454 lỗi đánh dấu; `OriginalOnlyNavigation` còn 10.946.
+Đầu ra cả ba type được lưu tại `reports/native-recovery/*.diagnostic.cs.txt`.
 
 Chỉ mục metadata dùng tên đầy đủ của type lồng nhau, tránh gộp các lớp compiler-generated:
 **793 type / 3.959 method** trong `Assembly-CSharp`. Tất cả địa chỉ native hiện có
@@ -84,7 +97,11 @@ Installer dùng Unity CLI **1.4.0**, kiểm tra SHA-256 binary theo manifest ch�
 changeset Editor **b22767f04f04** và dung lượng đĩa trước khi cài.
 Cú pháp CLI đã kiểm tra bằng executable thật; **chưa thực hiện cài Editor trên macOS**.
 Job build cần secret `UNITY_LICENSE` hợp lệ cho máy build. Hiện source preflight chưa đạt,
-và Git CLI chưa xác thực với repo nên workflow chưa được push hoặc chạy.
+repo đã public và workflow đã được push/chạy. Run iOS `50524712125` dừng ở preflight;
+chưa chạy Unity/Xcode. GitHub Actions secrets hiện chưa có Unity license.
+License cần được Unity cấp qua tài khoản và phương thức kích hoạt được hỗ trợ;
+đăng nhập GitHub không tự tạo license Unity.
+Unity Personal kích hoạt bằng đăng nhập Hub theo [hướng dẫn Unity](https://docs.unity.com/en-us/hub/manage-license).
 
 Artifact IPA, khi build thật thành công, mang tên `DragonBall-offline-unsigned.ipa`;
 cần ký trước khi cài lên iPhone. Chưa có artifact này trong repo hoặc trên máy.

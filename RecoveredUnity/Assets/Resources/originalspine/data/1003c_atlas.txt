@@ -1,0 +1,62 @@
+
+1003c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 348, 70
+  size: 222, 85
+  orig: 222, 85
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 351, 157
+  size: 235, 63
+  orig: 235, 63
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 690, 240
+  size: 270, 299
+  orig: 270, 299
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 221
+  size: 347, 289
+  orig: 347, 289
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 690, 2
+  size: 272, 236
+  orig: 272, 236
+  offset: 0, 0
+  index: -1
+leg
+  rotate: true
+  xy: 351, 222
+  size: 288, 337
+  orig: 288, 337
+  offset: 0, 0
+  index: -1
+light
+  rotate: false
+  xy: 2, 51
+  size: 175, 168
+  orig: 175, 168
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 179, 93
+  size: 167, 126
+  orig: 167, 126
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,69 @@
+
+NO19.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 391, 246
+  size: 279, 251
+  orig: 279, 251
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 881, 336
+  size: 136, 161
+  orig: 136, 161
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 672, 240
+  size: 137, 74
+  orig: 137, 74
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 672, 316
+  size: 207, 181
+  orig: 207, 181
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 2, 2
+  size: 138, 166
+  orig: 138, 166
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 560, 120
+  size: 109, 124
+  orig: 109, 124
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 170, 9
+  size: 147, 131
+  orig: 147, 131
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 2, 142
+  size: 387, 355
+  orig: 387, 355
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 391, 84
+  size: 160, 167
+  orig: 160, 167
+  offset: 0, 0
+  index: -1

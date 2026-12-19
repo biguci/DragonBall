@@ -1,0 +1,27 @@
+
+zhuangbei_duanzao.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 244, 128
+  orig: 244, 128
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 2, 132
+  size: 389, 310
+  orig: 389, 310
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 393, 434
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

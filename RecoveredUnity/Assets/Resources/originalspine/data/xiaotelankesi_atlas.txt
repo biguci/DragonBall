@@ -1,0 +1,76 @@
+
+xiaotelankesi.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt01
+  rotate: false
+  xy: 239, 139
+  size: 209, 76
+  orig: 209, 76
+  offset: 0, 0
+  index: -1
+belt02
+  rotate: true
+  xy: 790, 194
+  size: 81, 166
+  orig: 81, 166
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 131
+  size: 235, 370
+  orig: 235, 370
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 167, 3
+  size: 139, 126
+  orig: 139, 126
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 450, 135
+  size: 48, 80
+  orig: 48, 80
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 239, 217
+  size: 260, 284
+  orig: 260, 284
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 501, 203
+  size: 127, 287
+  orig: 127, 287
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 806, 277
+  size: 172, 224
+  orig: 172, 224
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 2, 2
+  size: 163, 127
+  orig: 163, 127
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 501, 332
+  size: 303, 169
+  orig: 303, 169
+  offset: 0, 0
+  index: -1

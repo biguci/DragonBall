@@ -1,0 +1,83 @@
+
+1906c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 238, 704
+  size: 261, 306
+  orig: 261, 306
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 669
+  size: 234, 341
+  orig: 234, 341
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 2, 2
+  size: 158, 96
+  orig: 158, 96
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 501, 716
+  size: 217, 294
+  orig: 217, 294
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 266, 565
+  size: 99, 137
+  orig: 99, 137
+  offset: 0, 0
+  index: -1
+left_wing
+  rotate: false
+  xy: 151, 485
+  size: 113, 182
+  orig: 113, 182
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 2, 100
+  size: 173, 183
+  orig: 173, 183
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 151, 325
+  size: 144, 158
+  orig: 144, 158
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 2, 285
+  size: 147, 382
+  orig: 147, 382
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 871, 701
+  size: 143, 309
+  orig: 143, 309
+  offset: 0, 0
+  index: -1
+right_wing
+  rotate: true
+  xy: 720, 701
+  size: 309, 149
+  orig: 309, 149
+  offset: 0, 0
+  index: -1

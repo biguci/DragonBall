@@ -1,0 +1,48 @@
+
+huodong_fanpai.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2, 243
+  size: 239, 257
+  orig: 239, 257
+  offset: 0, 0
+  index: -1
+1-1
+  rotate: true
+  xy: 563, 243
+  size: 239, 300
+  orig: 239, 300
+  offset: 0, 0
+  index: -1
+1-2
+  rotate: true
+  xy: 2, 2
+  size: 239, 300
+  orig: 239, 300
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 261, 243
+  size: 239, 300
+  orig: 239, 300
+  offset: 0, 0
+  index: -1
+2-1
+  rotate: true
+  xy: 304, 2
+  size: 239, 300
+  orig: 239, 300
+  offset: 0, 0
+  index: -1
+2-2
+  rotate: true
+  xy: 606, 2
+  size: 239, 257
+  orig: 239, 257
+  offset: 0, 0
+  index: -1

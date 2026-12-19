@@ -238,10 +238,10 @@ index 26ad284..d4a2a1b 100644
  
      private List<AssemblyDefinition> BuildStubAssemblies(ApplicationAnalysisContext context)
 diff --git a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs
-index 27d1e9b..58cbe3e 100644
+index 27d1e9b..2a01be1 100644
 --- a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs
 +++ b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs
-@@ -42,6 +42,12 @@ public class AsmResolverDllOutputFormatIlRecovery : AsmResolverDllOutputFormat
+@@ -42,6 +42,13 @@ public class AsmResolverDllOutputFormatIlRecovery : AsmResolverDllOutputFormat
          var shouldSkip = moduleName.StartsWith("UnityEngine.") || moduleName.StartsWith("Unity.") ||
                           moduleName.StartsWith("System.") || moduleName == "System" ||
                           moduleName.StartsWith("mscorlib");
@@ -250,7 +250,8 @@ index 27d1e9b..58cbe3e 100644
 +        if (!string.IsNullOrEmpty(recoveryType))
 +            shouldSkip |= moduleName != "Assembly-CSharp" && moduleName != "Assembly-CSharp.dll"
 +                || !(methodDefinition.DeclaringType!.FullName == recoveryType
-+                    || methodDefinition.DeclaringType.FullName.StartsWith(recoveryType + "/"));
++                    || methodDefinition.DeclaringType.FullName.StartsWith(recoveryType + "/")
++                    || methodDefinition.DeclaringType.FullName.StartsWith(recoveryType + "+"));
  
          if (!methodDefinition.IsManagedMethodWithBody())
              return;

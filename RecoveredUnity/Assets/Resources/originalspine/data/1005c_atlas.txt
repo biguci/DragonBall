@@ -1,0 +1,41 @@
+
+1005c.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 244, 232
+  size: 203, 275
+  orig: 203, 275
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 449, 466
+  size: 58, 41
+  orig: 58, 41
+  offset: 0, 0
+  index: -1
+hand
+  rotate: false
+  xy: 2, 123
+  size: 184, 125
+  orig: 184, 125
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 250
+  size: 240, 257
+  orig: 240, 257
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 188, 96
+  size: 172, 134
+  orig: 172, 134
+  offset: 0, 0
+  index: -1

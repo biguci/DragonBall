@@ -1,0 +1,83 @@
+
+1016c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 364
+  size: 399, 653
+  orig: 399, 653
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 2, 53
+  size: 112, 218
+  orig: 112, 218
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 403, 570
+  size: 118, 165
+  orig: 118, 165
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 167
+  size: 256, 195
+  orig: 256, 195
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 403, 737
+  size: 118, 280
+  orig: 118, 280
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 523, 799
+  size: 171, 218
+  orig: 171, 218
+  offset: 0, 0
+  index: -1
+left_hand2
+  rotate: false
+  xy: 2, 2
+  size: 100, 49
+  orig: 100, 49
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 523, 693
+  size: 139, 104
+  orig: 139, 104
+  offset: 0, 0
+  index: -1
+right_hand2
+  rotate: false
+  xy: 696, 931
+  size: 99, 86
+  orig: 99, 86
+  offset: 0, 0
+  index: -1
+right_hand3
+  rotate: false
+  xy: 403, 494
+  size: 110, 74
+  orig: 110, 74
+  offset: 0, 0
+  index: -1
+rigt_foot
+  rotate: true
+  xy: 260, 192
+  size: 170, 134
+  orig: 170, 134
+  offset: 0, 0
+  index: -1

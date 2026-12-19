@@ -1,0 +1,153 @@
+
+1072c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 586
+  size: 225, 222
+  orig: 225, 222
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 2, 358
+  size: 219, 226
+  orig: 219, 226
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 229, 571
+  size: 163, 154
+  orig: 163, 154
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 491, 604
+  size: 124, 106
+  orig: 124, 106
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 369, 491
+  size: 68, 73
+  orig: 68, 73
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 527, 872
+  size: 148, 188
+  orig: 148, 188
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 721, 767
+  size: 104, 165
+  orig: 104, 165
+  offset: 0, 0
+  index: -1
+left_thigh
+  rotate: true
+  xy: 446, 730
+  size: 140, 150
+  orig: 140, 150
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: true
+  xy: 394, 566
+  size: 159, 95
+  orig: 159, 95
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 599, 630
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 888, 791
+  size: 66, 92
+  orig: 66, 92
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 717, 873
+  size: 147, 187
+  orig: 147, 187
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 906, 859
+  size: 106, 161
+  orig: 106, 161
+  offset: 0, 0
+  index: -1
+right_thigh
+  rotate: false
+  xy: 223, 407
+  size: 144, 162
+  orig: 144, 162
+  offset: 0, 0
+  index: -1
+spark01
+  rotate: false
+  xy: 150, 187
+  size: 124, 169
+  orig: 124, 169
+  offset: 0, 0
+  index: -1
+spark02
+  rotate: false
+  xy: 271, 883
+  size: 254, 137
+  orig: 254, 137
+  offset: 0, 0
+  index: -1
+spark03
+  rotate: false
+  xy: 2, 132
+  size: 146, 224
+  orig: 146, 224
+  offset: 0, 0
+  index: -1
+spark04
+  rotate: false
+  xy: 598, 742
+  size: 121, 128
+  orig: 121, 128
+  offset: 0, 0
+  index: -1
+spark05
+  rotate: false
+  xy: 2, 2
+  size: 187, 128
+  orig: 187, 128
+  offset: 0, 0
+  index: -1
+spark06
+  rotate: false
+  xy: 271, 727
+  size: 173, 154
+  orig: 173, 154
+  offset: 0, 0
+  index: -1
+spark07
+  rotate: false
+  xy: 2, 810
+  size: 267, 210
+  orig: 267, 210
+  offset: 0, 0
+  index: -1

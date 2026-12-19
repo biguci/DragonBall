@@ -1,0 +1,55 @@
+
+1047c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 581, 308
+  size: 345, 174
+  orig: 345, 174
+  offset: 0, 0
+  index: -1
+foot
+  rotate: false
+  xy: 2, 128
+  size: 577, 354
+  orig: 577, 354
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 2
+  size: 124, 238
+  orig: 124, 238
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 691, 234
+  size: 82, 72
+  orig: 82, 72
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 242, 30
+  size: 96, 144
+  orig: 96, 144
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 928, 385
+  size: 97, 82
+  orig: 97, 82
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 581, 173
+  size: 108, 133
+  orig: 108, 133
+  offset: 0, 0
+  index: -1

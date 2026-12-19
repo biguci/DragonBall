@@ -6,6 +6,7 @@ import json
 import logging
 from pathlib import Path
 import re
+import struct
 import sys
 import zipfile
 
@@ -25,10 +26,17 @@ def main():
     types = Counter()
     records, failures, text_assets = [], [], []
     with zipfile.ZipFile(args.apk) as apk:
-        files = [i for i in apk.infolist() if i.filename.startswith("assets/bin/Data/")
-                 and (re.fullmatch(r"[0-9a-f]{32}", i.filename.rsplit("/", 1)[-1])
-                      or i.filename.endswith(".assets")
-                      or i.filename.rsplit("/", 1)[-1] in ("globalgamemanagers", "level0"))]
+        files = []
+        for info in apk.infolist():
+            if not info.filename.startswith("assets/bin/Data/") or info.is_dir():
+                continue
+            short = info.filename.removeprefix("assets/bin/Data/")
+            if short.startswith("Managed/") or re.search(r"\.split\d+$", short) or short.endswith((".resource", ".resS")):
+                continue
+            with apk.open(info) as stream:
+                header = stream.read(20)
+            if len(header) == 20 and struct.unpack_from(">I", header, 8)[0] in (22, 23):
+                files.append(info)
         split_groups = {}
         for info in apk.infolist():
             match = re.fullmatch(r"(assets/bin/Data/.+)\.split(\d+)", info.filename)

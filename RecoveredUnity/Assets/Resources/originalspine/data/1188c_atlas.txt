@@ -1,0 +1,20 @@
+
+1188c.png
+size: 832, 720
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+portrait
+  rotate: false
+  xy: 2, 2
+  size: 412, 712
+  orig: 412, 712
+  offset: 0, 0
+  index: -1
+aura
+  rotate: false
+  xy: 422, 2
+  size: 400, 700
+  orig: 400, 700
+  offset: 0, 0
+  index: -1

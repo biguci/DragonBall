@@ -1,0 +1,41 @@
+
+3000.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A1
+  rotate: true
+  xy: 2, 77
+  size: 160, 313
+  orig: 160, 313
+  offset: 0, 0
+  index: -1
+A2
+  rotate: false
+  xy: 2, 12
+  size: 215, 63
+  orig: 215, 63
+  offset: 0, 0
+  index: -1
+A3
+  rotate: true
+  xy: 317, 22
+  size: 215, 63
+  orig: 215, 63
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 2, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 382, 199
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

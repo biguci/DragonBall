@@ -1,0 +1,76 @@
+
+sadan.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt01
+  rotate: false
+  xy: 78, 90
+  size: 191, 47
+  orig: 191, 47
+  offset: 0, 0
+  index: -1
+belt02
+  rotate: true
+  xy: 2, 2
+  size: 135, 74
+  orig: 135, 74
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 746, 258
+  size: 252, 265
+  orig: 252, 265
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 581, 9
+  size: 163, 190
+  orig: 163, 190
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 603, 321
+  size: 189, 139
+  orig: 189, 139
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 139
+  size: 204, 371
+  orig: 204, 371
+  offset: 0, 0
+  index: -1
+pelvis01
+  rotate: false
+  xy: 271, 3
+  size: 308, 178
+  orig: 308, 178
+  offset: 0, 0
+  index: -1
+pelvis02
+  rotate: true
+  xy: 444, 201
+  size: 309, 157
+  orig: 309, 157
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 746, 13
+  size: 180, 243
+  orig: 180, 243
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 208, 183
+  size: 234, 327
+  orig: 234, 327
+  offset: 0, 0
+  index: -1

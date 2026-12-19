@@ -1,0 +1,538 @@
+{
+  "events": [
+    {
+      "key": "TT:online",
+      "title": "Thưởng Online",
+      "type": "online",
+      "label": "Online hôm nay (phút):",
+      "rows": [
+        {
+          "need": 10,
+          "reward": "money,100000;rmb,20"
+        },
+        {
+          "need": 30,
+          "reward": "rmb,50;item,8701,5;item,8802,5"
+        },
+        {
+          "need": 60,
+          "reward": "item,8773,2;item,8774,2;money,200000"
+        },
+        {
+          "need": 90,
+          "reward": "rmb,100;item,8702,5;item,8802,5"
+        },
+        {
+          "need": 120,
+          "reward": "item,8774,3;item,8007,2;rmb,100"
+        },
+        {
+          "need": 180,
+          "reward": "rmb,200;item,8774,5;item,8008,1;item,8802,10"
+        }
+      ]
+    },
+    {
+      "key": "TT:login",
+      "title": "Quà Đăng Nhập",
+      "type": "login",
+      "label": "Ngày đăng nhập:",
+      "rows": [
+        {
+          "need": 1,
+          "reward": "rmb,200;money,500000;item,8802,5"
+        },
+        {
+          "need": 2,
+          "reward": "item,8774,5;item,8702,5"
+        },
+        {
+          "need": 3,
+          "reward": "rmb,300;item,8007,3;item,8802,10"
+        },
+        {
+          "need": 4,
+          "reward": "money,1000000;item,8773,5"
+        },
+        {
+          "need": 5,
+          "reward": "item,8774,8;item,8008,2;item,8802,10"
+        },
+        {
+          "need": 6,
+          "reward": "rmb,500;item,8703,5"
+        },
+        {
+          "need": 7,
+          "reward": "rmb,1000;item,8865,1;item,8783,1;item,8802,20"
+        }
+      ]
+    },
+    {
+      "key": "TT:rechargeSum",
+      "title": "Tổng Nạp",
+      "type": "recharge_sum",
+      "label": "Đã nạp:",
+      "rows": [
+        {
+          "need": 2000,
+          "reward": "item,8784,1;item,8009,5;rmb,1000"
+        },
+        {
+          "need": 5000,
+          "reward": "item,8784,1;item,8865,2;rmb,2500"
+        },
+        {
+          "need": 10000,
+          "reward": "item,8784,2;item,8009,10;rmb,5000"
+        },
+        {
+          "need": 20000,
+          "reward": "item,8784,3;item,8865,5;rmb,10000"
+        }
+      ]
+    },
+    {
+      "key": "TT:rechargeOnce",
+      "title": "Nạp Đơn",
+      "type": "recharge_single",
+      "label": "Nạp 1 lần:",
+      "rows": [
+        {
+          "need": 60,
+          "reward": "rmb,60;money,500000"
+        },
+        {
+          "need": 300,
+          "reward": "item,8774,5;rmb,300"
+        },
+        {
+          "need": 980,
+          "reward": "item,8783,1;rmb,1000"
+        }
+      ]
+    },
+    {
+      "key": "TT:rechargeSign",
+      "title": "Nạp ký tên",
+      "type": "recharge_sign",
+      "label": "Ngày đã nạp:",
+      "rows": [
+        {
+          "need": 1,
+          "reward": "rmb,200;item,8774,2"
+        },
+        {
+          "need": 3,
+          "reward": "item,8774,5;item,8008,2"
+        },
+        {
+          "need": 5,
+          "reward": "rmb,800;item,8865,1"
+        },
+        {
+          "need": 7,
+          "reward": "item,8784,1;rmb,1500"
+        }
+      ]
+    },
+    {
+      "key": "TT:spend",
+      "title": "Tiêu Hằng Ngày",
+      "type": "spend_daily",
+      "label": "Đã tiêu hôm nay:",
+      "rows": [
+        {
+          "need": 100,
+          "reward": "money,200000;item,8701,5"
+        },
+        {
+          "need": 300,
+          "reward": "item,8774,2;rmb,30;item,8802,5"
+        },
+        {
+          "need": 600,
+          "reward": "rmb,80;item,8702,5"
+        },
+        {
+          "need": 1000,
+          "reward": "item,8774,4;item,8007,2;item,8802,10"
+        },
+        {
+          "need": 2000,
+          "reward": "rmb,300;item,8008,2"
+        },
+        {
+          "need": 5000,
+          "reward": "item,8783,1;item,8865,1;rmb,500;item,8802,20"
+        }
+      ]
+    },
+    {
+      "key": "TT:exchange",
+      "title": "Tìm Ngọc Rồng",
+      "type": "exchange",
+      "label": "Radar Ngọc Rồng rơi khi thắng ải chính tuyến (ải thường 20%, ải tinh anh 35%)",
+      "rows": [
+        {
+          "need": 5,
+          "cost": 8802,
+          "limit": 20,
+          "reward": "item,8774,1"
+        },
+        {
+          "need": 5,
+          "cost": 8802,
+          "limit": 20,
+          "reward": "item,8773,1"
+        }
+      ]
+    },
+    {
+      "key": "TT:limitPack",
+      "title": "Gói Giới Hạn Thời Gian",
+      "type": "buy",
+      "label": "Kim Cương đang có:",
+      "rows": [
+        {
+          "need": 0,
+          "cost": 60,
+          "limit": 1,
+          "reward": "item,8007,2;money,500000"
+        },
+        {
+          "need": 0,
+          "cost": 198,
+          "limit": 1,
+          "reward": "item,8008,1;item,8703,2"
+        },
+        {
+          "need": 0,
+          "cost": 498,
+          "limit": 1,
+          "reward": "item,8009,1;item,8774,2"
+        },
+        {
+          "need": 0,
+          "cost": 998,
+          "limit": 1,
+          "reward": "item,8009,2;item,8774,5;item,8773,5"
+        }
+      ]
+    },
+    {
+      "key": "TT:stamina",
+      "title": "Stamina",
+      "type": "stamina",
+      "label": "Giờ hiện tại:",
+      "rows": [
+        {
+          "need": 12,
+          "cost": 0,
+          "limit": 1,
+          "reward": "power,60"
+        },
+        {
+          "need": 18,
+          "cost": 0,
+          "limit": 1,
+          "reward": "power,60"
+        },
+        {
+          "need": 21,
+          "cost": 0,
+          "limit": 1,
+          "reward": "power,60"
+        }
+      ]
+    },
+    {
+      "key": "TT:rechargeWeek",
+      "title": "Nạp Hằng Tuần",
+      "type": "recharge_week",
+      "label": "Đã nạp tuần này:",
+      "rows": [
+        {
+          "need": 1000,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8774,2;rmb,300"
+        },
+        {
+          "need": 3000,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8774,5;item,8009,2"
+        },
+        {
+          "need": 6000,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8773,10;item,8009,5"
+        },
+        {
+          "need": 10000,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8865,2;item,8009,8"
+        }
+      ]
+    },
+    {
+      "key": "TT:northKai",
+      "title": "Tu Luyện North Kai",
+      "type": "train_total",
+      "label": "Tổng cấp tu luyện:",
+      "rows": [
+        {
+          "need": 50,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8702,5;money,1000000"
+        },
+        {
+          "need": 100,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8703,3;item,8008,1"
+        },
+        {
+          "need": 200,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8703,5;item,8009,1"
+        },
+        {
+          "need": 300,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8774,5;item,8009,2"
+        },
+        {
+          "need": 500,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8865,1;item,8009,3"
+        }
+      ]
+    },
+    {
+      "key": "TT:bigReward",
+      "title": "Thưởng Lớn",
+      "type": "buy",
+      "label": "Kim Cương đang có:",
+      "rows": [
+        {
+          "need": 0,
+          "cost": 20000,
+          "limit": 1,
+          "reward": "item,8066,1"
+        },
+        {
+          "need": 0,
+          "cost": 20000,
+          "limit": 1,
+          "reward": "item,8048,1"
+        },
+        {
+          "need": 0,
+          "cost": 20000,
+          "limit": 1,
+          "reward": "item,8067,1"
+        },
+        {
+          "need": 0,
+          "cost": 20000,
+          "limit": 1,
+          "reward": "item,8795,1"
+        },
+        {
+          "need": 0,
+          "cost": 20000,
+          "limit": 1,
+          "reward": "item,8035,1"
+        },
+        {
+          "need": 0,
+          "cost": 20000,
+          "limit": 1,
+          "reward": "item,8036,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8015,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8016,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8034,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8056,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8085,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8796,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8862,1"
+        },
+        {
+          "need": 0,
+          "cost": 10000,
+          "limit": 1,
+          "reward": "item,8794,1"
+        }
+      ]
+    },
+    {
+      "key": "TT:tgLogin",
+      "title": "Thanksgiving Login",
+      "type": "login",
+      "label": "Ngày đăng nhập:",
+      "rows": [
+        {
+          "need": 1,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,5"
+        },
+        {
+          "need": 2,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,10"
+        },
+        {
+          "need": 3,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,15"
+        },
+        {
+          "need": 4,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,20"
+        },
+        {
+          "need": 5,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,25"
+        },
+        {
+          "need": 6,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,30"
+        },
+        {
+          "need": 7,
+          "cost": 0,
+          "limit": 0,
+          "reward": "item,8125,35"
+        }
+      ]
+    },
+    {
+      "key": "TT:universal",
+      "title": "Mảnh vạn năng",
+      "type": "exchange",
+      "label": "Mảnh vạn năng đổi lấy mảnh anh hùng 7 sao",
+      "rows": [
+        {
+          "need": 10,
+          "cost": 8165,
+          "limit": 5,
+          "reward": "item,8097,10"
+        },
+        {
+          "need": 10,
+          "cost": 8165,
+          "limit": 5,
+          "reward": "item,8099,10"
+        },
+        {
+          "need": 10,
+          "cost": 8165,
+          "limit": 5,
+          "reward": "item,8101,10"
+        },
+        {
+          "need": 10,
+          "cost": 8165,
+          "limit": 5,
+          "reward": "item,8103,10"
+        },
+        {
+          "need": 10,
+          "cost": 8165,
+          "limit": 5,
+          "reward": "item,8105,10"
+        },
+        {
+          "need": 10,
+          "cost": 8165,
+          "limit": 5,
+          "reward": "item,8107,10"
+        }
+      ]
+    },
+    {
+      "key": "TT:spendRank",
+      "title": "BXH Tiêu Phí",
+      "type": "rank_spend",
+      "label": "Đã tiêu hôm nay:",
+      "rows": [
+        {
+          "need": 1,
+          "cost": 1,
+          "limit": 0,
+          "reward": "item,8865,3;item,8009,5;rmb,1000"
+        },
+        {
+          "need": 3,
+          "cost": 2,
+          "limit": 0,
+          "reward": "item,8865,2;item,8009,3"
+        },
+        {
+          "need": 10,
+          "cost": 4,
+          "limit": 0,
+          "reward": "item,8865,1;item,8009,2"
+        },
+        {
+          "need": 50,
+          "cost": 11,
+          "limit": 0,
+          "reward": "item,8774,5;item,8008,2"
+        }
+      ]
+    }
+  ]
+}

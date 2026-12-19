@@ -1,0 +1,13 @@
+
+1068c.png
+size: 363,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+the
+  rotate: false
+  xy: 2, 2
+  size: 359, 523
+  orig: 359, 523
+  offset: 0, 0
+  index: -1

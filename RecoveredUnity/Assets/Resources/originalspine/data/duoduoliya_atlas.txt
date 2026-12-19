@@ -1,0 +1,55 @@
+
+duoduoliya.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 138
+  size: 382, 369
+  orig: 382, 369
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 153, 2
+  size: 129, 134
+  orig: 129, 134
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 777, 194
+  size: 148, 116
+  orig: 148, 116
+  offset: 0, 0
+  index: -1
+legs
+  rotate: false
+  xy: 386, 312
+  size: 549, 195
+  orig: 549, 195
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 2, 2
+  size: 134, 149
+  orig: 134, 149
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 386, 133
+  size: 177, 204
+  orig: 177, 204
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 592, 146
+  size: 183, 164
+  orig: 183, 164
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+1069c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 255
+  size: 168, 267
+  orig: 168, 267
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 426, 802
+  size: 107, 127
+  orig: 107, 127
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 2, 106
+  size: 124, 147
+  orig: 124, 147
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 195, 726
+  size: 229, 203
+  orig: 229, 203
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 524
+  size: 191, 405
+  orig: 191, 405
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 2, 2
+  size: 119, 102
+  orig: 119, 102
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 426, 732
+  size: 63, 68
+  orig: 63, 68
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 195, 546
+  size: 224, 178
+  orig: 224, 178
+  offset: 0, 0
+  index: -1

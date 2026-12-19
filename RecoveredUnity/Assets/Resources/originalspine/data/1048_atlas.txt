@@ -1,0 +1,146 @@
+
+1048.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 102, 19
+  size: 35, 29
+  orig: 35, 29
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 109, 9
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: true
+  xy: 159, 25
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+face_happy
+  rotate: false
+  xy: 182, 27
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+face_hurt
+  rotate: false
+  xy: 210, 27
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+face_normal
+  rotate: false
+  xy: 159, 2
+  size: 28, 21
+  orig: 28, 21
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 62, 19
+  size: 38, 35
+  orig: 38, 35
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 133, 12
+  size: 42, 24
+  orig: 42, 24
+  offset: 0, 0
+  index: -1
+hair03
+  rotate: false
+  xy: 2, 2
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+hair04
+  rotate: false
+  xy: 207, 6
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hair05
+  rotate: false
+  xy: 189, 2
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 19
+  size: 107, 58
+  orig: 107, 58
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 28, 3
+  size: 14, 23
+  orig: 14, 23
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 86, 5
+  size: 12, 21
+  orig: 12, 21
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 17, 2
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: true
+  xy: 238, 28
+  size: 26, 16
+  orig: 26, 16
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 227, 7
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 65, 4
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 53, 3
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 65, 56
+  size: 187, 70
+  orig: 187, 70
+  offset: 0, 0
+  index: -1

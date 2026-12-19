@@ -1,0 +1,76 @@
+
+1013c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt_left
+  rotate: false
+  xy: 926, 364
+  size: 37, 142
+  orig: 37, 142
+  offset: 0, 0
+  index: -1
+belt_right
+  rotate: false
+  xy: 676, 2
+  size: 53, 116
+  orig: 53, 116
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 2, 33
+  size: 473, 672
+  orig: 473, 672
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 676, 260
+  size: 168, 246
+  orig: 168, 246
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 755, 158
+  size: 83, 100
+  orig: 83, 100
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 965, 440
+  size: 57, 66
+  orig: 57, 66
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 846, 281
+  size: 76, 90
+  orig: 76, 90
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 924, 302
+  size: 58, 60
+  orig: 58, 60
+  offset: 0, 0
+  index: -1
+shoulder_left
+  rotate: false
+  xy: 676, 120
+  size: 77, 138
+  orig: 77, 138
+  offset: 0, 0
+  index: -1
+shoulder_right
+  rotate: false
+  xy: 846, 373
+  size: 78, 133
+  orig: 78, 133
+  offset: 0, 0
+  index: -1

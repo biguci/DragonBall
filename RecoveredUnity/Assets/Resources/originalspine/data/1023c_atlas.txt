@@ -1,0 +1,62 @@
+
+1023c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+armor
+  rotate: true
+  xy: 627, 126
+  size: 185, 241
+  orig: 185, 241
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 2
+  size: 370, 497
+  orig: 370, 497
+  offset: 0, 0
+  index: -1
+foot
+  rotate: false
+  xy: 374, 16
+  size: 247, 238
+  orig: 247, 238
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 880, 323
+  size: 133, 176
+  orig: 133, 176
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 627, 313
+  size: 251, 186
+  orig: 251, 186
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 623, 38
+  size: 86, 127
+  orig: 86, 127
+  offset: 0, 0
+  index: -1
+leg
+  rotate: false
+  xy: 374, 256
+  size: 251, 243
+  orig: 251, 243
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 752, 26
+  size: 110, 98
+  orig: 110, 98
+  offset: 0, 0
+  index: -1

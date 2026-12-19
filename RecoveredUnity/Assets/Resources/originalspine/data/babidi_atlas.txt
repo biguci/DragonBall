@@ -1,0 +1,34 @@
+
+babidi.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 218
+  size: 371, 396
+  orig: 371, 396
+  offset: 0, 0
+  index: -1
+cloak
+  rotate: false
+  xy: 2, 616
+  size: 543, 399
+  orig: 543, 399
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 547, 631
+  size: 323, 384
+  orig: 323, 384
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 2, 2
+  size: 105, 214
+  orig: 105, 214
+  offset: 0, 0
+  index: -1

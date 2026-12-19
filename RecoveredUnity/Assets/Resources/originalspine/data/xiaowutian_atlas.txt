@@ -1,0 +1,76 @@
+
+xiaowutian.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt01
+  rotate: false
+  xy: 432, 191
+  size: 118, 57
+  orig: 118, 57
+  offset: 0, 0
+  index: -1
+belt02
+  rotate: true
+  xy: 360, 12
+  size: 134, 68
+  orig: 134, 68
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 177
+  size: 263, 332
+  orig: 263, 332
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: true
+  xy: 2, 2
+  size: 173, 197
+  orig: 173, 197
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 267, 148
+  size: 100, 163
+  orig: 100, 163
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 267, 250
+  size: 277, 259
+  orig: 277, 259
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 546, 280
+  size: 176, 229
+  orig: 176, 229
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 201, 23
+  size: 123, 157
+  orig: 123, 157
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 855, 299
+  size: 129, 210
+  orig: 129, 210
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 724, 286
+  size: 129, 223
+  orig: 129, 223
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+sibobiqi.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 23
+  size: 272, 418
+  orig: 272, 418
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 761, 72
+  size: 106, 148
+  orig: 106, 148
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 493, 2
+  size: 184, 266
+  orig: 184, 266
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 276, 81
+  size: 215, 360
+  orig: 215, 360
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 493, 188
+  size: 253, 253
+  orig: 253, 253
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 748, 222
+  size: 219, 256
+  orig: 219, 256
+  offset: 0, 0
+  index: -1

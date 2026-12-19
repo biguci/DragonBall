@@ -1,0 +1,83 @@
+
+1073c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 602, 715
+  size: 293, 294
+  orig: 293, 294
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 230, 417
+  size: 39, 104
+  orig: 39, 104
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 2, 523
+  size: 317, 486
+  orig: 317, 486
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 321, 693
+  size: 279, 316
+  orig: 279, 316
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 897, 844
+  size: 165, 106
+  orig: 165, 106
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 897, 732
+  size: 110, 97
+  orig: 110, 97
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 148
+  size: 226, 373
+  orig: 226, 373
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 2, 2
+  size: 144, 215
+  orig: 144, 215
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 536, 520
+  size: 171, 94
+  orig: 171, 94
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 321, 496
+  size: 195, 213
+  orig: 195, 213
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 632, 584
+  size: 132, 129
+  orig: 132, 129
+  offset: 0, 0
+  index: -1

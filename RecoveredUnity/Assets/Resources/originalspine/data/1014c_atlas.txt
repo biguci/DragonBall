@@ -1,0 +1,55 @@
+
+1014c.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 301
+  size: 184, 205
+  orig: 184, 205
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 110
+  size: 183, 189
+  orig: 183, 189
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 188, 311
+  size: 79, 186
+  orig: 79, 186
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 188, 392
+  size: 114, 225
+  orig: 114, 225
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 376, 300
+  size: 65, 81
+  orig: 65, 81
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 415, 367
+  size: 91, 139
+  orig: 91, 139
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 2, 8
+  size: 100, 174
+  orig: 100, 174
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,118 @@
+
+shaludiyixingtai.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 559, 332
+  size: 180, 175
+  orig: 180, 175
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 772, 300
+  size: 224, 207
+  orig: 224, 207
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 671, 267
+  size: 79, 63
+  orig: 79, 63
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 282, 17
+  size: 96, 77
+  orig: 96, 77
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 738, 192
+  size: 73, 60
+  orig: 73, 60
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 172, 19
+  size: 75, 108
+  orig: 75, 108
+  offset: 0, 0
+  index: -1
+left_thigh
+  rotate: false
+  xy: 2, 8
+  size: 168, 86
+  orig: 168, 86
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: true
+  xy: 380, 19
+  size: 117, 99
+  orig: 117, 99
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 376, 138
+  size: 52, 112
+  orig: 52, 112
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 490, 36
+  size: 154, 280
+  orig: 154, 280
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 800, 235
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 671, 195
+  size: 65, 70
+  orig: 65, 70
+  offset: 0, 0
+  index: -1
+right_thigh
+  rotate: true
+  xy: 772, 2
+  size: 188, 147
+  orig: 188, 147
+  offset: 0, 0
+  index: -1
+right_upper_arm
+  rotate: false
+  xy: 559, 217
+  size: 110, 113
+  orig: 110, 113
+  offset: 0, 0
+  index: -1
+tail02
+  rotate: true
+  xy: 2, 96
+  size: 411, 372
+  orig: 411, 372
+  offset: 0, 0
+  index: -1
+wings
+  rotate: true
+  xy: 376, 192
+  size: 315, 181
+  orig: 315, 181
+  offset: 0, 0
+  index: -1

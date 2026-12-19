@@ -1,0 +1,76 @@
+
+1058c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Head
+  rotate: true
+  xy: 796, 348
+  size: 145, 168
+  orig: 145, 168
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 2
+  size: 173, 218
+  orig: 173, 218
+  offset: 0, 0
+  index: -1
+body2
+  rotate: false
+  xy: 615, 385
+  size: 179, 108
+  orig: 179, 108
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 615, 217
+  size: 89, 116
+  orig: 89, 116
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 615, 308
+  size: 75, 143
+  orig: 75, 143
+  offset: 0, 0
+  index: -1
+hair03
+  rotate: false
+  xy: 554, 272
+  size: 59, 113
+  orig: 59, 113
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 183, 254
+  size: 188, 239
+  orig: 188, 239
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 373, 247
+  size: 138, 179
+  orig: 138, 179
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 373, 387
+  size: 240, 106
+  orig: 240, 106
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 2, 222
+  size: 179, 271
+  orig: 179, 271
+  offset: 0, 0
+  index: -1

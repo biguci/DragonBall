@@ -1,0 +1,167 @@
+
+1031c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 64
+  size: 616, 446
+  orig: 616, 446
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 209, 14
+  size: 71, 48
+  orig: 71, 48
+  offset: 0, 0
+  index: -1
+face_dog
+  rotate: false
+  xy: 413, 27
+  size: 46, 35
+  orig: 46, 35
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 282, 25
+  size: 77, 37
+  orig: 77, 37
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 98, 2
+  size: 57, 109
+  orig: 57, 109
+  offset: 0, 0
+  index: -1
+hands
+  rotate: true
+  xy: 620, 187
+  size: 178, 110
+  orig: 178, 110
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 620, 367
+  size: 150, 143
+  orig: 150, 143
+  offset: 0, 0
+  index: -1
+head_dog
+  rotate: false
+  xy: 777, 109
+  size: 67, 72
+  orig: 67, 72
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 732, 246
+  size: 119, 87
+  orig: 119, 87
+  offset: 0, 0
+  index: -1
+left_ear_dog
+  rotate: false
+  xy: 777, 60
+  size: 49, 47
+  orig: 49, 47
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 772, 392
+  size: 110, 118
+  orig: 110, 118
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 620, 61
+  size: 88, 124
+  orig: 88, 124
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 2, 2
+  size: 60, 94
+  orig: 60, 94
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 913, 310
+  size: 104, 77
+  orig: 104, 77
+  offset: 0, 0
+  index: -1
+right_ear_dog
+  rotate: true
+  xy: 361, 17
+  size: 45, 50
+  orig: 45, 50
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 884, 416
+  size: 94, 126
+  orig: 94, 126
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 821, 277
+  size: 90, 113
+  orig: 90, 113
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 732, 183
+  size: 61, 89
+  orig: 61, 89
+  offset: 0, 0
+  index: -1
+tail_dog
+  rotate: true
+  xy: 992, 369
+  size: 45, 30
+  orig: 45, 30
+  offset: 0, 0
+  index: -1
+tie01
+  rotate: true
+  xy: 282, 2
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1
+tie02
+  rotate: false
+  xy: 710, 105
+  size: 65, 76
+  orig: 65, 76
+  offset: 0, 0
+  index: -1
+tie03
+  rotate: true
+  xy: 710, 41
+  size: 62, 65
+  orig: 62, 65
+  offset: 0, 0
+  index: -1
+tongue_dog
+  rotate: false
+  xy: 821, 246
+  size: 20, 29
+  orig: 20, 29
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+1069.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 194
+  size: 56, 58
+  orig: 56, 58
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 107, 189
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face01
+  rotate: false
+  xy: 2, 63
+  size: 31, 22
+  orig: 31, 22
+  offset: 0, 0
+  index: -1
+face02
+  rotate: false
+  xy: 2, 87
+  size: 33, 27
+  orig: 33, 27
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 60, 199
+  size: 53, 59
+  orig: 53, 59
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 214, 230
+  size: 23, 22
+  orig: 23, 22
+  offset: 0, 0
+  index: -1
+left_arm2
+  rotate: true
+  xy: 158, 231
+  size: 21, 28
+  orig: 21, 28
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 25, 47
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 42, 122
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+left_hand2
+  rotate: false
+  xy: 121, 204
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+left_leg01
+  rotate: false
+  xy: 42, 143
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+left_leg02
+  rotate: true
+  xy: 86, 181
+  size: 16, 19
+  orig: 16, 19
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 121, 232
+  size: 35, 20
+  orig: 35, 20
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 42, 168
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+right_arm2
+  rotate: false
+  xy: 2, 29
+  size: 21, 32
+  orig: 21, 32
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: false
+  xy: 239, 244
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 63, 181
+  size: 21, 16
+  orig: 21, 16
+  offset: 0, 0
+  index: -1
+right_hand2
+  rotate: false
+  xy: 2, 2
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+right_leg01
+  rotate: true
+  xy: 188, 230
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+right_leg02
+  rotate: false
+  xy: 63, 163
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 2, 116
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

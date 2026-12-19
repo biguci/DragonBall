@@ -1,0 +1,83 @@
+
+bobo.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+belt
+  rotate: false
+  xy: 573, 385
+  size: 292, 125
+  orig: 292, 125
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 294
+  size: 304, 216
+  orig: 304, 216
+  offset: 0, 0
+  index: -1
+feet
+  rotate: false
+  xy: 308, 342
+  size: 263, 168
+  orig: 263, 168
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 308, 170
+  size: 170, 192
+  orig: 170, 192
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 608, 270
+  size: 107, 113
+  orig: 107, 113
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 867, 413
+  size: 126, 97
+  orig: 126, 97
+  offset: 0, 0
+  index: -1
+left_jacket
+  rotate: false
+  xy: 502, 171
+  size: 104, 169
+  orig: 104, 169
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 608, 197
+  size: 72, 71
+  orig: 72, 71
+  offset: 0, 0
+  index: -1
+legs
+  rotate: false
+  xy: 2, 64
+  size: 285, 228
+  orig: 285, 228
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 289, 2
+  size: 90, 166
+  orig: 90, 166
+  offset: 0, 0
+  index: -1
+right_jacket
+  rotate: false
+  xy: 381, 8
+  size: 101, 160
+  orig: 101, 160
+  offset: 0, 0
+  index: -1

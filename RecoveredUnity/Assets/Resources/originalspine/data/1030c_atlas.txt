@@ -1,0 +1,55 @@
+
+1030c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 639, 276
+  size: 355, 229
+  orig: 355, 229
+  offset: 0, 0
+  index: -1
+eyes
+  rotate: false
+  xy: 125, 3
+  size: 61, 46
+  orig: 61, 46
+  offset: 0, 0
+  index: -1
+glass
+  rotate: false
+  xy: 2, 2
+  size: 121, 47
+  orig: 121, 47
+  offset: 0, 0
+  index: -1
+hands
+  rotate: true
+  xy: 301, 138
+  size: 367, 336
+  orig: 367, 336
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 301, 16
+  size: 317, 120
+  orig: 317, 120
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 639, 101
+  size: 173, 171
+  orig: 173, 171
+  offset: 0, 0
+  index: -1
+legs
+  rotate: true
+  xy: 2, 51
+  size: 454, 297
+  orig: 454, 297
+  offset: 0, 0
+  index: -1

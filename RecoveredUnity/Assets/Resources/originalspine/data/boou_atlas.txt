@@ -1,0 +1,48 @@
+
+boou.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 209, 213
+  size: 290, 289
+  orig: 290, 289
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 501, 214
+  size: 220, 288
+  orig: 220, 288
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 2, 2
+  size: 96, 113
+  orig: 96, 113
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 117
+  size: 205, 385
+  orig: 205, 385
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 723, 322
+  size: 244, 180
+  orig: 244, 180
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 723, 123
+  size: 197, 215
+  orig: 197, 215
+  offset: 0, 0
+  index: -1

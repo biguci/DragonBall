@@ -1,0 +1,153 @@
+
+2026.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 141, 98
+  size: 34, 28
+  orig: 34, 28
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 15, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: false
+  xy: 63, 65
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+face_happy
+  rotate: false
+  xy: 177, 101
+  size: 29, 25
+  orig: 29, 25
+  offset: 0, 0
+  index: -1
+face_hurt
+  rotate: false
+  xy: 208, 103
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+face_normal
+  rotate: false
+  xy: 94, 65
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 2, 69
+  size: 59, 57
+  orig: 59, 57
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 12
+  size: 48, 55
+  orig: 48, 55
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 52, 18
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 141, 89
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 68, 40
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 52, 34
+  size: 14, 16
+  orig: 14, 16
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 82, 53
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: true
+  xy: 238, 102
+  size: 24, 16
+  orig: 24, 16
+  offset: 0, 0
+  index: -1
+pelvis02
+  rotate: true
+  xy: 63, 52
+  size: 11, 17
+  orig: 11, 17
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 52, 2
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 2, 2
+  size: 8, 11
+  orig: 8, 11
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 100, 54
+  size: 11, 9
+  orig: 11, 9
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 125, 68
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 52, 52
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 63, 88
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

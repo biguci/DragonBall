@@ -1,0 +1,61 @@
+10951c.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+portrait
+  rotate: false
+  xy: 4, 4
+  size: 324, 863
+  orig: 324, 863
+  offset: 0, 0
+  index: -1
+spark01
+  rotate: false
+  xy: 336, 4
+  size: 124, 169
+  orig: 124, 169
+  offset: 0, 0
+  index: -1
+spark02
+  rotate: false
+  xy: 468, 4
+  size: 254, 137
+  orig: 254, 137
+  offset: 0, 0
+  index: -1
+spark03
+  rotate: false
+  xy: 730, 4
+  size: 146, 224
+  orig: 146, 224
+  offset: 0, 0
+  index: -1
+spark04
+  rotate: false
+  xy: 884, 4
+  size: 121, 128
+  orig: 121, 128
+  offset: 0, 0
+  index: -1
+spark05
+  rotate: false
+  xy: 4, 875
+  size: 187, 128
+  orig: 187, 128
+  offset: 0, 0
+  index: -1
+spark06
+  rotate: false
+  xy: 199, 875
+  size: 173, 154
+  orig: 173, 154
+  offset: 0, 0
+  index: -1
+spark07
+  rotate: false
+  xy: 380, 875
+  size: 267, 210
+  orig: 267, 210
+  offset: 0, 0
+  index: -1

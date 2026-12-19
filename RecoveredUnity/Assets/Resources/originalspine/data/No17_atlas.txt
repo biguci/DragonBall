@@ -1,0 +1,97 @@
+
+No17.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 242, 176
+  orig: 242, 176
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: true
+  xy: 805, 251
+  size: 83, 59
+  orig: 83, 59
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 867, 285
+  size: 140, 165
+  orig: 140, 165
+  offset: 0, 0
+  index: -1
+hair03
+  rotate: true
+  xy: 324, 142
+  size: 63, 88
+  orig: 63, 88
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 478, 268
+  size: 173, 182
+  orig: 173, 182
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 246, 12
+  size: 75, 166
+  orig: 75, 166
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 324, 207
+  size: 152, 243
+  orig: 152, 243
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 653, 242
+  size: 150, 92
+  orig: 150, 92
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 866, 173
+  size: 112, 110
+  orig: 112, 110
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 323, 60
+  size: 88, 80
+  orig: 88, 80
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 653, 336
+  size: 114, 212
+  orig: 114, 212
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 478, 179
+  size: 87, 120
+  orig: 87, 120
+  offset: 0, 0
+  index: -1
+thighs
+  rotate: false
+  xy: 2, 180
+  size: 320, 270
+  orig: 320, 270
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+1028c.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 333, 269
+  size: 221, 177
+  orig: 221, 177
+  offset: 0, 0
+  index: -1
+eyes
+  rotate: false
+  xy: 264, 70
+  size: 79, 41
+  orig: 79, 41
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 319
+  size: 329, 171
+  orig: 329, 171
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 152, 162
+  size: 110, 155
+  orig: 110, 155
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 264, 172
+  size: 153, 95
+  orig: 153, 95
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 419, 156
+  size: 111, 77
+  orig: 111, 77
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: true
+  xy: 2, 2
+  size: 109, 141
+  orig: 109, 141
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 152, 53
+  size: 107, 110
+  orig: 107, 110
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 264, 113
+  size: 116, 57
+  orig: 116, 57
+  offset: 0, 0
+  index: -1
+tail03
+  rotate: false
+  xy: 2, 113
+  size: 148, 204
+  orig: 148, 204
+  offset: 0, 0
+  index: -1

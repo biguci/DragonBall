@@ -15,6 +15,9 @@ jobs:
       - name: Compile and run restored C# with MoonSharp
         shell: pwsh
         run: ./Verification/run_checks.ps1
+      - name: Compile recovered HLSL variants
+        shell: pwsh
+        run: python Verification/check_shaders.py
 
   preflight:
     runs-on: ubuntu-latest

@@ -1,0 +1,20 @@
+
+1011.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuagnsuoji
+  rotate: false
+  xy: 2, 12
+  size: 164, 202
+  orig: 164, 202
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 2, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

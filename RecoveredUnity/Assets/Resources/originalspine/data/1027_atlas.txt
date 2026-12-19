@@ -1,0 +1,160 @@
+
+1027.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 76
+  size: 46, 49
+  orig: 46, 49
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 61, 108
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face_close
+  rotate: false
+  xy: 99, 147
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+face_happy
+  rotate: false
+  xy: 2, 3
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+face_hurt
+  rotate: true
+  xy: 129, 155
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+face_normal
+  rotate: true
+  xy: 61, 118
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 127
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 98, 130
+  size: 15, 28
+  orig: 15, 28
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 2, 41
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: true
+  xy: 31, 29
+  size: 10, 4
+  orig: 10, 4
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 50, 103
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 37, 40
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 37, 56
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: false
+  xy: 191, 192
+  size: 45, 17
+  orig: 45, 17
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 238, 184
+  size: 16, 25
+  orig: 16, 25
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: false
+  xy: 61, 147
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: false
+  xy: 129, 149
+  size: 9, 4
+  orig: 9, 4
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 50, 114
+  size: 11, 9
+  orig: 11, 9
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 98, 118
+  size: 16, 10
+  orig: 16, 10
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 167, 157
+  size: 17, 25
+  orig: 17, 25
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 2, 184
+  size: 187, 70
+  orig: 187, 70
+  offset: 0, 0
+  index: -1
+underwear
+  rotate: false
+  xy: 191, 211
+  size: 55, 43
+  orig: 55, 43
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+1019c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+armor
+  rotate: false
+  xy: 494, 817
+  size: 402, 203
+  orig: 402, 203
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 682
+  size: 490, 338
+  orig: 490, 338
+  offset: 0, 0
+  index: -1
+body_down
+  rotate: true
+  xy: 331, 492
+  size: 188, 136
+  orig: 188, 136
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 135, 244
+  size: 171, 201
+  orig: 171, 201
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 494, 721
+  size: 240, 94
+  orig: 240, 94
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 135, 447
+  size: 194, 233
+  orig: 194, 233
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 898, 847
+  size: 118, 173
+  orig: 118, 173
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 736, 718
+  size: 97, 140
+  orig: 97, 140
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 135, 172
+  size: 70, 90
+  orig: 70, 90
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 2, 156
+  size: 131, 524
+  orig: 131, 524
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 2, 2
+  size: 155, 152
+  orig: 155, 152
+  offset: 0, 0
+  index: -1

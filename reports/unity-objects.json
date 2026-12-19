@@ -1,13 +1,17 @@
 {
-  "files": 8745,
+  "files": 8777,
   "object_types": {
-    "Texture2D": 5860,
-    "TextAsset": 2673,
-    "Sprite": 4104,
+    "Texture2D": 5914,
+    "TextAsset": 2685,
+    "Sprite": 4116,
     "AudioClip": 206,
-    "Shader": 4,
-    "Material": 3,
-    "Font": 1,
+    "Shader": 58,
+    "Material": 5,
+    "Font": 2,
+    "ComputeShader": 9,
+    "Mesh": 13,
+    "MonoBehaviour": 2,
+    "MonoScript": 222,
     "PlayerSettings": 1,
     "InputManager": 1,
     "TagManager": 1,
@@ -35,10 +39,8 @@
     "RenderSettings": 1,
     "LightmapSettings": 1,
     "NavMeshSettings": 1,
-    "MonoBehaviour": 1,
     "PreloadData": 2,
-    "Cubemap": 1,
-    "MonoScript": 192
+    "Cubemap": 1
   },
   "selected_objects": [
     {
@@ -11879,6 +11881,282 @@
       "characters": 20494
     },
     {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 11000,
+      "type": "MonoBehaviour",
+      "read_error": "Expected to read 8580 bytes, but only read 40 bytes"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 11993,
+      "type": "MonoScript",
+      "m_Name": "TemplateAsset",
+      "m_ClassName": "TemplateAsset",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 11995,
+      "type": "MonoScript",
+      "m_Name": "VisualTreeAsset",
+      "m_ClassName": "VisualTreeAsset",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 11998,
+      "type": "MonoScript",
+      "m_Name": "StyleSheet",
+      "m_ClassName": "StyleSheet",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 12001,
+      "type": "MonoScript",
+      "m_Name": "GUISkin",
+      "m_ClassName": "GUISkin",
+      "m_Namespace": "UnityEngine",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 13312,
+      "type": "MonoScript",
+      "m_Name": "Tile",
+      "m_ClassName": "Tile",
+      "m_Namespace": "UnityEngine.Tilemaps",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 13313,
+      "type": "MonoScript",
+      "m_Name": "TileBase",
+      "m_ClassName": "TileBase",
+      "m_Namespace": "UnityEngine.Tilemaps",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19000,
+      "type": "MonoScript",
+      "m_Name": "TextSettings",
+      "m_ClassName": "TextSettings",
+      "m_Namespace": "UnityEngine.TextCore.Text",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19001,
+      "type": "MonoScript",
+      "m_Name": "FontAsset",
+      "m_ClassName": "FontAsset",
+      "m_Namespace": "UnityEngine.TextCore.Text",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19002,
+      "type": "MonoScript",
+      "m_Name": "SpriteAsset",
+      "m_ClassName": "SpriteAsset",
+      "m_Namespace": "UnityEngine.TextCore.Text",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19003,
+      "type": "MonoScript",
+      "m_Name": "TextColorGradient",
+      "m_ClassName": "TextColorGradient",
+      "m_Namespace": "UnityEngine.TextCore.Text",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19004,
+      "type": "MonoScript",
+      "m_Name": "TextStyleSheet",
+      "m_ClassName": "TextStyleSheet",
+      "m_Namespace": "UnityEngine.TextCore.Text",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19100,
+      "type": "MonoScript",
+      "m_Name": "VectorImage",
+      "m_ClassName": "VectorImage",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19101,
+      "type": "MonoScript",
+      "m_Name": "PanelSettings",
+      "m_ClassName": "PanelSettings",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19102,
+      "type": "MonoScript",
+      "m_Name": "UIDocument",
+      "m_ClassName": "UIDocument",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19103,
+      "type": "MonoScript",
+      "m_Name": "PanelTextSettings",
+      "m_ClassName": "PanelTextSettings",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19104,
+      "type": "MonoScript",
+      "m_Name": "UIRenderer",
+      "m_ClassName": "UIRenderer",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19106,
+      "type": "MonoScript",
+      "m_Name": "PanelInputConfiguration",
+      "m_ClassName": "PanelInputConfiguration",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19107,
+      "type": "MonoScript",
+      "m_Name": "FilterFunctionDefinition",
+      "m_ClassName": "FilterFunctionDefinition",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19202,
+      "type": "MonoScript",
+      "m_Name": "ThemeStyleSheet",
+      "m_ClassName": "ThemeStyleSheet",
+      "m_Namespace": "UnityEngine.UIElements",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19300,
+      "type": "MonoScript",
+      "m_Name": "PhysicsLowLevelSettings2D",
+      "m_ClassName": "PhysicsLowLevelSettings2D",
+      "m_Namespace": "UnityEngine.LowLevelPhysics2D",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 19301,
+      "type": "MonoScript",
+      "m_Name": "PhysicsCoreSettings2D",
+      "m_ClassName": "PhysicsCoreSettings2D",
+      "m_Namespace": "Unity.U2D.Physics",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21000,
+      "type": "MonoScript",
+      "m_Name": "AdaptivePerformanceGeneralSettings",
+      "m_ClassName": "AdaptivePerformanceGeneralSettings",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21001,
+      "type": "MonoScript",
+      "m_Name": "AdaptivePerformanceManagerSettings",
+      "m_ClassName": "AdaptivePerformanceManagerSettings",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21002,
+      "type": "MonoScript",
+      "m_Name": "AdaptivePerformanceLoader",
+      "m_ClassName": "AdaptivePerformanceLoader",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21003,
+      "type": "MonoScript",
+      "m_Name": "AdaptivePerformanceLoaderHelper",
+      "m_ClassName": "AdaptivePerformanceLoaderHelper",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21004,
+      "type": "MonoScript",
+      "m_Name": "AdaptivePerformanceManagerSpawner",
+      "m_ClassName": "AdaptivePerformanceManagerSpawner",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21005,
+      "type": "MonoScript",
+      "m_Name": "AdaptivePerformanceScaler",
+      "m_ClassName": "AdaptivePerformanceScaler",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21006,
+      "type": "MonoScript",
+      "m_Name": "IAdaptivePerformanceSettings",
+      "m_ClassName": "IAdaptivePerformanceSettings",
+      "m_Namespace": "UnityEngine.AdaptivePerformance",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21007,
+      "type": "MonoScript",
+      "m_Name": "BasicProviderLoader",
+      "m_ClassName": "BasicProviderLoader",
+      "m_Namespace": "UnityEngine.AdaptivePerformance.Basic",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
+      "apk_path": "assets/bin/Data/Resources/unity default resources",
+      "path_id": 21008,
+      "type": "MonoScript",
+      "m_Name": "BasicProviderSettings",
+      "m_ClassName": "BasicProviderSettings",
+      "m_Namespace": "UnityEngine.AdaptivePerformance.Basic",
+      "m_AssemblyName": "UnityEngine"
+    },
+    {
       "apk_path": "assets/bin/Data/a00681d5467848b89f202bc83d60eba2",
       "path_id": 1,
       "type": "TextAsset",
@@ -18777,6 +19055,90 @@
       "type": "TextAsset",
       "m_Name": "1188c_atlas",
       "characters": 270
+    },
+    {
+      "apk_path": "assets/bin/Data/1b312e1826889af7ba188d71165f59",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10954",
+      "characters": 268081
+    },
+    {
+      "apk_path": "assets/bin/Data/fc3392009563057fa0522e5455f340",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10954_atlas",
+      "characters": 6421
+    },
+    {
+      "apk_path": "assets/bin/Data/2c662fd2a0163d893c9f470072a55d",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10954c",
+      "characters": 7614
+    },
+    {
+      "apk_path": "assets/bin/Data/224997f3e83959872c78e0be2816c8",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10954c_atlas",
+      "characters": 1563
+    },
+    {
+      "apk_path": "assets/bin/Data/3ead617158feb311e5c5a2c217edee",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10955",
+      "characters": 185962
+    },
+    {
+      "apk_path": "assets/bin/Data/c06ed131ff43a22d6163ccddb75ece",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10955_atlas",
+      "characters": 2833
+    },
+    {
+      "apk_path": "assets/bin/Data/57180358e83cda79f09679caaac035",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10955c",
+      "characters": 9733
+    },
+    {
+      "apk_path": "assets/bin/Data/cfec1e0415b091a19171d98c264390",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10955c_atlas",
+      "characters": 1711
+    },
+    {
+      "apk_path": "assets/bin/Data/e1c0f149a865793eaa7d6634ab92cb",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10956",
+      "characters": 167682
+    },
+    {
+      "apk_path": "assets/bin/Data/40b747b8fe12af9318e48e18302430",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10956_atlas",
+      "characters": 3462
+    },
+    {
+      "apk_path": "assets/bin/Data/e3056f096b0286fab45e444a4b2cc8",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10956c",
+      "characters": 10026
+    },
+    {
+      "apk_path": "assets/bin/Data/f84e20c4f11361331427fb5d4d17b6",
+      "path_id": 1,
+      "type": "TextAsset",
+      "m_Name": "10956c_atlas",
+      "characters": 1861
     },
     {
       "apk_path": "assets/bin/Data/globalgamemanagers.assets",

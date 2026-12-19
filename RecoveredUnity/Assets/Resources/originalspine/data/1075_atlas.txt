@@ -1,0 +1,188 @@
+
+1075.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/body
+  rotate: false
+  xy: 206, 223
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+pic/cap
+  rotate: true
+  xy: 2, 91
+  size: 85, 39
+  orig: 85, 39
+  offset: 0, 0
+  index: -1
+pic/face01
+  rotate: false
+  xy: 2, 2
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+pic/face02
+  rotate: true
+  xy: 206, 192
+  size: 29, 33
+  orig: 29, 33
+  offset: 0, 0
+  index: -1
+pic/face03
+  rotate: false
+  xy: 37, 2
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+pic/face04
+  rotate: false
+  xy: 97, 129
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+pic/face05
+  rotate: false
+  xy: 62, 130
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+pic/glasses
+  rotate: true
+  xy: 43, 131
+  size: 45, 17
+  orig: 45, 17
+  offset: 0, 0
+  index: -1
+pic/hair
+  rotate: false
+  xy: 2, 178
+  size: 66, 76
+  orig: 66, 76
+  offset: 0, 0
+  index: -1
+pic/head
+  rotate: true
+  xy: 148, 200
+  size: 54, 56
+  orig: 54, 56
+  offset: 0, 0
+  index: -1
+pic/head1
+  rotate: true
+  xy: 2, 32
+  size: 57, 56
+  orig: 57, 56
+  offset: 0, 0
+  index: -1
+pic/head2
+  rotate: true
+  xy: 70, 160
+  size: 54, 56
+  orig: 54, 56
+  offset: 0, 0
+  index: -1
+pic/left_arm
+  rotate: true
+  xy: 115, 117
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+pic/left_arm2
+  rotate: false
+  xy: 43, 91
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+pic/left_foot
+  rotate: false
+  xy: 78, 108
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+pic/left_hand1
+  rotate: false
+  xy: 239, 231
+  size: 15, 23
+  orig: 15, 23
+  offset: 0, 0
+  index: -1
+pic/left_hand2
+  rotate: false
+  xy: 96, 110
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+pic/left_leg
+  rotate: true
+  xy: 43, 107
+  size: 22, 17
+  orig: 22, 17
+  offset: 0, 0
+  index: -1
+pic/pelvis
+  rotate: true
+  xy: 128, 153
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+pic/right_arm
+  rotate: false
+  xy: 144, 187
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+pic/right_arm2
+  rotate: false
+  xy: 62, 89
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+pic/right_foot
+  rotate: false
+  xy: 128, 187
+  size: 14, 27
+  orig: 14, 27
+  offset: 0, 0
+  index: -1
+pic/right_hand1
+  rotate: false
+  xy: 62, 105
+  size: 14, 23
+  orig: 14, 23
+  offset: 0, 0
+  index: -1
+pic/right_hand2
+  rotate: false
+  xy: 60, 71
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+pic/right_leg
+  rotate: true
+  xy: 128, 128
+  size: 23, 19
+  orig: 23, 19
+  offset: 0, 0
+  index: -1
+pic/shadow
+  rotate: false
+  xy: 70, 216
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

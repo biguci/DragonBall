@@ -1,0 +1,55 @@
+
+1004c.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 372
+  size: 395, 623
+  orig: 395, 623
+  offset: 0, 0
+  index: -1
+effect
+  rotate: false
+  xy: 399, 372
+  size: 181, 158
+  orig: 181, 158
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 302, 234
+  size: 134, 136
+  orig: 134, 136
+  offset: 0, 0
+  index: -1
+left_cloak
+  rotate: false
+  xy: 2, 101
+  size: 298, 269
+  orig: 298, 269
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 2, 2
+  size: 104, 97
+  orig: 104, 97
+  offset: 0, 0
+  index: -1
+right_cloak
+  rotate: false
+  xy: 399, 532
+  size: 282, 463
+  orig: 282, 463
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 683, 811
+  size: 93, 184
+  orig: 93, 184
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,159 @@
+1071.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Left_arm01
+  rotate: true
+  xy: 2, 2
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1
+Left_arm02
+  rotate: false
+  xy: 100, 141
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+Left_foot01
+  rotate: false
+  xy: 28, 4
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+Left_foot02
+  rotate: true
+  xy: 127, 170
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+Left_hand
+  rotate: false
+  xy: 145, 178
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+Right_arm01
+  rotate: true
+  xy: 105, 189
+  size: 24, 31
+  orig: 24, 31
+  offset: 0, 0
+  index: -1
+Right_arm02
+  rotate: false
+  xy: 228, 209
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+Right_foot01
+  rotate: false
+  xy: 100, 163
+  size: 25, 24
+  orig: 25, 24
+  offset: 0, 0
+  index: -1
+Right_foot02
+  rotate: true
+  xy: 208, 209
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+Right_hand
+  rotate: true
+  xy: 54, 59
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 25
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+body1
+  rotate: false
+  xy: 138, 196
+  size: 27, 17
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+body2
+  rotate: false
+  xy: 183, 212
+  size: 23, 14
+  orig: 23, 14
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 167, 205
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+face01
+  rotate: false
+  xy: 183, 228
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+face02
+  rotate: false
+  xy: 66, 160
+  size: 32, 27
+  orig: 32, 27
+  offset: 0, 0
+  index: -1
+face03
+  rotate: false
+  xy: 66, 133
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+face04
+  rotate: false
+  xy: 217, 228
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 2, 77
+  size: 58, 49
+  orig: 58, 49
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 2, 189
+  size: 101, 64
+  orig: 101, 64
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 128
+  size: 62, 59
+  orig: 62, 59
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 105, 215
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

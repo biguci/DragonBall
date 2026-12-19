@@ -1,0 +1,76 @@
+
+1036c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body02
+  rotate: false
+  xy: 827, 298
+  size: 183, 179
+  orig: 183, 179
+  offset: 0, 0
+  index: -1
+clok2
+  rotate: false
+  xy: 2, 65
+  size: 406, 412
+  orig: 406, 412
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 410, 186
+  size: 289, 291
+  orig: 289, 291
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 585, 38
+  size: 121, 146
+  orig: 121, 146
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: true
+  xy: 410, 64
+  size: 120, 173
+  orig: 120, 173
+  offset: 0, 0
+  index: -1
+pelvis
+  rotate: true
+  xy: 708, 64
+  size: 159, 150
+  orig: 159, 150
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: true
+  xy: 827, 225
+  size: 71, 102
+  orig: 71, 102
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 2, 2
+  size: 59, 61
+  orig: 59, 61
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 701, 225
+  size: 124, 252
+  orig: 124, 252
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: true
+  xy: 860, 97
+  size: 126, 122
+  orig: 126, 122
+  offset: 0, 0
+  index: -1

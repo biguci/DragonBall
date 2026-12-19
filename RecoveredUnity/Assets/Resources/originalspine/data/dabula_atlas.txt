@@ -1,0 +1,55 @@
+
+dabula.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 212, 117
+  size: 179, 308
+  orig: 179, 308
+  offset: 0, 0
+  index: -1
+cloak
+  rotate: false
+  xy: 2, 427
+  size: 583, 515
+  orig: 583, 515
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 212, 2
+  size: 133, 113
+  orig: 133, 113
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 798, 714
+  size: 112, 228
+  orig: 112, 228
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 587, 550
+  size: 209, 392
+  orig: 209, 392
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 587, 436
+  size: 112, 209
+  orig: 112, 209
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: false
+  xy: 2, 2
+  size: 208, 423
+  orig: 208, 423
+  offset: 0, 0
+  index: -1

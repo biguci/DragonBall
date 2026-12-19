@@ -16,3 +16,4 @@ __pycache__/
 *.alf
 *.p12
 *.mobileprovision
+cpp2il-*-recovery.log

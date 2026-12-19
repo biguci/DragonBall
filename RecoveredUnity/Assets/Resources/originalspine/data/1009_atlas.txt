@@ -1,0 +1,27 @@
+
+1009.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+click
+  rotate: false
+  xy: 2, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+dianfanguo
+  rotate: false
+  xy: 2, 52
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 2, 12
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

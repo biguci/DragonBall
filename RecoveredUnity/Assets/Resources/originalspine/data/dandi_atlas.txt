@@ -1,0 +1,76 @@
+
+dandi.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 79
+  size: 334, 431
+  orig: 334, 431
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 526, 332
+  size: 88, 45
+  orig: 88, 45
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: false
+  xy: 338, 81
+  size: 84, 41
+  orig: 84, 41
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 338, 276
+  size: 186, 234
+  orig: 186, 234
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 618, 456
+  size: 145, 54
+  orig: 145, 54
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 2, 2
+  size: 75, 123
+  orig: 75, 123
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 338, 124
+  size: 89, 150
+  orig: 89, 150
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: false
+  xy: 127, 25
+  size: 148, 52
+  orig: 148, 52
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 429, 150
+  size: 85, 124
+  orig: 85, 124
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 526, 379
+  size: 90, 131
+  orig: 90, 131
+  offset: 0, 0
+  index: -1

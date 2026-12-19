@@ -1,0 +1,153 @@
+
+2010.png
+size: 256,256
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+body_Back
+  rotate: false
+  xy: 2, 98
+  size: 90, 38
+  orig: 90, 38
+  offset: 0, 0
+  index: -1
+body_Back02
+  rotate: false
+  xy: 2, 46
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+body_front
+  rotate: false
+  xy: 2, 138
+  size: 127, 116
+  orig: 127, 116
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 71, 88
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 131, 193
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 131, 147
+  size: 44, 62
+  orig: 44, 62
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 192, 108
+  size: 43, 23
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: false
+  xy: 192, 108
+  size: 43, 23
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+left_hand01
+  rotate: true
+  xy: 132, 62
+  size: 35, 37
+  orig: 35, 37
+  offset: 0, 0
+  index: -1
+left_hand02
+  rotate: true
+  xy: 192, 91
+  size: 15, 28
+  orig: 15, 28
+  offset: 0, 0
+  index: -1
+left_leg2
+  rotate: false
+  xy: 94, 87
+  size: 36, 49
+  orig: 36, 49
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: false
+  xy: 132, 99
+  size: 38, 46
+  orig: 38, 46
+  offset: 0, 0
+  index: -1
+left_thigh
+  rotate: false
+  xy: 172, 83
+  size: 18, 28
+  orig: 18, 28
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 195, 133
+  size: 43, 62
+  orig: 43, 62
+  offset: 0, 0
+  index: -1
+right_hand01
+  rotate: false
+  xy: 80, 10
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+right_hand02
+  rotate: false
+  xy: 237, 107
+  size: 17, 24
+  orig: 17, 24
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 71, 49
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 118, 10
+  size: 32, 37
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+right_thigh
+  rotate: false
+  xy: 172, 113
+  size: 18, 32
+  orig: 18, 32
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 2, 6
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1
+weapons
+  rotate: false
+  xy: 194, 197
+  size: 59, 57
+  orig: 59, 57
+  offset: 0, 0
+  index: -1

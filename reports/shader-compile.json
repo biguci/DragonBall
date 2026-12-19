@@ -1,0 +1,186 @@
+{
+  "compiler": "Windows D3DCompiler 47, Shader Model 4 compatibility mode",
+  "unity_or_metal_compilation": false,
+  "variants": [
+    {
+      "shader": "llnt_uiadditive.shader",
+      "clip_rect": false,
+      "alpha_clip": false,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1592,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uiadditive.shader",
+      "clip_rect": false,
+      "alpha_clip": false,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 724,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uiadditive.shader",
+      "clip_rect": true,
+      "alpha_clip": false,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1592,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uiadditive.shader",
+      "clip_rect": true,
+      "alpha_clip": false,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1336,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": false,
+      "alpha_clip": false,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1568,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": false,
+      "alpha_clip": false,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1324,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": false,
+      "alpha_clip": true,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1568,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": false,
+      "alpha_clip": true,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1400,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": true,
+      "alpha_clip": false,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1568,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": true,
+      "alpha_clip": false,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1504,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": true,
+      "alpha_clip": true,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1568,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uinative141.shader",
+      "clip_rect": true,
+      "alpha_clip": true,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1580,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": false,
+      "alpha_clip": false,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1556,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": false,
+      "alpha_clip": false,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1548,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": false,
+      "alpha_clip": true,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1556,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": false,
+      "alpha_clip": true,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1624,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": true,
+      "alpha_clip": false,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1556,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": true,
+      "alpha_clip": false,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1728,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": true,
+      "alpha_clip": true,
+      "entry": "vert",
+      "hresult": 0,
+      "bytecode_bytes": 1556,
+      "diagnostic": ""
+    },
+    {
+      "shader": "llnt_uisequence15.shader",
+      "clip_rect": true,
+      "alpha_clip": true,
+      "entry": "frag",
+      "hresult": 0,
+      "bytecode_bytes": 1804,
+      "diagnostic": ""
+    }
+  ]
+}

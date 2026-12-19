@@ -1,0 +1,83 @@
+
+1006c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 751, 258
+  size: 231, 247
+  orig: 231, 247
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 452, 52
+  size: 250, 167
+  orig: 250, 167
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 2, 20
+  size: 127, 157
+  orig: 127, 157
+  offset: 0, 0
+  index: -1
+hair03
+  rotate: false
+  xy: 161, 49
+  size: 45, 106
+  orig: 45, 106
+  offset: 0, 0
+  index: -1
+hair04
+  rotate: true
+  xy: 135, 157
+  size: 48, 88
+  orig: 48, 88
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 519, 241
+  size: 264, 230
+  orig: 264, 230
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: true
+  xy: 303, 221
+  size: 284, 214
+  orig: 284, 214
+  offset: 0, 0
+  index: -1
+left_leg
+  rotate: false
+  xy: 2, 149
+  size: 131, 356
+  orig: 131, 356
+  offset: 0, 0
+  index: -1
+left_shoulder
+  rotate: true
+  xy: 225, 23
+  size: 182, 225
+  orig: 182, 225
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 704, 2
+  size: 235, 237
+  orig: 235, 237
+  offset: 0, 0
+  index: -1
+right_leg
+  rotate: true
+  xy: 135, 207
+  size: 298, 166
+  orig: 298, 166
+  offset: 0, 0
+  index: -1

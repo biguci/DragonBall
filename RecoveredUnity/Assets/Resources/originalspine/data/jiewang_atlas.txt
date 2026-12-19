@@ -1,0 +1,76 @@
+
+jiewang.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 85
+  size: 405, 411
+  orig: 405, 411
+  offset: 0, 0
+  index: -1
+hair01
+  rotate: false
+  xy: 711, 390
+  size: 130, 106
+  orig: 130, 106
+  offset: 0, 0
+  index: -1
+hair02
+  rotate: true
+  xy: 843, 384
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 409, 87
+  size: 169, 172
+  orig: 169, 172
+  offset: 0, 0
+  index: -1
+left_arm
+  rotate: false
+  xy: 409, 261
+  size: 170, 235
+  orig: 170, 235
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 2, 2
+  size: 41, 81
+  orig: 41, 81
+  offset: 0, 0
+  index: -1
+left_moustache
+  rotate: false
+  xy: 581, 274
+  size: 68, 20
+  orig: 68, 20
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 581, 296
+  size: 128, 200
+  orig: 128, 200
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: false
+  xy: 711, 325
+  size: 22, 63
+  orig: 22, 63
+  offset: 0, 0
+  index: -1
+right_moustache
+  rotate: false
+  xy: 960, 482
+  size: 45, 14
+  orig: 45, 14
+  offset: 0, 0
+  index: -1

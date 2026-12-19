@@ -1,0 +1,27 @@
+
+2023.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+C1
+  rotate: false
+  xy: 2, 40
+  size: 162, 86
+  orig: 162, 86
+  offset: 0, 0
+  index: -1
+C2
+  rotate: true
+  xy: 2, 2
+  size: 36, 184
+  orig: 36, 184
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 166, 118
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

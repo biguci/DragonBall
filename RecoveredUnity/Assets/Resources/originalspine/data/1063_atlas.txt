@@ -1,0 +1,27 @@
+
+1063.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+click
+  rotate: false
+  xy: 80, 80
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+dangao
+  rotate: false
+  xy: 2, 27
+  size: 33, 21
+  orig: 33, 21
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 2, 50
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1

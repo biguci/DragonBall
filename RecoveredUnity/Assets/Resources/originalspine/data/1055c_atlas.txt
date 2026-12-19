@@ -1,0 +1,69 @@
+
+1055c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 186, 191
+  size: 239, 314
+  orig: 239, 314
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 556, 287
+  size: 187, 218
+  orig: 187, 218
+  offset: 0, 0
+  index: -1
+left_foot
+  rotate: false
+  xy: 427, 215
+  size: 127, 290
+  orig: 127, 290
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: true
+  xy: 2, 2
+  size: 121, 171
+  orig: 121, 171
+  offset: 0, 0
+  index: -1
+left_sholder
+  rotate: false
+  xy: 725, 77
+  size: 149, 134
+  orig: 149, 134
+  offset: 0, 0
+  index: -1
+right_foot
+  rotate: true
+  xy: 745, 213
+  size: 148, 197
+  orig: 148, 197
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: true
+  xy: 745, 363
+  size: 142, 219
+  orig: 142, 219
+  offset: 0, 0
+  index: -1
+right_sholder
+  rotate: true
+  xy: 556, 122
+  size: 163, 167
+  orig: 163, 167
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 2, 125
+  size: 182, 380
+  orig: 182, 380
+  offset: 0, 0
+  index: -1

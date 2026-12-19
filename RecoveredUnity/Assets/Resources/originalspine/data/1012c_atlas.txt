@@ -1,0 +1,62 @@
+
+1012c.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 300, 219
+  size: 173, 245
+  orig: 173, 245
+  offset: 0, 0
+  index: -1
+body02
+  rotate: false
+  xy: 2, 10
+  size: 296, 454
+  orig: 296, 454
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 2, 2
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 475, 229
+  size: 110, 142
+  orig: 110, 142
+  offset: 0, 0
+  index: -1
+left_hand
+  rotate: false
+  xy: 475, 373
+  size: 216, 91
+  orig: 216, 91
+  offset: 0, 0
+  index: -1
+right_arm
+  rotate: false
+  xy: 587, 263
+  size: 98, 108
+  orig: 98, 108
+  offset: 0, 0
+  index: -1
+right_hand
+  rotate: false
+  xy: 693, 382
+  size: 99, 82
+  orig: 99, 82
+  offset: 0, 0
+  index: -1
+right_shoulder
+  rotate: false
+  xy: 300, 33
+  size: 120, 184
+  orig: 120, 184
+  offset: 0, 0
+  index: -1

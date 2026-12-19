@@ -208,6 +208,108 @@ index 7a0476d..a655b8a 100644
          InitializeResolvedAddresses();
      }
  
+diff --git a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
+index 0ba9188..6c0d796 100644
+--- a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
++++ b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
+@@ -5,6 +5,7 @@ using Disarm;
+ using Cpp2IL.Core.Api;
+ using Cpp2IL.Core.Il2CppApiFunctions;
+ using Cpp2IL.Core.ISIL;
++using Cpp2IL.Core.Logging;
+ using Cpp2IL.Core.Model.Contexts;
+ using Cpp2IL.Core.Utils;
+ using Disarm.InternalDisassembly;
+@@ -16,6 +17,9 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+     [ThreadStatic]
+     private static Dictionary<string, ulong>? adrpOffsets;
+ 
++    [ThreadStatic]
++    private static HashSet<ulong>? localInstructionAddresses;
++
+     private static readonly Arm64CallingConventionResolver CallingConventions = new();
+ 
+     public override BaseCallingConventionResolver CallingConventionResolver => CallingConventions;
+@@ -139,6 +143,9 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+     public override List<Instruction> GetIsilFromMethod(MethodAnalysisContext context)
+     {
+         var insns = NewArm64Utils.GetArm64MethodBodyAtVirtualAddress(context.AppContext, context.UnderlyingPointer);
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary)
++            IncludeReturningDetours(context, insns);
++        localInstructionAddresses = new HashSet<ulong>(insns.Select(i => i.Address));
+ 
+         if (adrpOffsets == null) // initializers for ThreadStatic fields only run on the first thread
+             adrpOffsets = new();
+@@ -186,9 +193,59 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+         }
+ 
+         adrpOffsets.Clear();
++        localInstructionAddresses = null;
+         return instructions;
+     }
+ 
++    // The measured APK has non-contiguous replacement blocks outside ELF sections.
++    // Admit a block only when an original B enters it and its terminating B returns
++    // to the original method. Conditional/indirect control flow is left unresolved.
++    private static void IncludeReturningDetours(MethodAnalysisContext context, List<Arm64Instruction> insns)
++    {
++        var start = context.UnderlyingPointer;
++        var end = start + (ulong)context.RawBytes.Length;
++        var known = new HashSet<ulong>(insns.Select(i => i.Address));
++        var entries = insns.Where(i => i.Mnemonic == Arm64Mnemonic.B
++            && i.MnemonicConditionCode is Arm64ConditionCode.NONE or Arm64ConditionCode.AL)
++            .Select(i => i.BranchTarget).Distinct().ToList();
++        foreach (var entry in entries)
++        {
++            if (known.Contains(entry) || context.AppContext.MethodsByAddress.ContainsKey(entry))
++                continue;
++            var chunk = new List<Arm64Instruction>();
++            var cursor = entry;
++            var valid = false;
++            for (var n = 0; n < 256; n++, cursor += 4)
++            {
++                var binary = context.AppContext.Binary;
++                if (!binary.TryMapVirtualAddressToRaw(cursor, out var raw) || raw < 0 || raw + 4 > binary.RawLength)
++                    break;
++                List<Arm64Instruction> decoded;
++                try { decoded = Disassembler.Disassemble(binary.GetRawBinaryContent().Slice((int)raw, 4), cursor,
++                    new Disassembler.Options(true, true, false)).ToList(); }
++                catch { break; }
++                if (decoded.Count != 1) break;
++                var i = decoded[0];
++                if (i.Mnemonic is Arm64Mnemonic.INVALID or Arm64Mnemonic.UNIMPLEMENTED
++                    or Arm64Mnemonic.RET or Arm64Mnemonic.RETAA or Arm64Mnemonic.RETAB
++                    or Arm64Mnemonic.BR or Arm64Mnemonic.BC or Arm64Mnemonic.CBZ
++                    or Arm64Mnemonic.CBNZ or Arm64Mnemonic.TBZ or Arm64Mnemonic.TBNZ)
++                    break;
++                chunk.Add(i);
++                if (i.Mnemonic == Arm64Mnemonic.B)
++                {
++                    valid = i.MnemonicConditionCode is Arm64ConditionCode.NONE or Arm64ConditionCode.AL
++                        && i.BranchTarget >= start && i.BranchTarget < end;
++                    break;
++                }
++            }
++            if (!valid) continue;
++            foreach (var i in chunk)
++                if (known.Add(i.Address)) insns.Add(i);
++            Logger.InfoNewline($"Included measured returning block 0x{entry:X} in {context.FullName} ({chunk.Count} instructions)");
++        }
++    }
++
+     private void ConvertInstructionStatement(Arm64Instruction instruction, List<Instruction> instructions, List<ulong> addresses, MethodAnalysisContext context)
+     {
+         var address = instruction.Address;
+@@ -776,7 +833,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+                         break;
+                     }
+ 
+-                    if (target < context.UnderlyingPointer || target >= context.UnderlyingPointer + (ulong)context.RawBytes.Length)
++                    if ((target < context.UnderlyingPointer || target >= context.UnderlyingPointer + (ulong)context.RawBytes.Length)
++                        && !(localInstructionAddresses?.Contains(target) ?? false))
+                     {
+                         // unconditional branch out of the method is a tail call
+                         AddCallAt(target);
 diff --git a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 index d47abce..9811e2f 100644
 --- a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs

@@ -13,7 +13,7 @@ def main():
               'game_project_compiled': False}
     editor = os.environ['UNITY_EDITOR']
     try:
-        with license_path.open('w', encoding='utf-8', opener=lambda p, flags: os.open(p, flags, 0o600)) as stream:
+        with open(license_path, 'w', encoding='utf-8', opener=lambda p, flags: os.open(p, flags, 0o600)) as stream:
             stream.write(os.environ['UNITY_LICENSE'])
         activation = subprocess.run([editor, '-batchmode', '-nographics', '-quit', '-manualLicenseFile',
                                      str(license_path), '-logFile', str(root / 'activation-private.log')],

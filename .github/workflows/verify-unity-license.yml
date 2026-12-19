@@ -1,0 +1,27 @@
+name: Verify Unity license on macOS
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  activation:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install official Editor without iOS module
+        run: python ci/install_unity_macos.py --editor-only
+      - name: Import license and create an empty activation probe
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: python ci/check_unity_activation.py
+      - name: Publish sanitized activation status
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-activation-status
+          path: reports/unity-activation-ci.json
+          if-no-files-found: ignore

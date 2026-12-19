@@ -3,3 +3,4 @@ dnfile==0.18.0
 lupa==2.8
 pyelftools==0.33
 capstone==5.0.9
+PyNaCl==1.6.2

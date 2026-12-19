@@ -19,9 +19,10 @@ def main():
     parser = argparse.ArgumentParser(description="Install the verified Unity version and iOS module on a macOS runner")
     parser.add_argument("--root", type=Path, default=Path(os.environ.get("RUNNER_TEMP", ".local")) / "dragonball-unity")
     parser.add_argument("--plan", action="store_true", help="Print fixed versions without downloading or installing")
+    parser.add_argument("--editor-only", action="store_true", help="Install only the Editor for an independent activation check")
     args = parser.parse_args()
     if args.plan:
-        print(json.dumps({"unity_version": VERSION, "changeset": CHANGESET, "cli_version": CLI_VERSION, "modules": ["ios"]}, indent=2))
+        print(json.dumps({"unity_version": VERSION, "changeset": CHANGESET, "cli_version": CLI_VERSION, "modules": [] if args.editor_only else ["ios"]}, indent=2))
         return 0
     if platform.system() != "Darwin":
         parser.error("Actual installation requires macOS; Windows may use --plan")
@@ -35,7 +36,8 @@ def main():
     editor_arch = "ARM64" if architecture == "arm64" else "X86_64"
     editor_package = next(d for d in release["downloads"] if d["platform"] == "MAC_OS" and d["architecture"] == editor_arch)
     ios_package = next(m for m in editor_package["modules"] if m["id"] == "ios")
-    required_space = sum(p[k]["value"] for p in (editor_package, ios_package)
+    packages = (editor_package,) if args.editor_only else (editor_package, ios_package)
+    required_space = sum(p[k]["value"] for p in packages
                          for k in ("downloadSize", "installedSize")) + 6 * 1024**3
     free_space = shutil.disk_usage(root).free
     if free_space < required_space:
@@ -54,15 +56,16 @@ def main():
         raise RuntimeError("Unity CLI SHA-256 mismatch")
     executable.chmod(0o755)
     editors = root / "editors"
-    subprocess.run([str(executable), "install", VERSION, "--changeset", CHANGESET,
-                    "--module", "ios", "--architecture", architecture, "--yes", "--accept-eula",
+    modules = [] if args.editor_only else ["--module", "ios"]
+    subprocess.run([str(executable), "install", VERSION, "--changeset", CHANGESET] + modules +
+                    ["--architecture", architecture, "--yes", "--accept-eula",
                     "--non-interactive", "--download-directory", str(editors)], check=True)
     matches = [p for p in editors.rglob("Unity") if p.is_file()
                and p.as_posix().endswith("/Unity.app/Contents/MacOS/Unity")]
     if len(matches) != 1:
         raise RuntimeError(f"Expected one Unity Editor executable after install; found {len(matches)}")
     editor = matches[0]
-    if not (editor.parents[1] / "PlaybackEngines/iOSSupport").is_dir():
+    if not args.editor_only and not (editor.parents[1] / "PlaybackEngines/iOSSupport").is_dir():
         raise RuntimeError("Unity is installed but the iOS module is absent")
     if "GITHUB_ENV" in os.environ:
         with Path(os.environ["GITHUB_ENV"]).open("a", encoding="utf-8") as stream:

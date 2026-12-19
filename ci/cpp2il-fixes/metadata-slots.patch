@@ -1,0 +1,86 @@
+diff --git a/Cpp2IL.Core/Analysis/MetadataResolver.cs b/Cpp2IL.Core/Analysis/MetadataResolver.cs
+index de03988..9f52c64 100644
+--- a/Cpp2IL.Core/Analysis/MetadataResolver.cs
++++ b/Cpp2IL.Core/Analysis/MetadataResolver.cs
+@@ -15,12 +15,68 @@ public static class MetadataResolver
+ {
+     public static void ResolveAll(MethodAnalysisContext method)
+     {
++        ResolveIndirectMetadataGlobals(method);
+         ResolveStringLiteralAccessors(method);
+         ResolveCalls(method);
+         ResolveGetter(method);
+         ResolveMetadataUsages(method);
+     }
+ 
++    // This APK uses a GOT pointer to a metadata-usage slot, then a second load of the slot.
++    // Preserve the first load as a slot address; only the second load denotes a managed value.
++    private static void ResolveIndirectMetadataGlobals(MethodAnalysisContext method)
++    {
++        var context = method.AppContext.LibCpp2IlContext;
++        if (context.Metadata.MetadataVersion < 108)
++            return;
++        var binary = context.Binary;
++        var slots = new Dictionary<LocalVariable, ulong>();
++        for (var pass = 0; pass < 32; pass++)
++        {
++            var changed = false;
++            foreach (var instruction in method.ControlFlowGraph!.Instructions)
++            {
++                if (instruction.OpCode != OpCode.Move || instruction.Operands.Count < 2
++                    || instruction.Operands[0] is not LocalVariable destination)
++                    continue;
++                if (instruction.Operands[1] is LocalVariable alias && slots.TryGetValue(alias, out var aliasSlot)
++                    && !slots.ContainsKey(destination))
++                {
++                    slots[destination] = aliasSlot;
++                    changed = true;
++                    continue;
++                }
++                if (instruction.Operands[1] is MemoryOperand { Base: LocalVariable pointerLocal, Index: null, Addend: 0 }
++                    && slots.TryGetValue(pointerLocal, out var slot))
++                {
++                    instruction.SetOperand(1, new MemoryOperand(addend: (long)slot));
++                    changed = true;
++                    continue;
++                }
++                if (instruction.Operands[1] is not MemoryOperand { Base: null, Index: null, Scale: 0 } global
++                    || global.Addend <= 0 || context.GetAnyGlobalByAddress((ulong)global.Addend) != null)
++                    continue;
++                var pointerSize = binary.is32Bit ? 4 : 8;
++                if (!binary.TryMapVirtualAddressToRaw((ulong)global.Addend, out var globalRaw)
++                    || globalRaw < 0 || globalRaw + pointerSize > binary.RawLength)
++                    continue;
++                var pointer = binary.ReadPointerAtVirtualAddress((ulong)global.Addend);
++                if (!binary.TryMapVirtualAddressToRaw(pointer, out var raw)
++                    || raw < 0 || raw + pointerSize > binary.RawLength)
++                    continue;
++                var encoded = binary.ReadPointerAtVirtualAddress(pointer);
++                if ((encoded >> 32) != 0 || (encoded & 1) == 0
++                    || context.GetAnyGlobalByAddress(pointer) is not { IsValid: true })
++                    continue;
++                slots[destination] = pointer;
++                instruction.SetOperand(1, new Immediate((long)pointer));
++                changed = true;
++            }
++            if (!changed)
++                break;
++        }
++    }
++
+     private static void ResolveStringLiteralAccessors(MethodAnalysisContext method)
+     {
+         var libContext = method.AppContext.LibCpp2IlContext;
+diff --git a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
+index d47abce..9811e2f 100644
+--- a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
++++ b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
+@@ -70,7 +70,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+ 
+     public List<string> AnalysisWarnings = [];
+ 
+-    public static int MaxMethodSizeBytes = 30000; // 30KB
++    public static int MaxMethodSizeBytes = 300000; // Include the measured 66,416-byte game static constructor
+ 
+     public List<ParameterAnalysisContext> Parameters = [];
+ 

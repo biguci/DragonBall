@@ -4,3 +4,4 @@ RecoveredUnity/Assets/Resources/** -text -whitespace
 reports/native-recovery/** -text -whitespace
 RecoveredUnity/Assets/Scenes/** -text -whitespace
 RecoveredUnity/ProjectSettings/** -text -whitespace
+ci/cpp2il-fixes/*.patch -whitespace

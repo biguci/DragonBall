@@ -1,0 +1,36 @@
+name: Build managed recovery tool
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Fetch pinned upstream source
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init upstream
+          git -C upstream remote add origin https://github.com/SamboyCoding/Cpp2IL.git
+          git -C upstream fetch --depth 1 origin e57e5d5f1ccf7e59ee8e6ef90c4d267a2ab84d5b
+          git -C upstream checkout --detach FETCH_HEAD
+          git -C upstream apply ../ci/cpp2il-fixes/metadata-slots.patch
+      - name: Build Windows Framework tool
+        run: dotnet publish upstream/Cpp2IL/Cpp2IL.csproj -c Release -f net472 -r win-x64 -o tool-out /p:VersionSuffix=dragonball-metadata-1
+      - name: Include upstream license
+        run: cp upstream/LICENSE tool-out/LICENSE-Cpp2IL.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Cpp2IL-dragonball-net472
+          path: tool-out/
+          if-no-files-found: error
+          retention-days: 7

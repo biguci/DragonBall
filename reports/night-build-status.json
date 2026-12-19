@@ -1,0 +1,113 @@
+{
+  "recorded_at": "2026-12-20T03:06:56.937640+07:00",
+  "repository": "https://github.com/biguci/DragonBall",
+  "ipa_created": false,
+  "ipa_downloaded": false,
+  "device_tested": false,
+  "unity_license_secret_uploaded": true,
+  "license_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50533146498",
+  "license_ci_artifact_sha256": "bd48dc4ddae43d97ad4e1d3b0862e1595d2b57d20223ab81a4ac11d12a08b13a",
+  "activation_result": {
+    "license_import_exit": 1,
+    "project_probe_exit": null,
+    "project_created": false,
+    "game_project_compiled": false,
+    "redacted_activation_diagnostic": [
+      "[Licensing::Client] Error: Code 400 while processing request (status: TimeStamp validation failed)",
+      "[[long-token]] Exiting without the bug reporter. Application will exit with return code 1"
+    ],
+    "diagnostic_flags": {
+      "license_invalid": false,
+      "license_activation_failed": false,
+      "machine_mismatch": false,
+      "license_missing": false,
+      "manual_activation_unsupported": false
+    }
+  },
+  "game_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50532979459",
+  "recovery_tool_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50533255372",
+  "restored_classes": [
+    "OriginalBattleLua15",
+    "OriginalCombatRules",
+    "OriginalLayout",
+    "OriginalNode",
+    "OriginalMailAttachment14",
+    "OriginalSummon141",
+    "PetOwn15",
+    "RuneLv15",
+    "PatrolTask15",
+    "OriginalCocosTransform",
+    "OriginalCombatGeometry",
+    "OriginalTasks12",
+    "OriginalMail14",
+    "OriginalFusionRules14"
+  ],
+  "preflight": {
+    "ready_for_ios_build": false,
+    "blockers": [
+      "40 referenced managed script classes are not restored",
+      "Gameplay body restoration is not complete or reviewed"
+    ],
+    "missing_managed_script_classes": [
+      "OriginalAudio",
+      "OriginalAvatarRim15",
+      "OriginalBattle",
+      "OriginalBattleEffects15",
+      "OriginalBattleInput14",
+      "OriginalBattleSettlement",
+      "OriginalBmText",
+      "OriginalBuildProfile14",
+      "OriginalCombatData",
+      "OriginalCombatRoles13",
+      "OriginalCustom92",
+      "OriginalEffect",
+      "OriginalFrameAnim",
+      "OriginalFurnaceOrbit14",
+      "OriginalFx6",
+      "OriginalGameData",
+      "OriginalGuideClick16",
+      "OriginalHubSwipe",
+      "OriginalLimitedPartner15",
+      "OriginalNativeCommands141",
+      "OriginalNativeEffect141",
+      "OriginalOnlyNavigation",
+      "OriginalPager",
+      "OriginalProgression13",
+      "OriginalResourceTexture151",
+      "OriginalRules141",
+      "OriginalRules16",
+      "OriginalSkewSource",
+      "OriginalSkillMesh15",
+      "OriginalSpineCore",
+      "OriginalSpineGraphic",
+      "OriginalState",
+      "OriginalTimeline",
+      "OriginalUiLayout142",
+      "OriginalUiRenderer",
+      "TTRTDisplay",
+      "TTRTEvents",
+      "TTRTLive",
+      "TTRTLogin",
+      "TTRTRes"
+    ],
+    "unresolved_source_files": [],
+    "missing_resource_paths": [],
+    "scene_present": true
+  },
+  "verified_framework_checks": {
+    "bridge": 21,
+    "formation_positions": 15,
+    "geometry_data_fusion": 32
+  },
+  "verified_hlsl_entrypoints": 20,
+  "remaining_core_types": [
+    "OriginalState",
+    "OriginalBattle",
+    "OriginalOnlyNavigation"
+  ],
+  "limitations": [
+    "Framework checks do not establish Unity/device behavior.",
+    "TimeStamp validation failed is the observed licensing error; its root cause is not established.",
+    "Cpp2IL diagnostic files are incomplete and are excluded from Unity Assets."
+  ]
+}

@@ -1,0 +1,6916 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using Cpp2ILInjected;
+using UnityEngine;
+
+[Serializable]
+public sealed class OriginalState
+{
+	[Serializable]
+	public class Count
+	{
+		public int id;
+
+		public int n;
+	}
+
+	[Serializable]
+	public class HeroState
+	{
+		public int id;
+
+		public int lv = 1;
+
+		public int star;
+
+		public int rebirth;
+
+		public int luck;
+
+		public int strengthenLv;
+
+		public int strengthenLimit = 20;
+
+		public int[] equips;
+
+		public int[] runes;
+
+		public int[] crystals;
+
+		public HeroState()
+		{
+			int[] array = new int[6];
+			equips = array;
+			int[] array2 = new int[15];
+			runes = array2;
+			crystals = new int[3];
+			base..ctor();
+		}
+	}
+
+	public long gold;
+
+	public long diamond;
+
+	public int stamina;
+
+	public int energy;
+
+	public int vip;
+
+	public int vipExp;
+
+	public int servantLv;
+
+	public int servantHpQ;
+
+	public int servantAtkQ;
+
+	public int wish;
+
+	public int teamLevel;
+
+	public int teamExp;
+
+	public List<Count> inv;
+
+	public List<HeroState> heroes;
+
+	public bool luckPts113;
+
+	public int pv113;
+
+	public int spend113;
+
+	public string spendDay113;
+
+	public List<string> wmLog113;
+
+	public List<int> claimed;
+
+	public List<int> owned;
+
+	public int[] team;
+
+	public int[] planetHero;
+
+	public long[] planetStart;
+
+	public int sevenDayScore;
+
+	public int guide16;
+
+	public int intro16;
+
+	public int planetPoints;
+
+	public OriginalLimitedPartner15 limitedPartner15;
+
+	public bool androidSeeded141;
+
+	public int wishHero141;
+
+	public List<OriginalSummon141> summonHistory141;
+
+	public bool mailSeeded14;
+
+	public List<OriginalMail14> mail14;
+
+	public int schema13;
+
+	public int universeWins13;
+
+	public int universeRank13;
+
+	public int universePoints13;
+
+	public List<string> universeLog13;
+
+	public List<Count> stars;
+
+	public List<Count> partnerSlots;
+
+	public int adventureLv;
+
+	public int adventureExp;
+
+	public int adventureEnergy;
+
+	public long adventureTime;
+
+	public int pokeHero;
+
+	public int pokeThemes;
+
+	public int pokeFreeDay;
+
+	public int taskSummonDay;
+
+	public int taskWinDay;
+
+	public List<int> pokeOpen;
+
+	public int[] pokeBox;
+
+	public int investJoined;
+
+	public long jbpIn;
+
+	public long jbpOut;
+
+	public int jbpDay;
+
+	public int jbpUsed;
+
+	public int fanDay;
+
+	public int fanRounds;
+
+	public int fanRefresh;
+
+	public int fanPhase;
+
+	public List<string> fanPrizes;
+
+	public List<int> fanOpen;
+
+	public List<Count> heroExp;
+
+	public List<string> chat;
+
+	public int djsDay;
+
+	public int djsUsed;
+
+	public int saleDay;
+
+	public List<int> saleBought;
+
+	public int trainHero;
+
+	public int trainSlotDay;
+
+	public long trainStart;
+
+	public int allianceLv;
+
+	public int allianceExp;
+
+	public int allianceDonateDay;
+
+	public int allianceDonates;
+
+	public int allianceSignDay;
+
+	public int allianceShopDay;
+
+	public List<int> allianceBought;
+
+	public int karinFloor;
+
+	public int karinBest;
+
+	public int karinDay;
+
+	public int karinTries;
+
+	public int ribbonStage;
+
+	public int ribbonDay;
+
+	public int ribbonTries;
+
+	public int trainPoints;
+
+	public int trainHpLv;
+
+	public int trainAtkLv;
+
+	public int trainDay;
+
+	public int trainUsed;
+
+	public int[] trainAtkLv5;
+
+	public int[] trainAtkExp5;
+
+	public int[] trainHpLv5;
+
+	public int[] trainHpExp5;
+
+	public int qaDay;
+
+	public int qaDone;
+
+	public int qaRight;
+
+	public int qaBox;
+
+	public int qaSec110;
+
+	public long qaAsk110;
+
+	public long uwEnd110;
+
+	public long uwPow110;
+
+	public long hatchStart;
+
+	public int hatchEgg;
+
+	public int hatchOpen;
+
+	public int hatchFather;
+
+	public int hatchMother;
+
+	public int hatchProp;
+
+	public int hatchIncense;
+
+	public List<PatrolTask15> patrolList15;
+
+	public List<PetOwn15> pets15;
+
+	public int petPoints15;
+
+	public int petActive15;
+
+	public long zcPool15;
+
+	public int zcPoints15;
+
+	public List<string> zcLog15;
+
+	public List<RuneLv15> runeLv15;
+
+	public int dgDay15;
+
+	public int[] jssgwUsed15;
+
+	public int[] jssgwBought15;
+
+	public int jssgwBuys15;
+
+	public List<int> hallUsed15;
+
+	public List<int> hallBought15;
+
+	public int hallBuys15;
+
+	public int wbUsed15;
+
+	public int wbBought15;
+
+	public int wbInspire15;
+
+	public int wbCoin15;
+
+	public long wbToday15;
+
+	public long wbLast15;
+
+	public long wbHp15;
+
+	public List<string> wbKills15;
+
+	public int[] patrolAtt15;
+
+	public int patrolDay;
+
+	public int patrolUsed;
+
+	public int patrolTask;
+
+	public long patrolStart;
+
+	public List<int> patrolHeroes;
+
+	public int wmDay;
+
+	public int wmUsed;
+
+	public int wmRank;
+
+	public int unionCoin;
+
+	public int unionGoldToday;
+
+	public int unionRmbToday;
+
+	public int haloLv;
+
+	public int haloExp;
+
+	public string unionName17;
+
+	public int unionId17;
+
+	public List<int> frames19;
+
+	public List<int> fameLike19;
+
+	public int wheelDay19;
+
+	public int wheelUsed19;
+
+	public List<string> wheelLog19;
+
+	public bool partnerShared19;
+
+	public int karinStar19;
+
+	public long[] teamPow19;
+
+	public int[] teamGrade19;
+
+	public int battleSpeed18;
+
+	public int fix18;
+
+	public int wdhSettle18;
+
+	public int skySettle18;
+
+	public int guessDay18;
+
+	public long guessOdd18;
+
+	public long guessEven18;
+
+	public List<int> chamberClear18;
+
+	public List<int> hallClear18;
+
+	public int unionIcon15;
+
+	public int unionJoinWay15;
+
+	public int unionJoinLv15;
+
+	public int unionShopRefreshDay15;
+
+	public int unionWarScore15;
+
+	public string unionNotice15;
+
+	public List<string> unionKicked15;
+
+	public List<string> unionJoined15;
+
+	public List<string> unionDeputy15;
+
+	public List<string> unionHandled15;
+
+	public List<string> unionLog15;
+
+	public int holidayDay15;
+
+	public List<Count> holidayUsed15;
+
+	public int servantGrowQ15;
+
+	public List<int> servantSkills15;
+
+	public int ubDay15;
+
+	public int ubUsed15;
+
+	public int ubBuys15;
+
+	public int ubAtt15;
+
+	public long ubDmg15;
+
+	public int[] ubDead15;
+
+	public int[] ubTaken15;
+
+	public long ubBase15;
+
+	public long[] ubHit15;
+
+	public int[] ubDraw15;
+
+	public int ubFocus15;
+
+	public int arenaPoint;
+
+	public int arenaDay;
+
+	public int arenaUsed;
+
+	public int arenaDraws;
+
+	public int arenaSeed;
+
+	public int arenaWins;
+
+	public long staminaTime;
+
+	public int staminaBuyDay;
+
+	public int staminaBuys;
+
+	public int signMonth;
+
+	public int signCount;
+
+	public int signLastDay;
+
+	public List<int> signAddup;
+
+	public List<Count> forge;
+
+	public int wdhRank;
+
+	public int wdhDay;
+
+	public int wdhUsed;
+
+	public int wdhSeed;
+
+	public int wdhWins;
+
+	public int wdhBuy112;
+
+	public int wdhBuyDay112;
+
+	public int uniDay112;
+
+	public int uniUsed112;
+
+	public int uniBuy112;
+
+	public int wbPostedDay112;
+
+	public long wbPosted112;
+
+	public List<string> wdhLog;
+
+	public List<Count> refine;
+
+	public List<Count> starExp;
+
+	public List<Count> nature;
+
+	public int babidiDay;
+
+	public int babidiLeft;
+
+	public int babidiSeed;
+
+	public int trainMaster;
+
+	public int karinBuffAtk;
+
+	public int karinBuffHp;
+
+	public int karinStarsUsed;
+
+	public int ribbonPoints;
+
+	public int ribbonEnergy;
+
+	public int ribbonSeed;
+
+	public int advAuto;
+
+	public int advSweep;
+
+	public long[] ribbonHold;
+
+	public long[] ribbonCollect;
+
+	public long[] ribbonLostAt;
+
+	public int[] karinBuffN;
+
+	public List<string> ribbonLog;
+
+	public int[] ribbonAtt;
+
+	public int[] ribbonChange;
+
+	public List<Count> itemLv;
+
+	public List<string> mailKeys16;
+
+	public int stageDay16;
+
+	public List<Count> stageReset16;
+
+	public List<Count> stageUse16;
+
+	public string rankName13;
+
+	public int rankIcon13;
+
+	public int rankFrame13;
+
+	public long power13;
+
+	public bool welcome13;
+
+	public List<string> codes13;
+
+	public int frameDay13;
+
+	public int frameTier13;
+
+	public int loginDay13;
+
+	public long freeSummon13H;
+
+	public long freeSummon13E;
+
+	public List<Count> life12;
+
+	public List<Count> day12;
+
+	public int day12Stamp;
+
+	public long created12;
+
+	public long diamondSpent12;
+
+	public long goldGot12;
+
+	public long seenDiamond12;
+
+	public long seenGold12;
+
+	public bool watch12;
+
+	public int carnCycle113;
+
+	public List<Count> carnBase113;
+
+	public long carnGold113;
+
+	public long carnSpent113;
+
+	private static OriginalState cur;
+
+	private static string curKey;
+
+	public List<Count> rebSpent113;
+
+	public int hatchDay113;
+
+	public int hatchUsed113;
+
+	public int hatchProp113;
+
+	public int lhUsed113;
+
+	public int arenaPv113;
+
+	public int arenaStreak113;
+
+	public long lhBase113;
+
+	public long lhBase2_113;
+
+	public static int PlainHero113;
+
+	public List<string> dlog113;
+
+	public static string Ctx113 = "";
+
+	public List<Count> lhEx113;
+
+	public List<Count> frameEnd113;
+
+	public List<Count> bets113;
+
+	private static string Key
+	{
+		get
+		{
+			//IL_0068: Expected I, but got Obj
+			//IL_007e: Expected Obj, but got I
+			if (string.IsNullOrEmpty(TTRTSession.SaveKey))
+			{
+				OriginalBuildProfile14.Settings current = OriginalBuildProfile14.Current;
+				if (current != null)
+				{
+					if (!current.testAccount)
+					{
+						return "llnt_release_state_v16";
+					}
+					return "llnt_offline_state_v5";
+				}
+				return (string)(object)new NullReferenceException();
+			}
+			nint num = (nint)typeof(TTRTSession);
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v50 @ X8_v6 (Il2CppClass<TTRTSession>)+98]");
+			return (string)((nint)0 + (nint)16);
+		}
+	}
+
+	public static OriginalState Current
+	{
+		get
+		{
+			//IL_0026: Expected I4, but got Obj
+			string key = Key;
+			bool flag = cur == null;
+			bool flag2 = (byte)(int)key != 0;
+			if (flag || curKey != key)
+			{
+				OriginalState originalState = Load();
+				cur = originalState;
+				curKey = key;
+			}
+			return cur;
+		}
+	}
+
+	public unsafe int HeroExp(int hero)
+	{
+		//IL_025d: Expected Obj, but got I4
+		//IL_0270: Expected Obj, but got I4
+		//IL_02bb: Expected Obj, but got I4
+		//IL_02cc: Expected Obj, but got Ref
+		//IL_02d9: Expected Obj, but got Ref
+		//IL_00da: Expected Obj, but got I4
+		//IL_00ff: Expected Obj, but got I4
+		//IL_0110: Expected Obj, but got Ref
+		//IL_01c9: Expected I4, but got Obj
+		//IL_01db: Expected I4, but got Obj
+		//IL_0182: Expected Obj, but got I4
+		bool flag = heroExp == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)heroExp;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (heroExp = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)heroExp;
+			bool flag2 = heroExp == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0132;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c0;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011b;
+		IL_0132:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02df;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c0;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02df;
+		IL_011b:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0132;
+		IL_02df:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c0:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011b;
+	}
+
+	public unsafe void SetHeroExp(int hero, int n)
+	{
+		//IL_046e: Expected Obj, but got I4
+		//IL_00d6: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_04c3: Expected Obj, but got I4
+		//IL_04d4: Expected Obj, but got I4
+		//IL_04e4: Expected Obj, but got Ref
+		//IL_04f3: Expected I, but got Obj
+		//IL_0500: Expected Obj, but got Ref
+		//IL_00f5: Expected Obj, but got I4
+		//IL_02f7: Expected Obj, but got I4
+		//IL_0308: Expected Obj, but got I4
+		//IL_0318: Expected Obj, but got Ref
+		//IL_0327: Expected I, but got Obj
+		//IL_00c8: Expected Obj, but got I4
+		//IL_013a: Expected Obj, but got I4
+		//IL_039f: Expected Obj, but got I4
+		//IL_0249: Expected Obj, but got I4
+		//IL_0298: Expected Obj, but got I4
+		//IL_02bd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02c2: Expected Obj, but got Unknown
+		bool flag = heroExp == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)heroExp;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (heroExp = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)heroExp;
+			bool flag2 = heroExp == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0332;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v83 @ stack_-68+10]");
+				if ((nint)0 != hero)
+				{
+					continue;
+				}
+				obj4 = 5;
+			}
+			else
+			{
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00db;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0332;
+		IL_0506:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0332:
+		ex2 = new NullReferenceException();
+		goto IL_0340;
+		IL_034f:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_0506;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00db;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_0506;
+		IL_0340:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_034f;
+		IL_00db:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			Count count = default;
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)((OriginalState)(object)count).heroExp;
+			count = new Count();
+			bool flag7 = count == null;
+			list3 = null;
+			if (!flag7)
+			{
+				count.id = hero;
+				count.n = n;
+				bool flag8 = ((OriginalState)(object)count).heroExp == null;
+				list3 = null;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_034f;
+						}
+						((List<System.__Canon>)(object)((OriginalState)(object)count).heroExp).AddWithResize((System.__Canon)(object)count);
+						return;
+					}
+				}
+			}
+			goto IL_0332;
+		}
+		goto IL_0340;
+	}
+
+	public void EnsureTrain5()
+	{
+		int[] array = trainAtkLv5;
+		if (trainAtkLv5 == null || array.Length <= 4)
+		{
+			int[] array2 = new int[5];
+			trainAtkLv5 = array2;
+		}
+		int[] array3 = trainAtkExp5;
+		if (trainAtkExp5 == null || array3.Length <= 4)
+		{
+			int[] array4 = new int[5];
+			trainAtkExp5 = array4;
+		}
+		int[] array5 = trainHpLv5;
+		if (trainHpLv5 == null || array5.Length <= 4)
+		{
+			int[] array6 = new int[5];
+			trainHpLv5 = array6;
+		}
+		int[] array7 = trainHpExp5;
+		if (trainHpExp5 == null || array7.Length <= 4)
+		{
+			int[] array8 = new int[5];
+			trainHpExp5 = array8;
+		}
+	}
+
+	public void EnsureUnion15()
+	{
+		//IL_0489: Expected Obj, but got I4
+		//IL_003f: Expected Obj, but got I4
+		//IL_0087: Expected Obj, but got I4
+		//IL_00cf: Expected Obj, but got I4
+		//IL_0117: Expected Obj, but got I4
+		//IL_01c1: Expected Obj, but got I4
+		//IL_040a: Expected Obj, but got I8
+		//IL_0424: Expected Obj, but got I4
+		//IL_020f: Expected Obj, but got I4
+		//IL_022f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0234: Expected Obj, but got Unknown
+		bool flag = unionKicked15 == null;
+		object obj = !flag;
+		if (obj == null)
+		{
+			List<string> list = (List<string>)(object)new List<System.__Canon>();
+			unionKicked15 = list;
+		}
+		bool flag2 = unionJoined15 == null;
+		object obj2 = !flag2;
+		if (obj2 == null)
+		{
+			List<string> list2 = (List<string>)(object)new List<System.__Canon>();
+			unionJoined15 = list2;
+		}
+		bool flag3 = unionHandled15 == null;
+		object obj3 = !flag3;
+		if (obj3 == null)
+		{
+			List<string> list3 = (List<string>)(object)new List<System.__Canon>();
+			unionHandled15 = list3;
+		}
+		bool flag4 = unionLog15 == null;
+		object obj4 = !flag4;
+		if (obj4 == null)
+		{
+			List<string> list4 = (List<string>)(object)new List<System.__Canon>();
+			unionLog15 = list4;
+		}
+		bool flag5 = unionDeputy15 == null;
+		object obj5 = !flag5;
+		if (obj5 != null)
+		{
+			goto IL_0262;
+		}
+		List<string> list5 = (List<string>)(object)new List<System.__Canon>();
+		if (list5 != null)
+		{
+			string[] items = list5._items;
+			int version = list5._version + 1;
+			list5._version = version;
+			if (list5._items != null)
+			{
+				bool flag6 = list5._size < items.Length;
+				object obj6 = !flag6;
+				if (obj6 == null)
+				{
+					int size = list5._size + 1;
+					list5._size = size;
+					bool flag7 = list5._size < items.Length;
+					object obj7 = !flag7;
+					if (obj7 != null)
+					{
+						goto IL_0466;
+					}
+					object obj8 = list5._items + list5._size;
+				}
+				else
+				{
+					((List<System.__Canon>)(object)list5).AddWithResize((System.__Canon)(object)"KameHouse");
+				}
+				unionDeputy15 = list5;
+				goto IL_0262;
+			}
+		}
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_0466;
+		IL_0262:
+		int[] array = ubDead15;
+		if (ubDead15 == null || array.Length <= 3)
+		{
+			int[] array2 = new int[4];
+			ubDead15 = array2;
+		}
+		int[] array3 = ubTaken15;
+		if (ubTaken15 == null || array3.Length <= 3)
+		{
+			int[] array4 = new int[4];
+			ubTaken15 = array4;
+		}
+		long[] array5 = ubHit15;
+		if (ubHit15 == null || array5.Length <= 39)
+		{
+			long[] array6 = new long[40];
+			ubHit15 = array6;
+		}
+		int[] array7 = ubDraw15;
+		if (ubDraw15 == null || array7.Length <= 39)
+		{
+			int[] array8 = new int[40];
+			ubDraw15 = array8;
+		}
+		object obj9 = unionIcon15 + 4294959748L;
+		bool flag8 = (nint)obj9 < 11;
+		object obj10 = !flag8;
+		object obj11 = ~obj10;
+		if (obj11 == null)
+		{
+			unionIcon15 = 7553;
+		}
+		if (unionNotice15 == null)
+		{
+			unionNotice15 = "";
+		}
+		return;
+		IL_0466:
+		throw new IndexOutOfRangeException();
+	}
+
+	public void EnsureV11()
+	{
+		//IL_005d: Expected Obj, but got I4
+		EnsureV10();
+		int[] array = karinBuffN;
+		if (karinBuffN == null || array.Length <= 8)
+		{
+			int[] array2 = new int[9];
+			karinBuffN = array2;
+		}
+		bool flag = ribbonLog == null;
+		object obj = !flag;
+		if (obj == null)
+		{
+			List<string> list = (List<string>)(object)new List<System.__Canon>();
+			ribbonLog = list;
+		}
+		int[] array3 = ribbonAtt;
+		if (ribbonAtt == null || array3.Length <= 21)
+		{
+			int[] array4 = new int[22];
+			ribbonAtt = array4;
+		}
+		int[] array5 = ribbonChange;
+		if (ribbonChange == null || array5.Length <= 21)
+		{
+			int[] array6 = new int[22];
+			ribbonChange = array6;
+		}
+	}
+
+	public void EnsureV10()
+	{
+		//IL_0127: Expected Obj, but got I4
+		long[] array = ribbonHold;
+		if (ribbonHold == null || array.Length <= 21)
+		{
+			long[] array2 = new long[22];
+			ribbonHold = array2;
+		}
+		long[] array3 = ribbonCollect;
+		if (ribbonCollect == null || array3.Length <= 21)
+		{
+			long[] array4 = new long[22];
+			ribbonCollect = array4;
+		}
+		long[] array5 = ribbonLostAt;
+		if (ribbonLostAt == null || array5.Length <= 21)
+		{
+			long[] array6 = new long[22];
+			ribbonLostAt = array6;
+		}
+		bool flag = trainMaster < 5;
+		object obj = !flag;
+		object obj2 = ~obj;
+		if (obj2 == null)
+		{
+			trainMaster = 0;
+		}
+	}
+
+	public unsafe int Refine(int item)
+	{
+		//IL_025e: Expected Obj, but got I4
+		//IL_0271: Expected Obj, but got I4
+		//IL_02bc: Expected Obj, but got I4
+		//IL_02cd: Expected Obj, but got Ref
+		//IL_02da: Expected Obj, but got Ref
+		//IL_00db: Expected Obj, but got I4
+		//IL_0100: Expected Obj, but got I4
+		//IL_0111: Expected Obj, but got Ref
+		//IL_01ca: Expected I4, but got Obj
+		//IL_01dc: Expected I4, but got Obj
+		//IL_0183: Expected Obj, but got I4
+		bool flag = refine == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)refine;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (refine = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)refine;
+			bool flag2 = refine == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0133;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c1;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011c;
+		IL_0133:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02e0;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c1;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02e0;
+		IL_011c:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0133;
+		IL_02e0:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c1:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011c;
+	}
+
+	public unsafe void SetRefine(int item, int n)
+	{
+		//IL_0467: Unknown result type (might be due to invalid IL or missing references)
+		//IL_046c: Expected Obj, but got Unknown
+		//IL_0488: Expected Obj, but got I4
+		//IL_00d5: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_04dd: Expected Obj, but got I4
+		//IL_04ee: Expected Obj, but got I4
+		//IL_04fe: Expected Obj, but got Ref
+		//IL_050d: Expected I, but got Obj
+		//IL_051a: Expected Obj, but got Ref
+		//IL_00f4: Expected Obj, but got I4
+		//IL_0307: Expected Obj, but got I4
+		//IL_0318: Expected Obj, but got I4
+		//IL_0328: Expected Obj, but got Ref
+		//IL_0337: Expected I, but got Obj
+		//IL_00c7: Expected Obj, but got I4
+		//IL_0139: Expected Obj, but got I4
+		//IL_03ae: Expected Obj, but got I4
+		//IL_0256: Expected Obj, but got I4
+		//IL_02a5: Expected Obj, but got I4
+		//IL_02d2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02d7: Expected Obj, but got Unknown
+		Count count = (Count)(this + 1304);
+		bool flag = refine == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)refine;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (refine = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)refine;
+			bool flag2 = refine == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0341;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+10]");
+				if ((nint)0 != item)
+				{
+					continue;
+				}
+				obj4 = 5;
+			}
+			else
+			{
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00da;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0341;
+		IL_051f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0341:
+		ex2 = new NullReferenceException();
+		goto IL_034f;
+		IL_035e:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_051f;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00da;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_051f;
+		IL_034f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_035e;
+		IL_00da:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = item;
+				count2.n = n;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_035e;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_0341;
+		}
+		goto IL_034f;
+	}
+
+	public unsafe int StarExp(int hero)
+	{
+		//IL_025e: Expected Obj, but got I4
+		//IL_0271: Expected Obj, but got I4
+		//IL_02bc: Expected Obj, but got I4
+		//IL_02cd: Expected Obj, but got Ref
+		//IL_02da: Expected Obj, but got Ref
+		//IL_00db: Expected Obj, but got I4
+		//IL_0100: Expected Obj, but got I4
+		//IL_0111: Expected Obj, but got Ref
+		//IL_01ca: Expected I4, but got Obj
+		//IL_01dc: Expected I4, but got Obj
+		//IL_0183: Expected Obj, but got I4
+		bool flag = starExp == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)starExp;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (starExp = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)starExp;
+			bool flag2 = starExp == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0133;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c1;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011c;
+		IL_0133:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02e0;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c1;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02e0;
+		IL_011c:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0133;
+		IL_02e0:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c1:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011c;
+	}
+
+	public unsafe void SetStarExp(int hero, int n)
+	{
+		//IL_0467: Unknown result type (might be due to invalid IL or missing references)
+		//IL_046c: Expected Obj, but got Unknown
+		//IL_0488: Expected Obj, but got I4
+		//IL_00d5: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_04dd: Expected Obj, but got I4
+		//IL_04ee: Expected Obj, but got I4
+		//IL_04fe: Expected Obj, but got Ref
+		//IL_050d: Expected I, but got Obj
+		//IL_051a: Expected Obj, but got Ref
+		//IL_00f4: Expected Obj, but got I4
+		//IL_0307: Expected Obj, but got I4
+		//IL_0318: Expected Obj, but got I4
+		//IL_0328: Expected Obj, but got Ref
+		//IL_0337: Expected I, but got Obj
+		//IL_00c7: Expected Obj, but got I4
+		//IL_0139: Expected Obj, but got I4
+		//IL_03ae: Expected Obj, but got I4
+		//IL_0256: Expected Obj, but got I4
+		//IL_02a5: Expected Obj, but got I4
+		//IL_02d2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02d7: Expected Obj, but got Unknown
+		Count count = (Count)(this + 1312);
+		bool flag = starExp == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)starExp;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (starExp = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)starExp;
+			bool flag2 = starExp == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0341;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+10]");
+				if ((nint)0 != hero)
+				{
+					continue;
+				}
+				obj4 = 5;
+			}
+			else
+			{
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00da;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0341;
+		IL_051f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0341:
+		ex2 = new NullReferenceException();
+		goto IL_034f;
+		IL_035e:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_051f;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00da;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_051f;
+		IL_034f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_035e;
+		IL_00da:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = hero;
+				count2.n = n;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_035e;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_0341;
+		}
+		goto IL_034f;
+	}
+
+	public unsafe int Nature(int hero)
+	{
+		//IL_025e: Expected Obj, but got I4
+		//IL_0271: Expected Obj, but got I4
+		//IL_02bc: Expected Obj, but got I4
+		//IL_02cd: Expected Obj, but got Ref
+		//IL_02da: Expected Obj, but got Ref
+		//IL_00db: Expected Obj, but got I4
+		//IL_0100: Expected Obj, but got I4
+		//IL_0111: Expected Obj, but got Ref
+		//IL_01ca: Expected I4, but got Obj
+		//IL_01dc: Expected I4, but got Obj
+		//IL_0183: Expected Obj, but got I4
+		bool flag = nature == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)nature;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (nature = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)nature;
+			bool flag2 = nature == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0133;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c1;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011c;
+		IL_0133:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02e0;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c1;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02e0;
+		IL_011c:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0133;
+		IL_02e0:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c1:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011c;
+	}
+
+	public unsafe void SetNature(int hero, int n)
+	{
+		//IL_0467: Unknown result type (might be due to invalid IL or missing references)
+		//IL_046c: Expected Obj, but got Unknown
+		//IL_0488: Expected Obj, but got I4
+		//IL_00d5: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_04dd: Expected Obj, but got I4
+		//IL_04ee: Expected Obj, but got I4
+		//IL_04fe: Expected Obj, but got Ref
+		//IL_050d: Expected I, but got Obj
+		//IL_051a: Expected Obj, but got Ref
+		//IL_00f4: Expected Obj, but got I4
+		//IL_0307: Expected Obj, but got I4
+		//IL_0318: Expected Obj, but got I4
+		//IL_0328: Expected Obj, but got Ref
+		//IL_0337: Expected I, but got Obj
+		//IL_00c7: Expected Obj, but got I4
+		//IL_0139: Expected Obj, but got I4
+		//IL_03ae: Expected Obj, but got I4
+		//IL_0256: Expected Obj, but got I4
+		//IL_02a5: Expected Obj, but got I4
+		//IL_02d2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02d7: Expected Obj, but got Unknown
+		Count count = (Count)(this + 1320);
+		bool flag = nature == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)nature;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (nature = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)nature;
+			bool flag2 = nature == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0341;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+10]");
+				if ((nint)0 != hero)
+				{
+					continue;
+				}
+				obj4 = 5;
+			}
+			else
+			{
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00da;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0341;
+		IL_051f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0341:
+		ex2 = new NullReferenceException();
+		goto IL_034f;
+		IL_035e:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_051f;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00da;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_051f;
+		IL_034f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_035e;
+		IL_00da:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = hero;
+				count2.n = n;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_035e;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_0341;
+		}
+		goto IL_034f;
+	}
+
+	public void EnsureV9()
+	{
+		//IL_01e6: Expected Obj, but got I4
+		//IL_0210: Expected Obj, but got I4
+		//IL_008c: Expected Obj, but got I4
+		//IL_00d4: Expected Obj, but got I4
+		//IL_011c: Expected Obj, but got I4
+		//IL_0164: Expected Obj, but got I4
+		bool flag = wdhLog == null;
+		object obj = !flag;
+		if (obj == null)
+		{
+			List<string> list = (List<string>)(object)new List<System.__Canon>();
+			wdhLog = list;
+		}
+		if (wdhRank <= 0)
+		{
+			wdhRank = 2000;
+		}
+		bool flag2 = signAddup == null;
+		object obj2 = !flag2;
+		if (obj2 == null)
+		{
+			List<int> list2 = new List<int>();
+			signAddup = list2;
+		}
+		bool flag3 = forge == null;
+		object obj3 = !flag3;
+		if (obj3 == null)
+		{
+			List<Count> list3 = (List<Count>)(object)new List<System.__Canon>();
+			forge = list3;
+		}
+		bool flag4 = chat == null;
+		object obj4 = !flag4;
+		if (obj4 == null)
+		{
+			List<string> list4 = (List<string>)(object)new List<System.__Canon>();
+			chat = list4;
+		}
+		bool flag5 = refine == null;
+		object obj5 = !flag5;
+		if (obj5 == null)
+		{
+			List<Count> list5 = (List<Count>)(object)new List<System.__Canon>();
+			refine = list5;
+		}
+		bool flag6 = starExp == null;
+		object obj6 = !flag6;
+		if (obj6 == null)
+		{
+			List<Count> list6 = (List<Count>)(object)new List<System.__Canon>();
+			starExp = list6;
+		}
+		if (nature == null)
+		{
+			List<Count> list7 = (List<Count>)(object)new List<System.__Canon>();
+			nature = list7;
+		}
+	}
+
+	public unsafe int Forge(int item)
+	{
+		//IL_025e: Expected Obj, but got I4
+		//IL_0271: Expected Obj, but got I4
+		//IL_02bc: Expected Obj, but got I4
+		//IL_02cd: Expected Obj, but got Ref
+		//IL_02da: Expected Obj, but got Ref
+		//IL_00db: Expected Obj, but got I4
+		//IL_0100: Expected Obj, but got I4
+		//IL_0111: Expected Obj, but got Ref
+		//IL_01ca: Expected I4, but got Obj
+		//IL_01dc: Expected I4, but got Obj
+		//IL_0183: Expected Obj, but got I4
+		bool flag = forge == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)forge;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (forge = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)forge;
+			bool flag2 = forge == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0133;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c1;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011c;
+		IL_0133:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02e0;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c1;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02e0;
+		IL_011c:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0133;
+		IL_02e0:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c1:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011c;
+	}
+
+	public unsafe void SetForge(int item, int n)
+	{
+		//IL_0467: Unknown result type (might be due to invalid IL or missing references)
+		//IL_046c: Expected Obj, but got Unknown
+		//IL_0488: Expected Obj, but got I4
+		//IL_00d5: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_04dd: Expected Obj, but got I4
+		//IL_04ee: Expected Obj, but got I4
+		//IL_04fe: Expected Obj, but got Ref
+		//IL_050d: Expected I, but got Obj
+		//IL_051a: Expected Obj, but got Ref
+		//IL_00f4: Expected Obj, but got I4
+		//IL_0307: Expected Obj, but got I4
+		//IL_0318: Expected Obj, but got I4
+		//IL_0328: Expected Obj, but got Ref
+		//IL_0337: Expected I, but got Obj
+		//IL_00c7: Expected Obj, but got I4
+		//IL_0139: Expected Obj, but got I4
+		//IL_03ae: Expected Obj, but got I4
+		//IL_0256: Expected Obj, but got I4
+		//IL_02a5: Expected Obj, but got I4
+		//IL_02d2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02d7: Expected Obj, but got Unknown
+		Count count = (Count)(this + 1232);
+		bool flag = forge == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)forge;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (forge = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)forge;
+			bool flag2 = forge == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0341;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+10]");
+				if ((nint)0 != item)
+				{
+					continue;
+				}
+				obj4 = 5;
+			}
+			else
+			{
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00da;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0341;
+		IL_051f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0341:
+		ex2 = new NullReferenceException();
+		goto IL_034f;
+		IL_035e:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_051f;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00da;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_051f;
+		IL_034f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_035e;
+		IL_00da:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = item;
+				count2.n = n;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_035e;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_0341;
+		}
+		goto IL_034f;
+	}
+
+	public void EnsureV7()
+	{
+		//IL_0166: Expected Obj, but got I4
+		//IL_003f: Expected Obj, but got I4
+		//IL_0087: Expected Obj, but got I4
+		//IL_00cf: Expected Obj, but got I4
+		bool flag = patrolHeroes == null;
+		object obj = !flag;
+		if (obj == null)
+		{
+			List<int> list = new List<int>();
+			patrolHeroes = list;
+		}
+		bool flag2 = chat == null;
+		object obj2 = !flag2;
+		if (obj2 == null)
+		{
+			List<string> list2 = (List<string>)(object)new List<System.__Canon>();
+			chat = list2;
+		}
+		bool flag3 = saleBought == null;
+		object obj3 = !flag3;
+		if (obj3 == null)
+		{
+			List<int> list3 = new List<int>();
+			saleBought = list3;
+		}
+		bool flag4 = allianceBought == null;
+		object obj4 = !flag4;
+		if (obj4 == null)
+		{
+			List<int> list4 = new List<int>();
+			allianceBought = list4;
+		}
+		if (allianceLv <= 0)
+		{
+			allianceLv = 1;
+		}
+		if (karinFloor <= 0)
+		{
+			karinFloor = 1;
+		}
+		if (ribbonStage <= 0)
+		{
+			ribbonStage = 1;
+		}
+	}
+
+	public void EnsureV6()
+	{
+		//IL_01fe: Expected Obj, but got I4
+		//IL_00a4: Expected Obj, but got I4
+		//IL_00ec: Expected Obj, but got I4
+		//IL_0134: Expected Obj, but got I4
+		//IL_017c: Expected Obj, but got I4
+		bool flag = pokeOpen == null;
+		object obj = !flag;
+		if (obj == null)
+		{
+			List<int> list = new List<int>();
+			pokeOpen = list;
+		}
+		int[] array = pokeBox;
+		if (pokeBox == null || array.Length <= 2)
+		{
+			int[] array2 = new int[3];
+			pokeBox = array2;
+		}
+		bool flag2 = fanPrizes == null;
+		object obj2 = !flag2;
+		if (obj2 == null)
+		{
+			List<string> list2 = (List<string>)(object)new List<System.__Canon>();
+			fanPrizes = list2;
+		}
+		bool flag3 = fanOpen == null;
+		object obj3 = !flag3;
+		if (obj3 == null)
+		{
+			List<int> list3 = new List<int>();
+			fanOpen = list3;
+		}
+		bool flag4 = heroExp == null;
+		object obj4 = !flag4;
+		if (obj4 == null)
+		{
+			List<Count> list4 = (List<Count>)(object)new List<System.__Canon>();
+			heroExp = list4;
+		}
+		bool flag5 = claimed == null;
+		object obj5 = !flag5;
+		if (obj5 == null)
+		{
+			List<int> list5 = new List<int>();
+			claimed = list5;
+		}
+		if (owned == null)
+		{
+			List<int> list6 = new List<int>();
+			owned = list6;
+		}
+	}
+
+	public unsafe int StarOf(int stage)
+	{
+		//IL_025e: Expected Obj, but got I4
+		//IL_0271: Expected Obj, but got I4
+		//IL_02bc: Expected Obj, but got I4
+		//IL_02cd: Expected Obj, but got Ref
+		//IL_02da: Expected Obj, but got Ref
+		//IL_00da: Expected Obj, but got I4
+		//IL_00ff: Expected Obj, but got I4
+		//IL_0110: Expected Obj, but got Ref
+		//IL_01c9: Expected I4, but got Obj
+		//IL_01db: Expected I4, but got Obj
+		//IL_0182: Expected Obj, but got I4
+		bool flag = stars == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)stars;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (stars = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)stars;
+			bool flag2 = stars == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0132;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c0;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011b;
+		IL_0132:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02e0;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c0;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02e0;
+		IL_011b:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0132;
+		IL_02e0:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c0:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011b;
+	}
+
+	public unsafe void SetStar(int stage, int n)
+	{
+		//IL_0486: Unknown result type (might be due to invalid IL or missing references)
+		//IL_048b: Expected Obj, but got Unknown
+		//IL_04a7: Expected Obj, but got I4
+		//IL_00f4: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_052d: Expected Obj, but got I4
+		//IL_053e: Expected Obj, but got I4
+		//IL_054e: Expected Obj, but got Ref
+		//IL_055d: Expected I, but got Obj
+		//IL_056a: Expected Obj, but got Ref
+		//IL_0113: Expected Obj, but got I4
+		//IL_0326: Expected Obj, but got I4
+		//IL_0337: Expected Obj, but got I4
+		//IL_0347: Expected Obj, but got Ref
+		//IL_0356: Expected I, but got Obj
+		//IL_0158: Expected Obj, but got I4
+		//IL_04f2: Expected Obj, but got I4
+		//IL_03cd: Expected Obj, but got I4
+		//IL_0275: Expected Obj, but got I4
+		//IL_02c4: Expected Obj, but got I4
+		//IL_02f1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02f6: Expected Obj, but got Unknown
+		Count count = (Count)(this + 240);
+		bool flag = stars == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)stars;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (stars = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)stars;
+			bool flag2 = stars == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0360;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+10]");
+				if ((nint)0 != stage)
+				{
+					continue;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+14]");
+				if ((nint)0 < (nint)n)
+				{
+				}
+				obj4 = 6;
+			}
+			else
+			{
+				obj4 = 7;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00f9;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0360;
+		IL_04f7:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_037d:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_04f7;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00f9;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_04f7;
+		IL_00f9:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 7)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = stage;
+				count2.n = n;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_037d;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_0360;
+		}
+		goto IL_036e;
+		IL_0360:
+		ex2 = new NullReferenceException();
+		goto IL_036e;
+		IL_036e:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_037d;
+	}
+
+	private unsafe void PartnerShared19()
+	{
+		//IL_1083: Expected Obj, but got I4
+		//IL_0041: Expected Obj, but got I4
+		//IL_0087: Expected VT, but got I4
+		//IL_0026: Expected I, but got Obj
+		//IL_00d0: Expected VT, but got I4
+		//IL_00f5: Expected I4, but got I8
+		//IL_0107: Expected VT, but got I4
+		//IL_010c: Expected I, but got Obj
+		//IL_04f0: Expected I, but got Obj
+		//IL_129a: Expected Obj, but got I4
+		//IL_12a7: Expected Obj, but got I8
+		//IL_1255: Expected Obj, but got I4
+		//IL_1262: Expected I, but got Obj
+		//IL_126a: Expected Obj, but got Ref
+		//IL_0eb0: Expected Obj, but got I4
+		//IL_0ebd: Expected I, but got Obj
+		//IL_051f: Expected Obj, but got I4
+		//IL_109a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_109f: Expected Obj, but got Unknown
+		//IL_0176: Expected Obj, but got I8
+		//IL_0d3e: Expected I4, but got Obj
+		//IL_0d49: Expected I4, but got Obj
+		//IL_03b0: Expected Obj, but got I4
+		//IL_03bd: Expected Obj, but got I8
+		//IL_0402: Expected Obj, but got I8
+		//IL_04d8: Expected Obj, but got I8
+		//IL_04e6: Expected I, but got Obj
+		//IL_0dbd: Expected Obj, but got I
+		//IL_112d: Expected Obj, but got I4
+		//IL_1142: Expected Obj, but got I8
+		//IL_1147: Expected I, but got Obj
+		//IL_114f: Expected Obj, but got Ref
+		//IL_105a: Expected I, but got Obj
+		//IL_1031: Expected I, but got Obj
+		//IL_0e0f: Expected Obj, but got I
+		//IL_0e14: Expected I, but got Obj
+		//IL_0363: Expected Obj, but got I4
+		//IL_0381: Expected I, but got Obj
+		//IL_0c47: Expected Obj, but got I4
+		//IL_0c62: Expected Obj, but got I8
+		//IL_0c75: Expected I, but got Obj
+		//IL_0c7d: Expected Obj, but got Ref
+		//IL_0288: Expected Obj, but got I4
+		//IL_02b9: Expected Obj, but got I4
+		//IL_02de: Expected Obj, but got I8
+		//IL_0693: Expected Obj, but got I4
+		//IL_06b6: Expected Obj, but got I8
+		//IL_06c9: Expected I, but got Obj
+		//IL_0320: Expected Obj, but got I4
+		//IL_0330: Expected Obj, but got Ref
+		//IL_0335: Expected I, but got Obj
+		//IL_01f0: Expected Obj, but got I8
+		//IL_0cf6: Expected Obj, but got I4
+		//IL_072e: Expected Obj, but got I8
+		//IL_0764: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0769: Expected Obj, but got Unknown
+		//IL_0771: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0776: Expected I4, but got Unknown
+		//IL_0790: Expected Obj, but got I4
+		//IL_079e: Expected Obj, but got I4
+		//IL_07be: Unknown result type (might be due to invalid IL or missing references)
+		//IL_07c3: Expected Obj, but got Unknown
+		//IL_11e2: Expected Obj, but got I4
+		//IL_07f0: Expected Obj, but got I
+		//IL_0815: Expected Obj, but got I
+		//IL_0825: Unknown result type (might be due to invalid IL or missing references)
+		//IL_082a: Expected Obj, but got Unknown
+		//IL_08ac: Expected Obj, but got I4
+		//IL_08cf: Expected Obj, but got I8
+		//IL_08e2: Expected I, but got Obj
+		//IL_090e: Expected Obj, but got I
+		//IL_091c: Expected I4, but got Obj
+		//IL_0932: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0937: Expected Obj, but got Unknown
+		//IL_0940: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0945: Expected Obj, but got Unknown
+		//IL_0955: Unknown result type (might be due to invalid IL or missing references)
+		//IL_095a: Expected I4, but got Unknown
+		//IL_09c7: Expected Obj, but got I4
+		//IL_09ea: Expected Obj, but got I8
+		//IL_09fd: Expected I, but got Obj
+		//IL_0a20: Expected I4, but got Obj
+		//IL_0a54: Expected I4, but got Obj
+		//IL_0a80: Expected Obj, but got I4
+		//IL_0aa3: Expected Obj, but got I8
+		//IL_0ab6: Expected I, but got Obj
+		//IL_0aff: Expected Obj, but got I4
+		//IL_0b53: Expected Obj, but got I4
+		//IL_0b7f: Expected Obj, but got I4
+		//IL_0ba2: Expected Obj, but got I8
+		//IL_0bb5: Expected I, but got Obj
+		//IL_0bdd: Expected Obj, but got I4
+		bool flag = partnerSlots == null;
+		object obj = !flag;
+		nint num = default;
+		if (obj == null)
+		{
+			num = (nint)(partnerSlots = (List<Count>)(object)new List<System.__Canon>());
+		}
+		bool flag2 = (byte)(~(partnerShared19 ? 1u : 0u)) != 0;
+		object obj2 = !flag2;
+		if (obj2 != null)
+		{
+			return;
+		}
+		int[] array = team;
+		partnerShared19 = true;
+		bool flag3 = team == null;
+		bool flag4 = false;
+		List<System.__Canon>.Enumerator enumerator = (List<System.__Canon>.Enumerator)0;
+		bool flag5 = true;
+		OriginalState originalState = this;
+		nint num3 = default;
+		bool flag8 = default;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		OriginalState originalState2 = default;
+		object obj8;
+		bool flag12;
+		bool flag13;
+		object obj9;
+		List<System.__Canon>.Enumerator enumerator5;
+		IntPtr intPtr;
+		nint num4;
+		OriginalState originalState3;
+		object obj10 = default;
+		NullReferenceException ex2 = default;
+		nint num2 = default;
+		bool flag9;
+		object obj7 = default;
+		List<System.__Canon>.Enumerator enumerator4 = default;
+		NullReferenceException ex;
+		if (!flag3)
+		{
+			flag5 = (byte)array.Length != 0;
+			bool flag6 = array.Length < 1;
+			flag4 = false;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			originalState = this;
+			if (!flag6)
+			{
+				flag5 = (byte)((flag5 ? 1 : 0) & 0xFFFFFFFFL) != 0;
+				flag4 = false;
+				enumerator = (List<System.__Canon>.Enumerator)0;
+				num2 = unchecked((nint)null);
+				originalState = null;
+				while (true)
+				{
+					bool flag7 = (nint)originalState < (flag5 ? 1 : 0);
+					object obj3 = !flag7;
+					originalState2 = (OriginalState)3435973837L;
+					if (obj3 != null)
+					{
+						break;
+					}
+					object obj4 = (object)array + (object)originalState;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v392 @ X9_v37+20]");
+					num3 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v392 @ X9_v37+20]");
+					if ((nint)0 >= (nint)1)
+					{
+						flag3 = partnerSlots == null;
+						originalState2 = (OriginalState)3435973837L;
+						if (flag3)
+						{
+							goto IL_0eec;
+						}
+						List<System.__Canon>.Enumerator enumerator2 = ((List<System.__Canon>)(object)partnerSlots).GetEnumerator();
+						while (enumerator.MoveNext())
+						{
+							if (flag8)
+							{
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+10]");
+								if ((nint)0 < (nint)10)
+								{
+									continue;
+								}
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+10]");
+								object obj5 = 0 * 3435973837L;
+								object obj6 = obj5 >> 35;
+								if ((nint)obj6 == num3)
+								{
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+14]");
+									if ((nint)0 > (nint)0)
+									{
+										num2 = num3;
+										break;
+									}
+								}
+								continue;
+							}
+							goto IL_0340;
+						}
+						Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+						flag4 = flag8;
+						enumerator = enumerator3;
+						flag9 = false;
+						obj7 = 0;
+						enumerator4 = enumerator3;
+						originalState2 = (OriginalState)3435973837L;
+						num = unchecked((nint)null);
+						ex = (NullReferenceException)(&enumerator);
+						flag3 = false;
+						flag5 = true;
+						flag3 = false;
+						bool flag10 = num2 == 0;
+						obj8 = !flag10;
+						bool flag11 = num2 > 0;
+						flag12 = flag8;
+						enumerator = enumerator3;
+						flag13 = false;
+						obj9 = 0;
+						enumerator5 = enumerator3;
+						intPtr = num3;
+						num4 = num2;
+						originalState3 = (OriginalState)3435973837L;
+						if (flag11)
+						{
+							goto IL_0593;
+						}
+						flag5 = (byte)array.Length != 0;
+						obj10 = obj8;
+						flag4 = flag8;
+						enumerator = enumerator3;
+						flag8 = false;
+						obj7 = 0;
+						enumerator4 = enumerator3;
+						ex2 = (NullReferenceException)(&enumerator);
+						num = unchecked((nint)null);
+					}
+					originalState = (OriginalState)(originalState + 1);
+					if ((nint)originalState < (flag5 ? 1 : 0))
+					{
+						continue;
+					}
+					goto IL_0396;
+				}
+				goto IL_0ede;
+			}
+		}
+		goto IL_0410;
+		IL_0f11:
+		NullReferenceException ex3 = new NullReferenceException();
+		goto IL_0f1f;
+		IL_10f4:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		IndexOutOfRangeException ex5;
+		IndexOutOfRangeException ex4 = ex5;
+		IndexOutOfRangeException ex6 = default;
+		object obj12 = default;
+		while (true)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+			object obj11;
+			if (num == 2)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+				flag9 = true;
+				obj11 = obj7;
+				flag5 = true;
+			}
+			else
+			{
+				bool flag14 = num != 1;
+				ex4 = ex6;
+				if (flag14)
+				{
+					goto IL_11f0;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+				obj11 = obj12;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+				obj7 = obj12;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			if (obj11 == null)
+			{
+				break;
+			}
+			OutOfMemoryException ex7 = new OutOfMemoryException();
+			num = unchecked((nint)null);
+			ex4 = (IndexOutOfRangeException)(object)ex7;
+			goto IL_11f0;
+			IL_11f0:
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		}
+		obj8 = obj10;
+		num4 = num2;
+		num = unchecked((nint)null);
+		ex = ex2;
+		flag5 = false;
+		goto IL_11ff;
+		IL_0f1f:
+		ex5 = new IndexOutOfRangeException();
+		goto IL_10f4;
+		IL_0ec2:
+		NullReferenceException ex8 = new NullReferenceException();
+		goto IL_0ed0;
+		IL_0410:
+		if (partnerSlots != null)
+		{
+			List<System.__Canon>.Enumerator enumerator6 = ((List<System.__Canon>)(object)partnerSlots).GetEnumerator();
+			flag5 = flag8;
+			List<System.__Canon>.Enumerator enumerator7 = default;
+			while (true)
+			{
+				if (enumerator.MoveNext())
+				{
+					if (!flag8)
+					{
+						break;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+10]");
+					flag5 = false;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+10]");
+					if ((nint)0 < (nint)10)
+					{
+						continue;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+14]");
+					if ((nint)0 < (nint)1)
+					{
+						continue;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v292 @ stack_-88_v21 (System.Boolean)+10]");
+					object obj13 = 0 * 3435973837L;
+					num2 = obj13 >> 35;
+				}
+				else
+				{
+					num2 = unchecked((nint)null);
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				flag4 = flag8;
+				enumerator = enumerator7;
+				flag9 = false;
+				obj7 = 0;
+				enumerator4 = enumerator7;
+				num = unchecked((nint)null);
+				ex = (NullReferenceException)(&enumerator);
+				flag3 = false;
+				flag5 = true;
+				obj8 = obj10;
+				flag12 = flag8;
+				enumerator = enumerator7;
+				flag13 = false;
+				obj9 = 0;
+				enumerator5 = enumerator7;
+				intPtr = num3;
+				num4 = num2;
+				originalState3 = originalState2;
+				goto IL_0593;
+			}
+			NullReferenceException ex9 = new NullReferenceException();
+			flag4 = flag8;
+			flag8 = false;
+			obj7 = 0;
+			enumerator4 = enumerator7;
+			num = unchecked((nint)null);
+			goto IL_0ec2;
+		}
+		goto IL_0eec;
+		IL_0396:
+		bool flag15 = num2 == 0;
+		object obj14 = !flag15;
+		originalState2 = (OriginalState)3435973837L;
+		obj8 = obj10;
+		flag12 = flag4;
+		flag13 = flag8;
+		obj9 = obj7;
+		enumerator5 = enumerator4;
+		intPtr = num3;
+		num4 = num2;
+		originalState3 = (OriginalState)3435973837L;
+		if (obj14 == null)
+		{
+			goto IL_0410;
+		}
+		goto IL_0593;
+		IL_0ede:
+		IndexOutOfRangeException ex10 = new IndexOutOfRangeException();
+		goto IL_0eec;
+		IL_11ff:
+		bool flag16 = !flag9;
+		flag3 = !flag16;
+		obj10 = obj8;
+		num2 = num4;
+		if (!flag3)
+		{
+			bool flag17 = (flag5 ? 1 : 0) == 14;
+			flag12 = flag4;
+			flag13 = flag9;
+			obj9 = obj7;
+			enumerator5 = enumerator4;
+			intPtr = num3;
+			originalState3 = originalState2;
+			if (!flag17)
+			{
+				bool flag18 = !flag5;
+				object obj15 = !flag18;
+				flag12 = flag4;
+				flag13 = flag9;
+				obj9 = obj7;
+				enumerator5 = enumerator4;
+				intPtr = num3;
+				originalState3 = originalState2;
+				if (obj15 != null)
+				{
+					return;
+				}
+			}
+			goto IL_0d34;
+		}
+		goto IL_0f02;
+		IL_0593:
+		List<Count> list = (List<Count>)(object)new List<System.__Canon>();
+		bool flag19 = num4 < 1;
+		num = 0;
+		originalState = (OriginalState)(object)list;
+		if (flag19)
+		{
+			goto IL_0d34;
+		}
+		flag3 = partnerSlots == null;
+		obj10 = obj8;
+		flag4 = flag12;
+		flag8 = flag13;
+		obj7 = obj9;
+		enumerator4 = enumerator5;
+		num3 = intPtr;
+		num2 = num4;
+		originalState2 = originalState3;
+		num = 0;
+		flag5 = false;
+		originalState = (OriginalState)(object)list;
+		if (flag3)
+		{
+			goto IL_0eec;
+		}
+		List<System.__Canon>.Enumerator enumerator8 = ((List<System.__Canon>)(object)partnerSlots).GetEnumerator();
+		flag5 = flag13;
+		List<System.__Canon>.Enumerator enumerator9 = default;
+		while (enumerator.MoveNext())
+		{
+			flag3 = !flag13;
+			obj10 = obj8;
+			flag4 = flag13;
+			enumerator = enumerator9;
+			flag8 = false;
+			obj7 = 0;
+			enumerator4 = enumerator9;
+			num3 = 0;
+			num2 = num4;
+			originalState2 = (OriginalState)3435973837L;
+			array = (int[])(object)typeof(Count);
+			num = unchecked((nint)null);
+			originalState = (OriginalState)(object)list;
+			if (flag3)
+			{
+				goto IL_0ec2;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+10]");
+			flag5 = false;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+10]");
+			if ((nint)0 < (nint)10)
+			{
+				continue;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+10]");
+			object obj16 = 0 * 3435973837L;
+			object obj17 = obj16 >> 35;
+			if ((nint)obj17 != num4)
+			{
+				continue;
+			}
+			object obj18 = obj17 * 10;
+			flag5 = (byte)(flag5 - obj18) != 0;
+			bool flag20 = (flag5 ? 1 : 0) < 7;
+			object obj19 = !flag20;
+			object obj20 = (flag5 ? 1 : 0) - 7;
+			bool flag21 = obj20 == null;
+			object obj21 = ~obj19;
+			object obj22 = obj21 | flag21;
+			object obj23 = ~obj22;
+			bool flag22;
+			bool flag23;
+			if (obj23 == null)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+14]");
+				object obj24 = -1;
+				flag22 = (nint)obj24 < 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+14]");
+				object obj25 = (nint)0 ^ (nint)1;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+14]");
+				object obj26 = 0 ^ obj24;
+				object obj27 = obj25 & obj26;
+				flag23 = (nint)obj27 < 0;
+			}
+			else
+			{
+				flag23 = false;
+				flag22 = true;
+			}
+			bool flag24 = flag22 == flag23;
+			object obj28 = !flag24;
+			if (obj28 != null)
+			{
+				continue;
+			}
+			Count count = new Count();
+			flag3 = count == null;
+			obj10 = obj8;
+			flag4 = flag13;
+			enumerator = enumerator9;
+			flag9 = false;
+			obj7 = 0;
+			enumerator4 = enumerator9;
+			num3 = 0;
+			num2 = num4;
+			originalState2 = (OriginalState)3435973837L;
+			array = (int[])(object)typeof(Count);
+			num = unchecked((nint)null);
+			originalState = (OriginalState)(object)list;
+			if (!flag3)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+10]");
+				object obj29 = (nint)0 * (nint)1717986919;
+				int num5 = obj29 >> 63;
+				object obj30 = obj29 >> 34;
+				object obj31 = obj30 + num5;
+				object obj32 = obj31 * 10;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+10]");
+				int id = 0 - obj32;
+				count.id = id;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+14]");
+				flag5 = false;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v129 @ stack_-88_v15 (System.Boolean)+14]");
+				count.n = 0;
+				flag3 = list == null;
+				obj10 = obj8;
+				flag4 = flag13;
+				enumerator = enumerator9;
+				flag8 = false;
+				obj7 = 0;
+				enumerator4 = enumerator9;
+				num3 = 0;
+				num2 = num4;
+				originalState2 = (OriginalState)3435973837L;
+				array = (int[])(object)typeof(Count);
+				num = unchecked((nint)null);
+				originalState = (OriginalState)(object)list;
+				if (!flag3)
+				{
+					flag5 = (byte)(int)list._items != 0;
+					nint num6 = 0;
+					num5 = list._version + 1;
+					list._version = num5;
+					flag3 = (byte)(int)(~list._items) != 0;
+					obj10 = obj8;
+					flag4 = flag13;
+					enumerator = enumerator9;
+					flag8 = false;
+					obj7 = 0;
+					enumerator4 = enumerator9;
+					num3 = 0;
+					num2 = num4;
+					originalState2 = (OriginalState)3435973837L;
+					array = (int[])(object)typeof(Count);
+					num = unchecked((nint)null);
+					originalState = (OriginalState)(object)list;
+					if (!flag3)
+					{
+						num5 = list._size;
+						int size = list._size;
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+18]");
+						bool flag25 = (nint)size < (nint)0;
+						object obj33 = !flag25;
+						if (obj33 == null)
+						{
+							int size2 = list._size + 1;
+							list._size = size2;
+							int size3 = list._size;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+18]");
+							bool flag26 = (nint)size3 < (nint)0;
+							object obj34 = !flag26;
+							obj10 = obj8;
+							flag4 = flag13;
+							enumerator = enumerator9;
+							flag9 = false;
+							obj7 = 0;
+							enumerator4 = enumerator9;
+							num3 = 0;
+							num2 = num4;
+							originalState2 = (OriginalState)3435973837L;
+							array = (int[])(object)typeof(Count);
+							num = unchecked((nint)null);
+							originalState = (OriginalState)(object)list;
+							if (obj34 == null)
+							{
+								object obj35 = (flag5 ? 1 : 0) + list._size;
+								continue;
+							}
+							goto IL_0f1f;
+						}
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v967 @ X9_v24 (Il2CppMethodInfo)+38]");
+						flag5 = false;
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+58]");
+						int num7 = 0;
+						((List<System.__Canon>)(object)list).AddWithResize((System.__Canon)(object)count);
+						continue;
+					}
+				}
+				goto IL_0ed0;
+			}
+			goto IL_0f11;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		flag4 = flag13;
+		enumerator = enumerator9;
+		flag9 = false;
+		obj7 = 0;
+		enumerator4 = enumerator9;
+		num3 = 0;
+		originalState2 = (OriginalState)3435973837L;
+		array = (int[])(object)typeof(Count);
+		num = unchecked((nint)null);
+		ex = (NullReferenceException)(&enumerator);
+		flag5 = true;
+		originalState = (OriginalState)(object)list;
+		goto IL_11ff;
+		IL_0d34:
+		flag5 = (byte)(int)partnerSlots != 0;
+		flag3 = (byte)(int)(~partnerSlots) != 0;
+		obj10 = obj8;
+		flag4 = flag12;
+		flag8 = flag13;
+		obj7 = obj9;
+		enumerator4 = enumerator5;
+		num3 = intPtr;
+		num2 = num4;
+		originalState2 = originalState3;
+		if (!flag3)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+18]");
+			int num7 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+1C]");
+			object obj36 = (nint)0 + (nint)1;
+			_ = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+18]");
+			if ((nint)0 >= (nint)1)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+10]");
+				nint num8 = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v1088 @ X8_v12 (System.Boolean)+18]");
+				Array.Clear((Array)num8, 0, 0);
+				num = unchecked((nint)null);
+			}
+			flag3 = partnerSlots == null;
+			obj10 = obj8;
+			flag4 = flag12;
+			flag8 = flag13;
+			obj7 = obj9;
+			enumerator4 = enumerator5;
+			num3 = intPtr;
+			num2 = num4;
+			originalState2 = originalState3;
+			if (!flag3)
+			{
+				((List<System.__Canon>)(object)partnerSlots).AddRange((IEnumerable<System.__Canon>)(object)originalState);
+				return;
+			}
+		}
+		goto IL_0eec;
+		IL_0ed0:
+		NullReferenceException ex11 = new NullReferenceException();
+		goto IL_0ede;
+		IL_0340:
+		NullReferenceException ex12 = new NullReferenceException();
+		flag4 = flag8;
+		flag9 = false;
+		obj7 = 0;
+		enumerator4 = enumerator3;
+		num3 = 1;
+		originalState2 = originalState;
+		num = unchecked((nint)null);
+		ex5 = (IndexOutOfRangeException)(object)ex12;
+		flag5 = flag8;
+		goto IL_10f4;
+		IL_0f02:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_0f11;
+		IL_0eec:
+		ex = new NullReferenceException();
+		flag9 = flag8;
+		goto IL_0f02;
+	}
+
+	public unsafe int Partner(int hero, int slot)
+	{
+		//IL_0330: Expected Obj, but got I4
+		//IL_0339: Expected Obj, but got I4
+		//IL_0341: Expected Obj, but got Ref
+		//IL_0352: Expected Obj, but got Ref
+		//IL_01f5: Expected Obj, but got I4
+		//IL_0135: Expected Obj, but got I4
+		//IL_0176: Expected Obj, but got I4
+		//IL_017f: Expected Obj, but got I4
+		//IL_0187: Expected Obj, but got Ref
+		//IL_0277: Expected Obj, but got I4
+		PartnerShared19();
+		int result;
+		object obj = default;
+		object obj2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		int num = default;
+		if (partnerSlots != null)
+		{
+			List<System.__Canon>.Enumerator enumerator = ((List<System.__Canon>)(object)partnerSlots).GetEnumerator();
+			List<System.__Canon>.Enumerator enumerator2 = default;
+			if (!enumerator2.MoveNext())
+			{
+				result = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj = 0;
+				obj2 = 0;
+				ex = (NullReferenceException)(&enumerator2);
+				num = 0;
+				ex2 = (NullReferenceException)(&enumerator2);
+				goto IL_011b;
+			}
+			NullReferenceException ex3 = new NullReferenceException();
+			obj = 0;
+			obj2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			num = 0;
+		}
+		ex2 = new NullReferenceException();
+		goto IL_01a4;
+		IL_01a4:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		object obj3;
+		OutOfMemoryException ex4;
+		if (num == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			obj3 = obj2;
+		}
+		else
+		{
+			bool flag = num != 1;
+			OutOfMemoryException ex5 = default;
+			ex4 = ex5;
+			if (flag)
+			{
+				goto IL_0357;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj4 = default;
+			obj3 = obj4;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = obj4;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag2 = obj3 == null;
+		object obj5 = !flag2;
+		if (obj5 == null)
+		{
+			num = 0;
+			ex2 = ex;
+			result = 0;
+			goto IL_011b;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num = 0;
+		ex4 = ex6;
+		goto IL_0357;
+		IL_0357:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result2 = default;
+		return result2;
+		IL_011b:
+		bool flag3 = obj == null;
+		object obj6 = !flag3;
+		if (obj6 == null)
+		{
+			return result;
+		}
+		goto IL_01a4;
+	}
+
+	public unsafe void SetPartner(int hero, int slot, int other)
+	{
+		//IL_043c: Expected VT, but got I4
+		//IL_007b: Expected Obj, but got I4
+		//IL_0488: Expected Obj, but got I4
+		//IL_0499: Expected Obj, but got I4
+		//IL_04b2: Expected Obj, but got Ref
+		//IL_04c1: Expected I, but got Obj
+		//IL_04c9: Expected Obj, but got Ref
+		//IL_009a: Expected Obj, but got I4
+		//IL_02ac: Expected Obj, but got I4
+		//IL_02bd: Expected Obj, but got I4
+		//IL_02d6: Expected Obj, but got Ref
+		//IL_02e5: Expected I, but got Obj
+		//IL_0358: Expected Obj, but got I4
+		//IL_006d: Expected Obj, but got I4
+		//IL_00df: Expected Obj, but got I4
+		//IL_01fa: Expected Obj, but got I4
+		//IL_0249: Expected Obj, but got I4
+		//IL_0272: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0277: Expected Obj, but got Unknown
+		PartnerShared19();
+		bool flag = partnerSlots == null;
+		object obj2 = default;
+		object obj = obj2;
+		List<System.__Canon>.Enumerator enumerator = (List<System.__Canon>.Enumerator)0;
+		object obj3;
+		object obj4 = default;
+		NullReferenceException ex = default;
+		int num = default;
+		NullReferenceException ex2;
+		if (!flag)
+		{
+			List<System.__Canon>.Enumerator enumerator2 = ((List<System.__Canon>)(object)partnerSlots).GetEnumerator();
+			List<System.__Canon>.Enumerator enumerator3 = default;
+			List<System.__Canon>.Enumerator enumerator4;
+			nint num2;
+			while (true)
+			{
+				if (enumerator.MoveNext())
+				{
+					if (obj2 == null)
+					{
+						break;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v106 @ stack_-68+10]");
+					if ((nint)0 != slot)
+					{
+						continue;
+					}
+					obj3 = 4;
+				}
+				else
+				{
+					obj3 = 5;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj = 0;
+				enumerator = enumerator3;
+				obj4 = 0;
+				enumerator4 = enumerator3;
+				num = 0;
+				ex = (NullReferenceException)(&enumerator);
+				num2 = (nint)typeof(Count);
+				ex2 = (NullReferenceException)(&enumerator);
+				goto IL_0080;
+			}
+			NullReferenceException ex3 = new NullReferenceException();
+			obj = 0;
+			enumerator = enumerator3;
+			obj4 = 0;
+			enumerator4 = enumerator3;
+			num = 0;
+			ex = (NullReferenceException)(&enumerator);
+			num2 = (nint)typeof(Count);
+		}
+		goto IL_02eb;
+		IL_04cf:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0308:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if (num == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			obj3 = obj4;
+		}
+		else
+		{
+			bool flag2 = num != 1;
+			ex5 = ex4;
+			if (flag2)
+			{
+				goto IL_04cf;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj5 = default;
+			obj3 = obj5;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj4 = obj5;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag3 = obj3 == null;
+		num = 0;
+		ex2 = ex;
+		if (flag3)
+		{
+			goto IL_0080;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num = 0;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_04cf;
+		IL_0080:
+		bool flag4 = obj == null;
+		object obj6 = !flag4;
+		if (obj6 == null)
+		{
+			if ((nint)obj3 != 5)
+			{
+				bool flag5 = obj3 == null;
+				object obj7 = !flag5;
+				if (obj7 != null)
+				{
+					return;
+				}
+			}
+			Count count = default;
+			List<System.__Canon> list = (List<System.__Canon>)(object)((OriginalState)(object)count).partnerSlots;
+			count = new Count();
+			bool flag6 = count == null;
+			num = 0;
+			if (!flag6)
+			{
+				count.id = slot;
+				count.n = other;
+				bool flag7 = ((OriginalState)(object)count).partnerSlots == null;
+				num = 0;
+				if (!flag7)
+				{
+					System.__Canon[] items = list._items;
+					int version = list._version + 1;
+					list._version = version;
+					bool flag8 = list._items == null;
+					num = 0;
+					if (!flag8)
+					{
+						version = list._size;
+						bool flag9 = list._size < items.Length;
+						object obj8 = !flag9;
+						if (obj8 == null)
+						{
+							int size = list._size + 1;
+							list._size = size;
+							bool flag10 = list._size < items.Length;
+							object obj9 = !flag10;
+							num = 0;
+							if (obj9 == null)
+							{
+								object obj10 = list._items + list._size;
+								return;
+							}
+							goto IL_0308;
+						}
+						((List<System.__Canon>)(object)((OriginalState)(object)count).partnerSlots).AddWithResize((System.__Canon)(object)count);
+						return;
+					}
+				}
+			}
+			goto IL_02eb;
+		}
+		goto IL_02f9;
+		IL_02eb:
+		ex2 = new NullReferenceException();
+		goto IL_02f9;
+		IL_02f9:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_0308;
+	}
+
+	public unsafe int ItemLv(int id)
+	{
+		//IL_025e: Expected Obj, but got I4
+		//IL_0271: Expected Obj, but got I4
+		//IL_02bc: Expected Obj, but got I4
+		//IL_02cd: Expected Obj, but got Ref
+		//IL_02da: Expected Obj, but got Ref
+		//IL_00db: Expected Obj, but got I4
+		//IL_0100: Expected Obj, but got I4
+		//IL_0111: Expected Obj, but got Ref
+		//IL_01ca: Expected I4, but got Obj
+		//IL_01dc: Expected I4, but got Obj
+		//IL_0183: Expected Obj, but got I4
+		bool flag = itemLv == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)itemLv;
+		List<Count> list2 = (List<Count>)32571392;
+		List<Count> list5;
+		List<Count> list4;
+		if (obj == null)
+		{
+			List<Count> list3 = (itemLv = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)itemLv;
+			bool flag2 = itemLv == null;
+			list2 = list3;
+			list4 = list3;
+			list5 = list3;
+			if (flag2)
+			{
+				goto IL_0133;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator = list.GetEnumerator();
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj2 = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!enumerator2.MoveNext())
+		{
+			num = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			list4 = null;
+			ex2 = (NullReferenceException)(&enumerator2);
+			goto IL_00c1;
+		}
+		ex2 = new NullReferenceException();
+		obj2 = 0;
+		num2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		list4 = null;
+		goto IL_011c;
+		IL_0133:
+		NullReferenceException ex3 = new NullReferenceException();
+		NullReferenceException ex4;
+		if ((nint)list4 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag3 = (nint)list4 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_02e0;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = num == 0;
+		list4 = null;
+		ex2 = ex;
+		list2 = list5;
+		if (flag4)
+		{
+			goto IL_00c1;
+		}
+		OutOfMemoryException ex5 = new OutOfMemoryException();
+		list4 = null;
+		ex4 = (NullReferenceException)(object)ex5;
+		goto IL_02e0;
+		IL_011c:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		list5 = list2;
+		goto IL_0133;
+		IL_02e0:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_00c1:
+		bool flag5 = obj2 == null;
+		object obj4 = !flag5;
+		if (obj4 == null)
+		{
+			return num;
+		}
+		goto IL_011c;
+	}
+
+	public unsafe void SetItemLv(int id, int lv)
+	{
+		//IL_0467: Unknown result type (might be due to invalid IL or missing references)
+		//IL_046c: Expected Obj, but got Unknown
+		//IL_0488: Expected Obj, but got I4
+		//IL_00d5: Expected Obj, but got I4
+		//IL_004b: Expected VT, but got I4
+		//IL_04dd: Expected Obj, but got I4
+		//IL_04ee: Expected Obj, but got I4
+		//IL_04fe: Expected Obj, but got Ref
+		//IL_050d: Expected I, but got Obj
+		//IL_051a: Expected Obj, but got Ref
+		//IL_00f4: Expected Obj, but got I4
+		//IL_0307: Expected Obj, but got I4
+		//IL_0318: Expected Obj, but got I4
+		//IL_0328: Expected Obj, but got Ref
+		//IL_0337: Expected I, but got Obj
+		//IL_00c7: Expected Obj, but got I4
+		//IL_0139: Expected Obj, but got I4
+		//IL_03ae: Expected Obj, but got I4
+		//IL_0256: Expected Obj, but got I4
+		//IL_02a5: Expected Obj, but got I4
+		//IL_02d2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02d7: Expected Obj, but got Unknown
+		Count count = (Count)(this + 1432);
+		bool flag = itemLv == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)itemLv;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (itemLv = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)itemLv;
+			bool flag2 = itemLv == null;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_0341;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		NullReferenceException ex = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		nint num;
+		NullReferenceException ex2;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v84 @ stack_-68+10]");
+				if ((nint)0 != id)
+				{
+					continue;
+				}
+				obj4 = 5;
+			}
+			else
+			{
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			ex = (NullReferenceException)(&enumerator);
+			num = (nint)typeof(Count);
+			list3 = null;
+			ex2 = (NullReferenceException)(&enumerator);
+			goto IL_00da;
+		}
+		NullReferenceException ex3 = new NullReferenceException();
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		ex = (NullReferenceException)(&enumerator);
+		num = (nint)typeof(Count);
+		list3 = null;
+		goto IL_0341;
+		IL_051f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0341:
+		ex2 = new NullReferenceException();
+		goto IL_034f;
+		IL_035e:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_051f;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		list3 = null;
+		ex2 = ex;
+		if (flag4)
+		{
+			goto IL_00da;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_051f;
+		IL_034f:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_035e;
+		IL_00da:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = id;
+				count2.n = lv;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_035e;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_0341;
+		}
+		goto IL_034f;
+	}
+
+	public void Roll12()
+	{
+		//IL_0046: Expected VT, but got I4
+		//IL_007d: Expected Obj, but got I4
+		//IL_00b3: Invalid comparison between I4 and F8
+		//IL_00db: Expected I4, but got F8
+		DateTime now = DateTime.Now;
+		DateTime dateTime = default;
+		DateTime date = dateTime.Date;
+		DateTime dateTime2 = new DateTime(2020, 1, 1);
+		TimeSpan timeSpan = date - (DateTime)0;
+		TimeSpan timeSpan2 = default;
+		double totalDays = timeSpan2.TotalDays;
+		bool flag = day12 == null;
+		object obj = !flag;
+		if (obj == null)
+		{
+			List<Count> list = (List<Count>)(object)new List<System.__Canon>();
+			day12 = list;
+		}
+		if ((double)day12Stamp != totalDays)
+		{
+			List<Count> list2 = day12;
+			day12Stamp = (int)totalDays;
+			int version = list2._version + 1;
+			list2._size = 0;
+			list2._version = version;
+			if (list2._size >= 1)
+			{
+				Array.Clear(list2._items, 0, list2._size);
+			}
+		}
+	}
+
+	private unsafe static int Get12(List<Count> l, int k)
+	{
+		//IL_022f: Expected Obj, but got I4
+		//IL_0240: Expected Obj, but got Ref
+		//IL_0249: Expected Obj, but got I4
+		//IL_00a6: Expected Obj, but got I4
+		//IL_00cb: Expected Obj, but got I4
+		//IL_00dd: Expected Obj, but got I4
+		//IL_017a: Expected I4, but got Obj
+		//IL_018c: Expected I4, but got Obj
+		//IL_0133: Expected Obj, but got I4
+		//IL_01b2: Expected Obj, but got Ref
+		//IL_01bb: Expected Obj, but got I4
+		//IL_01e0: Expected Obj, but got I4
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj;
+		int num2;
+		NullReferenceException ex;
+		object obj2;
+		if (l != null)
+		{
+			List<System.__Canon>.Enumerator enumerator = ((List<System.__Canon>)(object)l).GetEnumerator();
+			if (!enumerator2.MoveNext())
+			{
+				num = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj = 0;
+				num2 = 0;
+				ex = (NullReferenceException)(&enumerator2);
+				obj2 = 0;
+				goto IL_008c;
+			}
+			ex = new NullReferenceException();
+			obj = 0;
+			num2 = 0;
+			obj2 = 0;
+			goto IL_00e2;
+		}
+		num = 0;
+		goto IL_00b4;
+		IL_00b4:
+		return num;
+		IL_00e2:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		OutOfMemoryException ex2;
+		if ((nint)obj2 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag = (nint)obj2 != 1;
+			OutOfMemoryException ex3 = default;
+			ex2 = ex3;
+			if (flag)
+			{
+				goto IL_024e;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag2 = num == 0;
+		ex = (NullReferenceException)(&enumerator2);
+		obj2 = 0;
+		if (flag2)
+		{
+			goto IL_008c;
+		}
+		OutOfMemoryException ex4 = new OutOfMemoryException();
+		obj2 = 0;
+		ex2 = ex4;
+		goto IL_024e;
+		IL_008c:
+		bool flag3 = obj == null;
+		object obj4 = !flag3;
+		if (obj4 == null)
+		{
+			goto IL_00b4;
+		}
+		goto IL_00e2;
+		IL_024e:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+	}
+
+	private unsafe static void Add12(List<Count> l, int k, int n)
+	{
+		//IL_0440: Expected VT, but got I4
+		//IL_00b4: Expected Obj, but got I4
+		//IL_0493: Expected Obj, but got I4
+		//IL_04a4: Expected Obj, but got I4
+		//IL_04be: Expected Obj, but got Ref
+		//IL_04cd: Expected I, but got Obj
+		//IL_04d5: Expected Obj, but got Ref
+		//IL_00d3: Expected Obj, but got I4
+		//IL_02b0: Expected Obj, but got I4
+		//IL_02c1: Expected Obj, but got I4
+		//IL_02db: Expected Obj, but got Ref
+		//IL_02ea: Expected I, but got Obj
+		//IL_035c: Expected Obj, but got I4
+		//IL_0118: Expected Obj, but got I4
+		//IL_0075: Expected I8, but got I
+		//IL_0083: Expected I8, but got I4
+		//IL_009e: Expected Obj, but got I4
+		//IL_01fb: Expected Obj, but got I4
+		//IL_024a: Expected Obj, but got I4
+		//IL_0273: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0278: Expected Obj, but got Unknown
+		bool flag = l == null;
+		int num = n;
+		object obj2 = default;
+		object obj = obj2;
+		List<System.__Canon>.Enumerator enumerator = (List<System.__Canon>.Enumerator)0;
+		int num2 = k;
+		object obj3;
+		object obj4 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		if (!flag)
+		{
+			List<System.__Canon>.Enumerator enumerator2 = ((List<System.__Canon>)(object)l).GetEnumerator();
+			List<System.__Canon>.Enumerator enumerator3 = default;
+			List<System.__Canon>.Enumerator enumerator4;
+			nint num4;
+			while (true)
+			{
+				if (enumerator.MoveNext())
+				{
+					if (obj2 == null)
+					{
+						break;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v113 @ stack_-68+10]");
+					if ((nint)0 != k)
+					{
+						continue;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v113 @ stack_-68+14]");
+					long val = (nint)0 + (nint)n;
+					long num3 = Math.Min(2147483647L, val);
+					num = 0;
+					obj3 = 4;
+				}
+				else
+				{
+					num = n;
+					obj3 = 5;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj = 0;
+				enumerator = enumerator3;
+				obj4 = 0;
+				enumerator4 = enumerator3;
+				num2 = 0;
+				ex = (NullReferenceException)(&enumerator);
+				num4 = (nint)typeof(Count);
+				ex2 = (NullReferenceException)(&enumerator);
+				goto IL_00b9;
+			}
+			NullReferenceException ex3 = new NullReferenceException();
+			num = n;
+			obj = 0;
+			enumerator = enumerator3;
+			obj4 = 0;
+			enumerator4 = enumerator3;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator);
+			num4 = (nint)typeof(Count);
+		}
+		goto IL_02ef;
+		IL_04da:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_030c:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if (num2 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			obj3 = obj4;
+		}
+		else
+		{
+			bool flag2 = num2 != 1;
+			ex5 = ex4;
+			if (flag2)
+			{
+				goto IL_04da;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj5 = default;
+			obj3 = obj5;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj4 = obj5;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag3 = obj3 == null;
+		num2 = 0;
+		ex2 = ex;
+		if (flag3)
+		{
+			goto IL_00b9;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num2 = 0;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_04da;
+		IL_00b9:
+		bool flag4 = obj == null;
+		object obj6 = !flag4;
+		if (obj6 == null)
+		{
+			if ((nint)obj3 != 5)
+			{
+				bool flag5 = obj3 == null;
+				object obj7 = !flag5;
+				if (obj7 != null)
+				{
+					return;
+				}
+			}
+			Count count = new Count();
+			bool flag6 = count == null;
+			num2 = 0;
+			if (!flag6)
+			{
+				count.id = k;
+				count.n = n;
+				Count[] items = l._items;
+				int version = l._version + 1;
+				l._version = version;
+				bool flag7 = l._items == null;
+				num2 = 0;
+				if (!flag7)
+				{
+					version = l._size;
+					bool flag8 = l._size < items.Length;
+					object obj8 = !flag8;
+					if (obj8 == null)
+					{
+						int size = l._size + 1;
+						l._size = size;
+						bool flag9 = l._size < items.Length;
+						object obj9 = !flag9;
+						num2 = 0;
+						if (obj9 == null)
+						{
+							object obj10 = l._items + l._size;
+							return;
+						}
+						goto IL_030c;
+					}
+					((List<System.__Canon>)(object)l).AddWithResize((System.__Canon)(object)count);
+					return;
+				}
+			}
+			goto IL_02ef;
+		}
+		goto IL_02fd;
+		IL_02fd:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		goto IL_030c;
+		IL_02ef:
+		ex2 = new NullReferenceException();
+		goto IL_02fd;
+	}
+
+	public int Life12(int k)
+	{
+		return Get12(life12, k);
+	}
+
+	public int Day12(int k)
+	{
+		Roll12();
+		return Get12(day12, k);
+	}
+
+	public void Inc12(int k, int n = 1)
+	{
+		//IL_0031: Expected Obj, but got I4
+		if (n >= 1)
+		{
+			Roll12();
+			List<Count> l = life12;
+			bool flag = life12 == null;
+			object obj = !flag;
+			if (obj == null)
+			{
+				List<Count> list = (List<Count>)(object)new List<System.__Canon>();
+				life12 = list;
+				l = life12;
+			}
+			Add12(l, k, n);
+			Add12(day12, k, n);
+		}
+	}
+
+	private unsafe void Watch12()
+	{
+		//IL_04f8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04fd: Expected Obj, but got Unknown
+		//IL_0503: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0508: Expected Obj, but got Unknown
+		//IL_000b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0010: Expected I8, but got Unknown
+		//IL_0096: Expected Obj, but got I8
+		//IL_009c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00a1: Expected Obj, but got Unknown
+		//IL_00b2: Expected Obj, but got I8
+		//IL_00dd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00e2: Expected I8, but got Unknown
+		//IL_0070: Expected I8, but got I4
+		//IL_0083: Expected I4, but got I8
+		//IL_0117: Expected Obj, but got I4
+		//IL_01b2: Expected Obj, but got I8
+		//IL_0210: Expected Obj, but got I4
+		//IL_0220: Expected Obj, but got I4
+		//IL_0240: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0245: Expected Obj, but got Unknown
+		//IL_0279: Expected Obj, but got I8
+		//IL_02d7: Expected Obj, but got I4
+		//IL_02e7: Expected Obj, but got I4
+		//IL_0307: Unknown result type (might be due to invalid IL or missing references)
+		//IL_030c: Expected Obj, but got Unknown
+		//IL_0348: Expected Obj, but got I4
+		//IL_0358: Expected Obj, but got I4
+		//IL_0378: Unknown result type (might be due to invalid IL or missing references)
+		//IL_037d: Expected Obj, but got Unknown
+		//IL_03bf: Expected Obj, but got I4
+		//IL_03cf: Expected Obj, but got I4
+		//IL_03ef: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03f4: Expected Obj, but got Unknown
+		//IL_047a: Expected Obj, but got I4
+		//IL_04c8: Expected Obj, but got I4
+		//IL_04e3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04e8: Expected Obj, but got Unknown
+		object obj2;
+		object obj;
+		if (~(watch12 ? 1u : 0u) == 0)
+		{
+			long num = this + 24;
+			long num2 = seenDiamond12 - diamond;
+			if (seenDiamond12 > diamond)
+			{
+				long num3 = diamondSpent12 + num2;
+				diamondSpent12 = num3;
+				long num4 = Math.Min(2147483647L, num2);
+				Inc12(32, (int)num4);
+			}
+			obj = num + 1568;
+			obj2 = this + 16;
+			object obj3 = gold - seenGold12;
+			if ((long)obj3 > seenGold12)
+			{
+				long num5 = obj3 + goldGot12;
+				goldGot12 = num5;
+			}
+			if (diamond != seenDiamond12)
+			{
+				List<string> list = dlog113;
+				bool flag = dlog113 == null;
+				object obj4 = !flag;
+				if (obj4 == null)
+				{
+					List<string> list2 = (List<string>)(object)new List<System.__Canon>();
+					dlog113 = list2;
+					list = dlog113;
+				}
+				string[] array = new string[7];
+				DateTime now = DateTime.Now;
+				DateTime dateTime = default;
+				string text = dateTime.ToString("dd/MM HH:mm:ss");
+				if (array.Length != 0)
+				{
+					array[0] = text;
+					object obj5 = array.Length & 0xFFFFFFFEL;
+					if (obj5 != null)
+					{
+						array[1] = "|";
+						long num6 = default;
+						string text2 = num6.ToString();
+						bool flag2 = array.Length < 2;
+						object obj6 = !flag2;
+						object obj7 = array.Length - 2;
+						bool flag3 = obj7 == null;
+						object obj8 = ~obj6;
+						object obj9 = obj8 | flag3;
+						if (obj9 == null)
+						{
+							array[2] = text2;
+							object obj10 = array.Length & 0xFFFFFFFCL;
+							if (obj10 != null)
+							{
+								array[3] = "|";
+								string text3 = ((long*)num)->ToString();
+								bool flag4 = array.Length < 4;
+								object obj11 = !flag4;
+								object obj12 = array.Length - 4;
+								bool flag5 = obj12 == null;
+								object obj13 = ~obj11;
+								object obj14 = obj13 | flag5;
+								if (obj14 == null)
+								{
+									array[4] = text3;
+									bool flag6 = array.Length < 5;
+									object obj15 = !flag6;
+									object obj16 = array.Length - 5;
+									bool flag7 = obj16 == null;
+									object obj17 = ~obj15;
+									object obj18 = obj17 | flag7;
+									if (obj18 == null)
+									{
+										array[5] = "|";
+										bool flag8 = array.Length < 6;
+										object obj19 = !flag8;
+										object obj20 = array.Length - 6;
+										bool flag9 = obj20 == null;
+										object obj21 = ~obj19;
+										object obj22 = obj21 | flag9;
+										if (obj22 == null)
+										{
+											array[6] = Ctx113;
+											string item = string.Concat(array);
+											string[] items = list._items;
+											int version = list._version + 1;
+											list._version = version;
+											bool flag10 = list._size < items.Length;
+											object obj23 = !flag10;
+											if (obj23 == null)
+											{
+												int size = list._size + 1;
+												list._size = size;
+												bool flag11 = list._size < items.Length;
+												object obj24 = !flag11;
+												if (obj24 != null)
+												{
+													goto IL_0599;
+												}
+												object obj25 = items + list._size;
+											}
+											else
+											{
+												((List<System.__Canon>)(object)list).AddWithResize((System.__Canon)(object)item);
+											}
+											List<System.__Canon> list3 = (List<System.__Canon>)(object)dlog113;
+											if (list3._size >= 301)
+											{
+												int count = list3._size - 300;
+												list3.RemoveRange(0, count);
+											}
+											goto IL_0586;
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+				goto IL_0599;
+			}
+		}
+		else
+		{
+			obj = this + 1592;
+			obj2 = this + 16;
+			watch12 = true;
+		}
+		goto IL_0586;
+		IL_0599:
+		IndexOutOfRangeException ex = new IndexOutOfRangeException();
+		throw new NullReferenceException();
+		IL_0586:
+		Cpp2ILHelpers.NoteDecompilerIssue("Not implemented instruction: \"Instruction EXT not yet implemented.\"");
+		obj = obj2;
+	}
+
+	public bool Claimed(int id)
+	{
+		//IL_002f: Expected I4, but got Obj
+		//IL_0024: Expected I4, but got Obj
+		if ((int)(~claimed) == 0)
+		{
+			return claimed.Contains(id);
+		}
+		return (byte)(int)claimed != 0;
+	}
+
+	public void Claim(int id)
+	{
+		//IL_01ec: Expected Obj, but got I4
+		//IL_0072: Expected Obj, but got I4
+		//IL_00b9: Expected Obj, but got I
+		//IL_00d0: Expected Obj, but got I
+		//IL_0123: Expected Obj, but got I4
+		//IL_0147: Expected Obj, but got I
+		//IL_0175: Expected Obj, but got I4
+		//IL_01a0: Expected Obj, but got I
+		bool flag = claimed == null;
+		object obj = !flag;
+		List<int> list = claimed;
+		if (obj == null)
+		{
+			List<int> list2 = new List<int>();
+			claimed = list2;
+			list = claimed;
+			if (claimed == null)
+			{
+				goto IL_01bb;
+			}
+		}
+		bool flag2 = list.Contains(id);
+		bool flag3 = !flag2;
+		object obj2 = !flag3;
+		if (obj2 != null)
+		{
+			return;
+		}
+		List<int> list3 = claimed;
+		if (claimed != null)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+10]");
+			object obj3 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+1C]");
+			object obj4 = (nint)0 + (nint)1;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+10]");
+			if ((nint)0 != 0)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+18]");
+				nint num = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v123 @ X8_v9+18]");
+				bool flag4 = num < 0;
+				object obj5 = !flag4;
+				if (obj5 == null)
+				{
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+18]");
+					object obj6 = (nint)0 + (nint)1;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+18]");
+					nint num2 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v123 @ X8_v9+18]");
+					bool flag5 = num2 < 0;
+					object obj7 = !flag5;
+					if (obj7 == null)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+10]");
+						nint num3 = 0;
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ X0_v10 (System.Collections.Generic.List`1<System.Int32>)+18]");
+						object obj8 = num3 + 0;
+						return;
+					}
+					goto IL_01c9;
+				}
+				claimed.AddWithResize(id);
+				return;
+			}
+		}
+		goto IL_01bb;
+		IL_01c9:
+		throw new IndexOutOfRangeException();
+		IL_01bb:
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_01c9;
+	}
+
+	public static void Forget()
+	{
+		cur = null;
+		curKey = null;
+	}
+
+	private static OriginalState Load()
+	{
+		//IL_004c: Expected Obj, but got I4
+		//IL_00a5: Expected Obj, but got I4
+		string key = Key;
+		string text = PlayerPrefs.GetString(key, "");
+		bool flag = string.IsNullOrEmpty(text);
+		bool flag2 = !flag;
+		object obj = !flag2;
+		OriginalState result;
+		if (obj == null)
+		{
+			OriginalState originalState = JsonUtility.FromJson<OriginalState>(text);
+			if (originalState != null)
+			{
+				bool flag3 = originalState.inv == null;
+				object obj2 = !flag3;
+				result = originalState;
+				if (obj2 != null)
+				{
+					goto IL_00d3;
+				}
+			}
+		}
+		OriginalState originalState2 = new OriginalState();
+		result = originalState2;
+		goto IL_00d3;
+		IL_00d3:
+		return result;
+	}
+
+	public void Save()
+	{
+		if (cur == this)
+		{
+			Watch12();
+			int num = Day12(32);
+			spend113 = num;
+			DateTime now = DateTime.Now;
+			DateTime dateTime = default;
+			string text = dateTime.ToString("yyyy-MM-dd");
+			spendDay113 = text;
+			string text2 = JsonUtility.ToJson(this);
+			string key = Key;
+			PlayerPrefs.SetString(key, text2);
+			PlayerPrefs.Save();
+			TTRTSession.OnSaved(text2);
+		}
+	}
+
+	public static void Reset()
+	{
+		OriginalState originalState = new OriginalState();
+		cur = originalState;
+		string key = Key;
+		curKey = key;
+		cur.Save();
+	}
+
+	public void EnsureSeed(OriginalGameData d)
+	{
+		//IL_00c3: Expected Obj, but got I4
+		//IL_00e4: Expected I4, but got Obj
+		//IL_00fb: Expected Obj, but got I4
+		//IL_01be: Expected Obj, but got I4
+		//IL_0823: Expected Obj, but got I4
+		//IL_01e6: Expected Obj, but got I4
+		//IL_0317: Expected Obj, but got I4
+		//IL_088e: Expected Obj, but got I4
+		//IL_033f: Expected Obj, but got I4
+		//IL_0470: Expected Obj, but got I4
+		//IL_08f9: Expected Obj, but got I4
+		//IL_07de: Expected Obj, but got I4
+		//IL_07e7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_07ec: Expected Obj, but got Unknown
+		//IL_0242: Expected Obj, but got I4
+		//IL_0271: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0276: Expected I4, but got Unknown
+		//IL_02ab: Expected Obj, but got I4
+		//IL_0498: Expected Obj, but got I4
+		//IL_056d: Expected Obj, but got I4
+		//IL_0920: Expected Obj, but got I4
+		//IL_0849: Expected Obj, but got I4
+		//IL_0852: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0857: Expected Obj, but got Unknown
+		//IL_039b: Expected Obj, but got I4
+		//IL_03ca: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03cf: Expected I4, but got Unknown
+		//IL_0404: Expected Obj, but got I4
+		//IL_0595: Expected Obj, but got I4
+		//IL_0947: Expected Obj, but got I4
+		//IL_08b4: Expected Obj, but got I4
+		//IL_08bd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_08c2: Expected Obj, but got Unknown
+		//IL_04ff: Expected Obj, but got I4
+		//IL_0508: Unknown result type (might be due to invalid IL or missing references)
+		//IL_050d: Expected Obj, but got Unknown
+		//IL_05bc: Expected Obj, but got I
+		//IL_061a: Expected Obj, but got I
+		//IL_0641: Expected Obj, but got I
+		//IL_0694: Expected Obj, but got I4
+		//IL_074a: Expected Obj, but got I4
+		//IL_0753: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0758: Expected Obj, but got Unknown
+		//IL_06b8: Expected Obj, but got I
+		//IL_06e6: Expected Obj, but got I4
+		//IL_0711: Expected Obj, but got I
+		List<Count> list = inv;
+		if (inv != null)
+		{
+			if (list._size > 0)
+			{
+				return;
+			}
+			OriginalBuildProfile14.Settings current = OriginalBuildProfile14.Current;
+			if (current != null)
+			{
+				if (~(current.testAccount ? 1u : 0u) != 0)
+				{
+					SeedRelease16(d);
+					return;
+				}
+				if (d != null)
+				{
+					OriginalGameData.Item[] bagItems = d.bagItems;
+					if (d.bagItems != null)
+					{
+						object obj = bagItems.Length;
+						bool flag = bagItems.Length < 1;
+						IntPtr intPtr = default;
+						int num = (int)(nint)intPtr;
+						int num2 = (int)d;
+						if (flag)
+						{
+							goto IL_0185;
+						}
+						object obj2 = 0;
+						while (true)
+						{
+							bool flag2 = System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj2) < System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj);
+							object obj3 = !flag2;
+							if (obj3 != null)
+							{
+								break;
+							}
+							OriginalGameData.Item item = bagItems[obj2];
+							if (bagItems[obj2] != null)
+							{
+								num2 = item.id;
+								num = ((item.useType != 0) ? 20 : 5);
+								Add(num2, num);
+								obj = bagItems.Length;
+								obj2++;
+								if ((nint)obj2 < bagItems.Length)
+								{
+									continue;
+								}
+								goto IL_0185;
+							}
+							goto IL_0788;
+						}
+						goto IL_0796;
+					}
+				}
+			}
+		}
+		goto IL_0788;
+		IL_0185:
+		OriginalGameData.Item[] equips = d.equips;
+		if (d.equips == null)
+		{
+			goto IL_0788;
+		}
+		object obj4 = equips.Length;
+		if (equips.Length < 1)
+		{
+			goto IL_02de;
+		}
+		object obj5 = 0;
+		while (true)
+		{
+			bool flag3 = System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj5) < System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj4);
+			object obj6 = !flag3;
+			if (obj6 != null)
+			{
+				break;
+			}
+			OriginalGameData.Item item2 = equips[obj5];
+			if (equips[obj5] != null)
+			{
+				int num2 = item2.id;
+				object obj7 = item2.star - 4;
+				bool flag4 = (nint)obj7 < 0;
+				int num3 = item2.star ^ 4;
+				int num4 = item2.star ^ obj7;
+				int num5 = num3 & num4;
+				bool flag5 = num5 < 0;
+				bool flag6 = flag4 == flag5;
+				object obj8 = !flag6;
+				object obj9 = ~obj8;
+				int num = ((obj9 != null) ? 2 : 6);
+				Add(num2, num);
+				obj4 = equips.Length;
+				obj5++;
+				if ((nint)obj5 < equips.Length)
+				{
+					continue;
+				}
+				goto IL_02de;
+			}
+			goto IL_0788;
+		}
+		goto IL_0796;
+		IL_0788:
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_0796;
+		IL_0437:
+		OriginalGameData.Item[] crystals = d.crystals;
+		if (d.crystals == null)
+		{
+			goto IL_0788;
+		}
+		object obj10 = crystals.Length;
+		if (crystals.Length < 1)
+		{
+			goto IL_0534;
+		}
+		object obj11 = 0;
+		while (true)
+		{
+			bool flag7 = System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj11) < System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj10);
+			object obj12 = !flag7;
+			if (obj12 != null)
+			{
+				break;
+			}
+			OriginalGameData.Item item3 = crystals[obj11];
+			if (crystals[obj11] != null)
+			{
+				int num2 = item3.id;
+				Add(item3.id, 1);
+				obj10 = crystals.Length;
+				obj11++;
+				bool flag8 = (nint)obj11 < crystals.Length;
+				int num = 1;
+				if (flag8)
+				{
+					continue;
+				}
+				goto IL_0534;
+			}
+			goto IL_0788;
+		}
+		goto IL_0796;
+		IL_02de:
+		OriginalGameData.Item[] runes = d.runes;
+		if (d.runes == null)
+		{
+			goto IL_0788;
+		}
+		object obj13 = runes.Length;
+		if (runes.Length < 1)
+		{
+			goto IL_0437;
+		}
+		object obj14 = 0;
+		while (true)
+		{
+			bool flag9 = System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj14) < System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj13);
+			object obj15 = !flag9;
+			if (obj15 != null)
+			{
+				break;
+			}
+			OriginalGameData.Item item4 = runes[obj14];
+			if (runes[obj14] != null)
+			{
+				int num2 = item4.id;
+				object obj16 = item4.star - 4;
+				bool flag10 = (nint)obj16 < 0;
+				int num6 = item4.star ^ 4;
+				int num7 = item4.star ^ obj16;
+				int num8 = num6 & num7;
+				bool flag11 = num8 < 0;
+				bool flag12 = flag10 == flag11;
+				object obj17 = !flag12;
+				object obj18 = ~obj17;
+				int num = ((obj18 != null) ? 2 : 6);
+				Add(num2, num);
+				obj13 = runes.Length;
+				obj14++;
+				if ((nint)obj14 < runes.Length)
+				{
+					continue;
+				}
+				goto IL_0437;
+			}
+			goto IL_0788;
+		}
+		goto IL_0796;
+		IL_0534:
+		OriginalGameData.Hero[] array = d.heroes;
+		if (d.heroes == null)
+		{
+			goto IL_0788;
+		}
+		object obj19 = array.Length;
+		if (array.Length < 1)
+		{
+			goto IL_0776;
+		}
+		object obj20 = 0;
+		while (true)
+		{
+			bool flag13 = System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj20) < System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj19);
+			object obj21 = !flag13;
+			if (obj21 != null)
+			{
+				break;
+			}
+			object obj22 = (object)d.heroes + obj20;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v275 @ X8_v19+20]");
+			object obj23 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v275 @ X8_v19+20]");
+			if ((nint)0 != 0)
+			{
+				List<int> list2 = owned;
+				if (owned != null)
+				{
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+10]");
+					object obj24 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v104 @ X9_v8+14]");
+					int num2 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+1C]");
+					object obj25 = (nint)0 + (nint)1;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+10]");
+					if ((nint)0 != 0)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+18]");
+						nint num9 = 0;
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v276 @ X8_v20+18]");
+						bool flag14 = num9 < 0;
+						object obj26 = !flag14;
+						if (obj26 == null)
+						{
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+18]");
+							object obj27 = (nint)0 + (nint)1;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+18]");
+							nint num10 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v276 @ X8_v20+18]");
+							bool flag15 = num10 < 0;
+							object obj28 = !flag15;
+							if (obj28 != null)
+							{
+								break;
+							}
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+10]");
+							nint num11 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v249 @ X0_v16 (System.Collections.Generic.List`1<System.Int32>)+18]");
+							object obj29 = num11 + 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v104 @ X9_v8+14]");
+							_ = 0;
+						}
+						else
+						{
+							List<int> list3 = owned;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v104 @ X9_v8+14]");
+							list3.AddWithResize(0);
+						}
+						obj19 = array.Length;
+						obj20++;
+						if ((nint)obj20 < array.Length)
+						{
+							continue;
+						}
+						goto IL_0776;
+					}
+				}
+			}
+			goto IL_0788;
+		}
+		goto IL_0796;
+		IL_0796:
+		throw new IndexOutOfRangeException();
+		IL_0776:
+		Save();
+	}
+
+	private void SeedRelease16(OriginalGameData d)
+	{
+		//IL_04a1: Expected Obj, but got I4
+		//IL_0051: Expected I, but got I8
+		//IL_005b: Expected I, but got Obj
+		//IL_0097: Expected I8, but got I
+		//IL_00e9: Expected I, but got Obj
+		//IL_0140: Expected Obj, but got I4
+		//IL_0199: Expected Obj, but got I
+		//IL_020f: Expected Obj, but got I4
+		//IL_0201: Expected Obj, but got I4
+		//IL_02a5: Expected Obj, but got I4
+		//IL_035d: Expected I4, but got Obj
+		//IL_038e: Expected Obj, but got I4
+		//IL_039c: Expected I, but got Obj
+		//IL_02d0: Expected Obj, but got I
+		//IL_030e: Expected Obj, but got I4
+		//IL_03b7: Expected I, but got Obj
+		//IL_0341: Expected Obj, but got I
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1F10711]");
+		nint num = 0;
+		OriginalBuildProfile14.Settings current = OriginalBuildProfile14.Current;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF638]");
+		teamLevel = 0;
+		bool flag = current == null;
+		nint num2 = 5173248;
+		OriginalGameData originalGameData2 = default;
+		OriginalGameData originalGameData = originalGameData2;
+		OriginalBuildProfile14.Settings settings = (OriginalBuildProfile14.Settings)32571392;
+		if (flag)
+		{
+			goto IL_041e;
+		}
+		vip = 0;
+		gold = current.startGold;
+		adventureEnergy = 32;
+		int num3 = 2000;
+		num2 = (nint)current.startDiamond;
+		num = (nint)owned;
+		originalGameData = originalGameData2;
+		settings = current;
+		goto IL_043a;
+		IL_041e:
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_042c;
+		IL_043a:
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF900]");
+		stamina = 0;
+		stamina = 240;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF638]");
+		adventureLv = 0;
+		trainPoints = 0;
+		diamond = num2;
+		wdhRank = num3;
+		if (num != 0)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+1C]");
+			num2 = (nint)0 + (nint)1;
+			_ = 0;
+			num = (nint)heroes;
+			if (heroes != null)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+1C]");
+				num2 = (nint)0 + (nint)1;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+18]");
+				bool flag2 = (nint)0 < (nint)1;
+				object obj = !flag2;
+				_ = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+18]");
+				if ((nint)0 >= (nint)1)
+				{
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+10]");
+					nint num4 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+18]");
+					Array.Clear((Array)num4, 0, 0);
+					originalGameData2 = null;
+				}
+				if (originalGameData != null)
+				{
+					OriginalGameData.Hero hero = originalGameData.HeroById(settings.startHero);
+					originalGameData = ((hero == null) ? ((OriginalGameData)10002) : ((OriginalGameData)settings.startHero));
+					List<int> list = owned;
+					if (owned != null)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+10]");
+						num = 0;
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+1C]");
+						num3 = (int)((nint)0 + (nint)1);
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+10]");
+						bool flag3 = (nint)0 == 0;
+						num2 = 0;
+						if (!flag3)
+						{
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+18]");
+							num3 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+18]");
+							nint num5 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+18]");
+							bool flag4 = num5 < 0;
+							obj = !flag4;
+							if (obj == null)
+							{
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+18]");
+								object obj2 = (nint)0 + (nint)1;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+18]");
+								num2 = 0;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+18]");
+								nint num6 = 0;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v142 @ X8_v3 (Il2CppClass<System.Int32[]>)+18]");
+								bool flag5 = num6 < 0;
+								obj = !flag5;
+								if (obj != null)
+								{
+									goto IL_042c;
+								}
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+10]");
+								nint num7 = 0;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v132 @ X0_v8 (System.Collections.Generic.List`1<System.Int32>)+18]");
+								object obj3 = num7 + 0;
+							}
+							else
+							{
+								owned.AddWithResize((int)originalGameData);
+								num2 = 0;
+							}
+							int[] array = new int[5];
+							bool flag6 = array == null;
+							originalGameData2 = (OriginalGameData)5;
+							num = (nint)typeof(int[]);
+							if (!flag6)
+							{
+								num = (nint)((OriginalGameData)(object)array).equips;
+								if (((OriginalGameData)(object)array).equips != null)
+								{
+									((OriginalGameData)(object)array).runes = (OriginalGameData.Item[])(object)originalGameData;
+									team = array;
+									Add(8700, 10);
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF380]");
+									guide16 = 0;
+									Save();
+									return;
+								}
+								goto IL_042c;
+							}
+						}
+					}
+				}
+			}
+		}
+		goto IL_041e;
+		IL_042c:
+		IndexOutOfRangeException ex2 = new IndexOutOfRangeException();
+		goto IL_043a;
+	}
+
+	public unsafe int Has(int id)
+	{
+		//IL_023c: Expected Obj, but got I4
+		//IL_024d: Expected Obj, but got Ref
+		//IL_025f: Expected Obj, but got Ref
+		//IL_0187: Expected I4, but got Obj
+		//IL_0199: Expected I4, but got Obj
+		//IL_0140: Expected Obj, but got I4
+		//IL_009c: Expected Obj, but got I4
+		//IL_00c1: Expected Obj, but got I4
+		//IL_00d2: Expected Obj, but got Ref
+		int num;
+		object obj = default;
+		int num2 = default;
+		NullReferenceException ex = default;
+		NullReferenceException ex2;
+		int num3 = default;
+		if (inv != null)
+		{
+			List<System.__Canon>.Enumerator enumerator = ((List<System.__Canon>)(object)inv).GetEnumerator();
+			List<System.__Canon>.Enumerator enumerator2 = default;
+			if (!enumerator2.MoveNext())
+			{
+				num = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj = 0;
+				num2 = 0;
+				ex = (NullReferenceException)(&enumerator2);
+				num3 = 0;
+				ex2 = (NullReferenceException)(&enumerator2);
+				goto IL_0082;
+			}
+			NullReferenceException ex3 = new NullReferenceException();
+			obj = 0;
+			num2 = 0;
+			ex = (NullReferenceException)(&enumerator2);
+			num3 = 0;
+		}
+		ex2 = new NullReferenceException();
+		goto IL_00ef;
+		IL_00ef:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		OutOfMemoryException ex4;
+		if (num3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag = num3 != 1;
+			OutOfMemoryException ex5 = default;
+			ex4 = ex5;
+			if (flag)
+			{
+				goto IL_0264;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj2 = default;
+			num = (int)obj2;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj2;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag2 = num == 0;
+		num3 = 0;
+		ex2 = ex;
+		if (flag2)
+		{
+			goto IL_0082;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num3 = 0;
+		ex4 = ex6;
+		goto IL_0264;
+		IL_0264:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_0082:
+		bool flag3 = obj == null;
+		object obj3 = !flag3;
+		if (obj3 == null)
+		{
+			return num;
+		}
+		goto IL_00ef;
+	}
+
+	public unsafe int RebSpent113(int hid)
+	{
+		//IL_0233: Expected Obj, but got I4
+		//IL_0245: Expected Obj, but got I4
+		//IL_024d: Expected Obj, but got Ref
+		//IL_00aa: Expected Obj, but got I4
+		//IL_00cf: Expected Obj, but got I4
+		//IL_00e1: Expected Obj, but got I4
+		//IL_017e: Expected I4, but got Obj
+		//IL_0190: Expected I4, but got Obj
+		//IL_0137: Expected Obj, but got I4
+		//IL_01b7: Expected Obj, but got I4
+		//IL_01bf: Expected Obj, but got Ref
+		//IL_01e4: Expected Obj, but got I4
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		int num;
+		object obj;
+		int num2;
+		NullReferenceException ex;
+		object obj2;
+		if (rebSpent113 != null)
+		{
+			List<System.__Canon>.Enumerator enumerator = ((List<System.__Canon>)(object)rebSpent113).GetEnumerator();
+			if (!enumerator2.MoveNext())
+			{
+				num = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj = 0;
+				num2 = 0;
+				obj2 = 0;
+				ex = (NullReferenceException)(&enumerator2);
+				goto IL_0090;
+			}
+			ex = new NullReferenceException();
+			obj = 0;
+			num2 = 0;
+			obj2 = 0;
+			goto IL_00e6;
+		}
+		num = 0;
+		goto IL_00b8;
+		IL_00b8:
+		return num;
+		IL_00e6:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		OutOfMemoryException ex2;
+		if ((nint)obj2 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			num = num2;
+		}
+		else
+		{
+			bool flag = (nint)obj2 != 1;
+			OutOfMemoryException ex3 = default;
+			ex2 = ex3;
+			if (flag)
+			{
+				goto IL_0252;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj3 = default;
+			num = (int)obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			num2 = (int)obj3;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag2 = num == 0;
+		obj2 = 0;
+		ex = (NullReferenceException)(&enumerator2);
+		if (flag2)
+		{
+			goto IL_0090;
+		}
+		OutOfMemoryException ex4 = new OutOfMemoryException();
+		obj2 = 0;
+		ex2 = ex4;
+		goto IL_0252;
+		IL_0090:
+		bool flag3 = obj == null;
+		object obj4 = !flag3;
+		if (obj4 == null)
+		{
+			goto IL_00b8;
+		}
+		goto IL_00e6;
+		IL_0252:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+	}
+
+	public unsafe void RebSpend113(int hid, int n)
+	{
+		//IL_04dc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04e1: Expected Obj, but got Unknown
+		//IL_04fd: Expected Obj, but got I4
+		//IL_0118: Expected Obj, but got I4
+		//IL_0053: Expected VT, but got I4
+		//IL_0552: Expected Obj, but got I4
+		//IL_0563: Expected Obj, but got I4
+		//IL_0581: Expected Obj, but got Ref
+		//IL_0137: Expected Obj, but got I4
+		//IL_037a: Expected Obj, but got I4
+		//IL_038b: Expected Obj, but got I4
+		//IL_03c6: Expected Obj, but got I
+		//IL_017c: Expected Obj, but got I4
+		//IL_0102: Expected Obj, but got I4
+		//IL_041b: Expected Obj, but got I4
+		//IL_049a: Expected I, but got Obj
+		//IL_02ba: Expected Obj, but got I4
+		//IL_0308: Expected Obj, but got I4
+		//IL_0310: Expected Obj, but got I
+		//IL_033d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0342: Expected Obj, but got Unknown
+		Count count = (Count)(this + 1640);
+		bool flag = rebSpent113 == null;
+		object obj = !flag;
+		List<System.__Canon> list = (List<System.__Canon>)(object)rebSpent113;
+		object obj2;
+		object obj3 = default;
+		List<System.__Canon>.Enumerator enumerator = default;
+		int num;
+		List<Count> list3;
+		if (obj == null)
+		{
+			List<Count> list2 = (rebSpent113 = (List<Count>)(object)new List<System.__Canon>());
+			list = (List<System.__Canon>)(object)rebSpent113;
+			bool flag2 = rebSpent113 == null;
+			num = n;
+			obj2 = obj3;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			list3 = list2;
+			if (flag2)
+			{
+				goto IL_03a6;
+			}
+		}
+		List<System.__Canon>.Enumerator enumerator2 = list.GetEnumerator();
+		object obj4;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj5 = default;
+		nint num3 = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		NullReferenceException ex;
+		while (true)
+		{
+			if (enumerator.MoveNext())
+			{
+				if (obj3 == null)
+				{
+					break;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v78 @ stack_-58+10]");
+				if ((nint)0 != hid)
+				{
+					continue;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v78 @ stack_-58+14]");
+				int val = (int)((nint)0 + (nint)n);
+				int num2 = Math.Max(0, val);
+				num = 0;
+				obj4 = 5;
+			}
+			else
+			{
+				num = n;
+				obj4 = 6;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj2 = 0;
+			enumerator = enumerator3;
+			obj5 = 0;
+			enumerator4 = enumerator3;
+			num3 = (nint)(&enumerator);
+			list3 = null;
+			ex = (NullReferenceException)(&enumerator);
+			goto IL_011d;
+		}
+		NullReferenceException ex2 = new NullReferenceException();
+		num = n;
+		obj2 = 0;
+		enumerator = enumerator3;
+		obj5 = 0;
+		enumerator4 = enumerator3;
+		num3 = (nint)(&enumerator);
+		list3 = null;
+		goto IL_03a6;
+		IL_0586:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_03a6:
+		ex = new NullReferenceException();
+		goto IL_03b4;
+		IL_03cb:
+		IndexOutOfRangeException ex3 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex4;
+		if ((nint)list3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj2 = 1;
+			obj4 = obj5;
+		}
+		else
+		{
+			bool flag3 = (nint)list3 != 1;
+			ex4 = ex3;
+			if (flag3)
+			{
+				goto IL_0586;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj6 = default;
+			obj4 = obj6;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj5 = obj6;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj4 == null;
+		NullReferenceException ex5;
+		num3 = (nint)ex5;
+		list3 = null;
+		ex = ex5;
+		if (flag4)
+		{
+			goto IL_011d;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		list3 = null;
+		ex4 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_0586;
+		IL_03b4:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		ex5 = (NullReferenceException)num3;
+		goto IL_03cb;
+		IL_011d:
+		bool flag5 = obj2 == null;
+		object obj7 = !flag5;
+		if (obj7 == null)
+		{
+			if ((nint)obj4 != 6)
+			{
+				bool flag6 = obj4 == null;
+				object obj8 = !flag6;
+				if (obj8 != null)
+				{
+					return;
+				}
+			}
+			if (n <= 0)
+			{
+				return;
+			}
+			List<System.__Canon> list4 = (List<System.__Canon>)(object)count;
+			Count count2 = new Count();
+			bool flag7 = count2 == null;
+			list3 = null;
+			count = count2;
+			if (!flag7)
+			{
+				count2.id = hid;
+				count2.n = n;
+				bool flag8 = count2 == null;
+				list3 = null;
+				count = count2;
+				if (!flag8)
+				{
+					System.__Canon[] items = list4._items;
+					int version = list4._version + 1;
+					list4._version = version;
+					bool flag9 = list4._items == null;
+					list3 = null;
+					count = count2;
+					if (!flag9)
+					{
+						version = list4._size;
+						bool flag10 = list4._size < items.Length;
+						object obj9 = !flag10;
+						if (obj9 == null)
+						{
+							int size = list4._size + 1;
+							list4._size = size;
+							bool flag11 = list4._size < items.Length;
+							object obj10 = !flag11;
+							ex5 = (NullReferenceException)num3;
+							list3 = null;
+							count = count2;
+							if (obj10 == null)
+							{
+								object obj11 = list4._items + list4._size;
+								return;
+							}
+							goto IL_03cb;
+						}
+						((List<System.__Canon>)(object)count2).AddWithResize((System.__Canon)(object)count2);
+						return;
+					}
+				}
+			}
+			goto IL_03a6;
+		}
+		goto IL_03b4;
+	}
+
+	public void MergeCards112()
+	{
+		int num = Has(8938);
+		if (num >= 1)
+		{
+			int n = -num;
+			Add(8938, n);
+			Add(8007, num);
+		}
+	}
+
+	public unsafe void Add(int id, int n)
+	{
+		//IL_0513: Expected Obj, but got I4
+		//IL_004d: Expected Obj, but got I4
+		//IL_0555: Expected VT, but got I4
+		//IL_03d3: Expected Obj, but got I
+		//IL_013b: Expected Obj, but got I4
+		//IL_05a1: Expected Obj, but got I4
+		//IL_05b2: Expected Obj, but got I4
+		//IL_05d4: Expected Obj, but got Ref
+		//IL_015a: Expected Obj, but got I4
+		//IL_0382: Expected Obj, but got I4
+		//IL_0393: Expected Obj, but got I4
+		//IL_0428: Expected Obj, but got I4
+		//IL_04b0: Expected I, but got Obj
+		//IL_0171: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0176: Expected Obj, but got Unknown
+		//IL_0125: Expected Obj, but got I4
+		//IL_02c1: Expected Obj, but got I4
+		//IL_030f: Expected Obj, but got I4
+		//IL_0320: Expected Obj, but got I
+		//IL_0340: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0345: Expected Obj, but got Unknown
+		int num = default;
+		if (num < 1 || n == 0)
+		{
+			return;
+		}
+		bool flag;
+		if (n >= 1)
+		{
+			object obj = num - 8938;
+			flag = obj == null;
+		}
+		else
+		{
+			flag = false;
+		}
+		object obj2 = !flag;
+		object obj3 = ~obj2;
+		int num2 = ((obj3 != null) ? 8007 : num);
+		bool flag2 = inv == null;
+		int num3 = n;
+		object obj5 = default;
+		object obj4 = obj5;
+		List<System.__Canon>.Enumerator enumerator = (List<System.__Canon>.Enumerator)0;
+		object obj6;
+		object obj7 = default;
+		nint num5 = default;
+		NullReferenceException ex;
+		if (!flag2)
+		{
+			List<System.__Canon>.Enumerator enumerator2 = ((List<System.__Canon>)(object)inv).GetEnumerator();
+			List<System.__Canon>.Enumerator enumerator3 = default;
+			List<System.__Canon>.Enumerator enumerator4;
+			while (true)
+			{
+				if (enumerator.MoveNext())
+				{
+					if (obj5 == null)
+					{
+						break;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ stack_-58+10]");
+					if ((nint)0 != num2)
+					{
+						continue;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v76 @ stack_-58+14]");
+					int val = (int)((nint)0 + (nint)n);
+					int num4 = Math.Max(0, val);
+					num3 = 0;
+					obj6 = 7;
+				}
+				else
+				{
+					num3 = n;
+					obj6 = 8;
+				}
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+				obj4 = 0;
+				enumerator = enumerator3;
+				obj7 = 0;
+				enumerator4 = enumerator3;
+				num = 0;
+				num5 = (nint)(&enumerator);
+				ex = (NullReferenceException)(&enumerator);
+				goto IL_0140;
+			}
+			NullReferenceException ex2 = new NullReferenceException();
+			num3 = n;
+			obj4 = 0;
+			enumerator = enumerator3;
+			obj7 = 0;
+			enumerator4 = enumerator3;
+			num = 0;
+			num5 = (nint)(&enumerator);
+		}
+		goto IL_03b3;
+		IL_03b3:
+		ex = new NullReferenceException();
+		goto IL_03c1;
+		IL_03c1:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		NullReferenceException ex3 = (NullReferenceException)num5;
+		goto IL_03d8;
+		IL_03d8:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if (num == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj4 = 1;
+			obj6 = obj7;
+		}
+		else
+		{
+			bool flag3 = num != 1;
+			ex5 = ex4;
+			if (flag3)
+			{
+				goto IL_05da;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj8 = default;
+			obj6 = obj8;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj7 = obj8;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj6 == null;
+		num = 0;
+		num5 = (nint)ex3;
+		ex = ex3;
+		if (flag4)
+		{
+			goto IL_0140;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num = 0;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_05da;
+		IL_05da:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		return;
+		IL_0140:
+		bool flag5 = obj4 == null;
+		object obj9 = !flag5;
+		if (obj9 == null)
+		{
+			object obj10 = obj6 | 8;
+			if ((nint)obj10 != 8 || n < 1)
+			{
+				return;
+			}
+			Count count = default;
+			List<System.__Canon> list = (List<System.__Canon>)(object)((OriginalState)(object)count).inv;
+			count = new Count();
+			bool flag6 = count == null;
+			num = 0;
+			if (!flag6)
+			{
+				count.id = num2;
+				count.n = n;
+				bool flag7 = ((OriginalState)(object)count).inv == null;
+				num = 0;
+				if (!flag7)
+				{
+					System.__Canon[] items = list._items;
+					int version = list._version + 1;
+					list._version = version;
+					bool flag8 = list._items == null;
+					num = 0;
+					if (!flag8)
+					{
+						version = list._size;
+						bool flag9 = list._size < items.Length;
+						object obj11 = !flag9;
+						if (obj11 == null)
+						{
+							int size = list._size + 1;
+							list._size = size;
+							bool flag10 = list._size < items.Length;
+							object obj12 = !flag10;
+							num = 0;
+							ex3 = (NullReferenceException)num5;
+							if (obj12 == null)
+							{
+								object obj13 = list._items + list._size;
+								return;
+							}
+							goto IL_03d8;
+						}
+						((List<System.__Canon>)(object)((OriginalState)(object)count).inv).AddWithResize((System.__Canon)(object)count);
+						return;
+					}
+				}
+			}
+			goto IL_03b3;
+		}
+		goto IL_03c1;
+	}
+
+	public bool Take(int id, int n)
+	{
+		//IL_0058: Expected Obj, but got I4
+		//IL_007c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0081: Expected I4, but got Unknown
+		int num = Has(id);
+		if (num >= n)
+		{
+			int n2 = -n;
+			Add(id, n2);
+		}
+		object obj = num - n;
+		bool flag = (nint)obj < 0;
+		int num2 = num ^ n;
+		int num3 = num ^ obj;
+		int num4 = num2 & num3;
+		bool flag2 = num4 < 0;
+		return flag == flag2;
+	}
+
+	public unsafe HeroState Hero(int id, OriginalGameData d)
+	{
+		//IL_081d: Expected Obj, but got I4
+		//IL_0013: Expected Obj, but got I4
+		//IL_026e: Expected VT, but got I4
+		//IL_0060: Expected VT, but got I4
+		//IL_05c5: Expected Obj, but got I
+		//IL_030b: Expected Obj, but got I4
+		//IL_077d: Expected Obj, but got Ref
+		//IL_032a: Expected Obj, but got I4
+		//IL_061a: Expected Obj, but got I4
+		//IL_069c: Expected Obj, but got I4
+		//IL_0341: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0346: Expected Obj, but got Unknown
+		//IL_06bb: Expected I, but got Obj
+		//IL_06cc: Expected Obj, but got I4
+		//IL_0231: Expected Obj, but got I4
+		//IL_04a7: Expected Obj, but got I4
+		//IL_04f5: Expected Obj, but got I4
+		//IL_050a: Expected Obj, but got I
+		//IL_052a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_052f: Expected Obj, but got Unknown
+		bool flag = PlainHero113 == 0;
+		object obj = !flag;
+		object obj2 = ~obj;
+		bool flag2;
+		if (obj2 == null)
+		{
+			object obj3 = PlainHero113 - id;
+			flag2 = obj3 == null;
+		}
+		else
+		{
+			flag2 = false;
+		}
+		HeroState heroState;
+		HeroState heroState2 = default;
+		List<System.__Canon>.Enumerator enumerator;
+		HeroState heroState3;
+		object obj4;
+		HeroState heroState4 = default;
+		nint num2 = default;
+		HeroState heroState5;
+		int star;
+		NullReferenceException ex;
+		int num;
+		if (!flag2)
+		{
+			bool flag3 = heroes == null;
+			OriginalGameData originalGameData = d;
+			heroState = heroState2;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			num = id;
+			if (!flag3)
+			{
+				List<System.__Canon>.Enumerator enumerator2 = ((List<System.__Canon>)(object)heroes).GetEnumerator();
+				List<System.__Canon>.Enumerator enumerator3 = default;
+				List<System.__Canon>.Enumerator enumerator4;
+				while (true)
+				{
+					if (enumerator.MoveNext())
+					{
+						if (heroState2 == null)
+						{
+							break;
+						}
+						if (heroState2.id != id)
+						{
+							continue;
+						}
+						int[] runes = heroState2.runes;
+						if (heroState2.runes == null || runes.Length <= 14)
+						{
+							int[] runes2 = new int[15];
+							heroState2.runes = runes2;
+						}
+						int[] crystals = heroState2.crystals;
+						if (heroState2.crystals == null || crystals.Length <= 2)
+						{
+							int[] crystals2 = new int[3];
+							heroState2.crystals = crystals2;
+						}
+						int[] equips = heroState2.equips;
+						if (heroState2.equips == null || equips.Length <= 5)
+						{
+							int[] equips2 = new int[6];
+							heroState2.equips = equips2;
+						}
+						heroState3 = heroState2;
+						obj4 = 15;
+					}
+					else
+					{
+						heroState3 = null;
+						obj4 = 16;
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+					originalGameData = d;
+					heroState = null;
+					enumerator = enumerator3;
+					heroState4 = null;
+					enumerator4 = enumerator3;
+					num = 0;
+					num2 = (nint)(&enumerator);
+					ex = (NullReferenceException)(&enumerator);
+					goto IL_0310;
+				}
+				NullReferenceException ex2 = new NullReferenceException();
+				originalGameData = d;
+				heroState = null;
+				enumerator = enumerator3;
+				heroState4 = null;
+				enumerator4 = enumerator3;
+				num = 0;
+				num2 = (nint)(&enumerator);
+			}
+		}
+		else
+		{
+			heroState5 = new HeroState();
+			bool flag4 = heroState5 == null;
+			OriginalGameData originalGameData = d;
+			heroState = heroState2;
+			enumerator = (List<System.__Canon>.Enumerator)0;
+			num = 0;
+			if (!flag4)
+			{
+				heroState5.id = id;
+				if (d != null)
+				{
+					OriginalGameData.Hero hero = d.HeroById(id);
+					if (hero != null)
+					{
+						star = hero.star;
+						goto IL_0782;
+					}
+				}
+				star = 1;
+				goto IL_0782;
+			}
+		}
+		goto IL_05a5;
+		IL_0310:
+		bool flag5 = heroState == null;
+		object obj5 = !flag5;
+		NullReferenceException ex3;
+		if (obj5 == null)
+		{
+			object obj6 = obj4 | 0x10;
+			if ((nint)obj6 != 16)
+			{
+				goto IL_055e;
+			}
+			HeroState heroState6 = new HeroState();
+			bool flag6 = heroState6 == null;
+			num = 0;
+			if (!flag6)
+			{
+				heroState6.id = id;
+				bool flag7 = d == null;
+				num = 0;
+				if (!flag7)
+				{
+					int star2 = d.HeroById(id)?.star ?? 1;
+					heroState6.star = star2;
+					List<System.__Canon> list = (List<System.__Canon>)(object)heroes;
+					bool flag8 = heroes == null;
+					OriginalGameData originalGameData = null;
+					num = id;
+					if (!flag8)
+					{
+						System.__Canon[] items = list._items;
+						int version = list._version + 1;
+						list._version = version;
+						bool flag9 = list._items == null;
+						originalGameData = null;
+						num = id;
+						if (!flag9)
+						{
+							version = list._size;
+							bool flag10 = list._size < items.Length;
+							object obj7 = !flag10;
+							if (obj7 == null)
+							{
+								int size = list._size + 1;
+								list._size = size;
+								bool flag11 = list._size < items.Length;
+								object obj8 = !flag11;
+								originalGameData = null;
+								num = id;
+								ex3 = (NullReferenceException)num2;
+								if (obj8 != null)
+								{
+									goto IL_05ca;
+								}
+								object obj9 = list._items + list._size;
+								heroState3 = heroState6;
+							}
+							else
+							{
+								((List<System.__Canon>)(object)heroes).AddWithResize((System.__Canon)(object)heroState6);
+								heroState3 = heroState6;
+							}
+							goto IL_055e;
+						}
+					}
+				}
+			}
+			goto IL_05a5;
+		}
+		goto IL_05b3;
+		IL_0782:
+		heroState5.star = star;
+		heroState3 = heroState5;
+		goto IL_055e;
+		IL_05b3:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		ex3 = (NullReferenceException)num2;
+		goto IL_05ca;
+		IL_055e:
+		return heroState3;
+		IL_05a5:
+		ex = new NullReferenceException();
+		goto IL_05b3;
+		IL_07df:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		HeroState result = default;
+		return result;
+		IL_05ca:
+		IndexOutOfRangeException ex4 = new IndexOutOfRangeException();
+		IndexOutOfRangeException ex5;
+		if (num == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			heroState = (HeroState)1;
+			heroState3 = heroState4;
+		}
+		else
+		{
+			bool flag12 = num != 1;
+			ex5 = ex4;
+			if (flag12)
+			{
+				goto IL_07df;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj10 = default;
+			heroState3 = (HeroState)obj10;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			heroState4 = (HeroState)obj10;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag13 = heroState3 == null;
+		object obj11 = !flag13;
+		if (obj11 == null)
+		{
+			num = 0;
+			num2 = (nint)ex3;
+			ex = ex3;
+			obj4 = 0;
+			goto IL_0310;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num = 0;
+		ex5 = (IndexOutOfRangeException)(object)ex6;
+		goto IL_07df;
+	}
+
+	public unsafe int Worn(int itemId)
+	{
+		//IL_0047: Expected Obj, but got Ref
+		//IL_0284: Expected Obj, but got I4
+		//IL_0295: Expected Obj, but got I4
+		//IL_02ae: Expected Obj, but got Ref
+		//IL_02b6: Expected Obj, but got Ref
+		//IL_02d5: Expected Obj, but got I4
+		//IL_0388: Expected Obj, but got I4
+		//IL_02fa: Expected Obj, but got I4
+		//IL_030b: Expected Obj, but got I4
+		//IL_0324: Expected Obj, but got Ref
+		//IL_0079: Expected Obj, but got I
+		//IL_01df: Expected Obj, but got I
+		//IL_00e6: Expected Obj, but got I8
+		//IL_00fc: Expected Obj, but got I
+		//IL_0199: Expected Obj, but got I8
+		//IL_055b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0560: Expected Obj, but got Unknown
+		//IL_0241: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0246: Expected Obj, but got Unknown
+		//IL_024f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0254: Expected Obj, but got Unknown
+		//IL_0450: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0455: Expected Obj, but got Unknown
+		//IL_05b4: Expected I, but got Obj
+		//IL_05bd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05c2: Expected Obj, but got Unknown
+		//IL_048f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0494: Expected Obj, but got Unknown
+		//IL_0500: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0505: Expected Obj, but got Unknown
+		bool flag = heroes == null;
+		object obj2 = default;
+		object obj = obj2;
+		int num = default;
+		List<System.__Canon>.Enumerator enumerator2 = default;
+		List<System.__Canon>.Enumerator enumerator3 = default;
+		object obj8 = default;
+		NullReferenceException ex2 = default;
+		NullReferenceException ex3;
+		int num3 = default;
+		List<System.__Canon>.Enumerator enumerator4;
+		if (!flag)
+		{
+			List<System.__Canon>.Enumerator enumerator = ((List<System.__Canon>)(object)heroes).GetEnumerator();
+			num = 0;
+			NullReferenceException ex = (NullReferenceException)(&enumerator2);
+			while (enumerator2.MoveNext())
+			{
+				if (obj2 != null)
+				{
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+30]");
+					object obj3 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+30]");
+					if ((nint)0 != 0)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v224 @ X10_v5+18]");
+						if ((nint)0 >= (nint)1)
+						{
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v224 @ X10_v5+18]");
+							object obj4 = 0 & 0xFFFFFFFFL;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+30]");
+							object obj5 = (nint)0 + (nint)32;
+							int num2 = num;
+							bool flag2;
+							do
+							{
+								obj5 += 4;
+								if ((nint)obj5 == num3)
+								{
+									num2++;
+								}
+								obj4--;
+								flag2 = (nint)obj4 != 1;
+								num = num2;
+							}
+							while (flag2);
+						}
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+38]");
+					nint num4 = 0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+38]");
+					if ((nint)0 != 0)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v124 @ X10_v3 (Il2CppClass<System.NullReferenceException>)+18]");
+						if ((nint)0 >= (nint)1)
+						{
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v124 @ X10_v3 (Il2CppClass<System.NullReferenceException>)+18]");
+							object obj6 = 0 & 0xFFFFFFFFL;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+38]");
+							nint num5 = (nint)0 + (nint)32;
+							int num6 = num;
+							bool flag2;
+							do
+							{
+								num4 = num5 + 4;
+								if (num5 == num3)
+								{
+									num6++;
+								}
+								obj6--;
+								flag2 = (nint)obj6 != 1;
+								num = num6;
+								num5 = num4;
+							}
+							while (flag2);
+						}
+					}
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+40]");
+					ex = (NullReferenceException)0;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v53 @ stack_-48+40]");
+					if ((nint)0 == 0 || (nint)((Exception)ex)._message < 1)
+					{
+						continue;
+					}
+					object obj7 = ((Exception)ex)._message & 0xFFFFFFFFL;
+					ex = (NullReferenceException)(ex + 32);
+					do
+					{
+						num4 = (nint)ex;
+						ex = (NullReferenceException)(ex + 4);
+						if ((nint)ex == num3)
+						{
+							num++;
+						}
+						obj7--;
+					}
+					while ((nint)obj7 != 1);
+					continue;
+				}
+				goto IL_02e8;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+			obj = 0;
+			enumerator2 = enumerator3;
+			obj8 = 0;
+			enumerator4 = enumerator3;
+			num3 = 0;
+			ex2 = (NullReferenceException)(&enumerator2);
+			ex3 = (NullReferenceException)(&enumerator2);
+			goto IL_02bb;
+		}
+		goto IL_0329;
+		IL_0329:
+		ex3 = new NullReferenceException();
+		goto IL_0337;
+		IL_0337:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BCE9F0");
+		object obj9;
+		OutOfMemoryException ex4;
+		if (num3 == 2)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj = 1;
+			obj9 = obj8;
+		}
+		else
+		{
+			bool flag3 = num3 != 1;
+			OutOfMemoryException ex5 = default;
+			ex4 = ex5;
+			if (flag3)
+			{
+				goto IL_052e;
+			}
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8330");
+			object obj10 = default;
+			obj9 = obj10;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1CC8340");
+			obj8 = obj10;
+		}
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @1261ABC");
+		bool flag4 = obj9 == null;
+		num3 = 0;
+		ex3 = ex2;
+		if (flag4)
+		{
+			goto IL_02bb;
+		}
+		OutOfMemoryException ex6 = new OutOfMemoryException();
+		num3 = 0;
+		ex4 = ex6;
+		goto IL_052e;
+		IL_02bb:
+		bool flag5 = obj == null;
+		object obj11 = !flag5;
+		if (obj11 == null)
+		{
+			return num;
+		}
+		goto IL_0337;
+		IL_052e:
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC4C");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @C7FEEC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @A8FC40");
+		int result = default;
+		return result;
+		IL_02e8:
+		NullReferenceException ex7 = new NullReferenceException();
+		obj = 0;
+		enumerator2 = enumerator3;
+		obj8 = 0;
+		enumerator4 = enumerator3;
+		num3 = 0;
+		ex2 = (NullReferenceException)(&enumerator2);
+		goto IL_0329;
+	}
+
+	public int Free(int itemId)
+	{
+		int num = Has(itemId);
+		int num2 = Worn(itemId);
+		return num - num2;
+	}
+
+	public void Grant(string expr)
+	{
+		//IL_05e3: Expected Obj, but got I4
+		//IL_0060: Expected Obj, but got I4
+		//IL_0091: Expected Obj, but got I4
+		//IL_009a: Expected Obj, but got I4
+		//IL_06e2: Expected Obj, but got I4
+		//IL_00ec: Expected Obj, but got I
+		//IL_05fb: Expected Obj, but got I4
+		//IL_0604: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0609: Expected Obj, but got Unknown
+		//IL_0480: Expected Obj, but got I4
+		//IL_049c: Expected Obj, but got I4
+		//IL_0416: Expected Obj, but got I4
+		//IL_0432: Expected Obj, but got I4
+		bool flag = string.IsNullOrEmpty(expr);
+		bool flag2 = !flag;
+		object obj = !flag2;
+		if (obj != null)
+		{
+			return;
+		}
+		if (expr != null)
+		{
+			string[] array = expr.Split(';');
+			if (array != null)
+			{
+				object obj2 = array.Length;
+				if (array.Length < 1)
+				{
+					return;
+				}
+				int result = 0;
+				object obj3 = 0;
+				object obj4 = 0;
+				while (true)
+				{
+					bool flag3 = System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj3) < System.Runtime.CompilerServices.Unsafe.As<object, UIntPtr>(ref obj2);
+					object obj5 = !flag3;
+					if (obj5 != null)
+					{
+						break;
+					}
+					object obj6 = (object)array + obj3;
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v231 @ X8_v8+20]");
+					int result2;
+					string text;
+					string text2;
+					string text3;
+					if ((nint)0 != 0)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v231 @ X8_v8+20]");
+						string[] array2 = ((string)0).Split(',');
+						if (array2 != null)
+						{
+							if (array2.Length >= 2)
+							{
+								bool flag4 = int.TryParse(array2[1], out result2);
+								if (array2.Length < 3)
+								{
+									result = 0;
+								}
+								else
+								{
+									bool flag5 = int.TryParse(array2[2], out result);
+								}
+								if (array2[0] == null)
+								{
+									goto IL_05a7;
+								}
+								text = array2[0].Trim();
+								if (text != null)
+								{
+									if (text._stringLength > 3)
+									{
+										if (text._stringLength != 4)
+										{
+											if (text._stringLength == 7)
+											{
+												text2 = "teamExp";
+												goto IL_069b;
+											}
+											if (text._stringLength == 5)
+											{
+												char c = text.get_Chars(0);
+												switch (c & 0xFFFF)
+												{
+												case 112:
+													break;
+												case 109:
+													if (text == "money")
+													{
+														long num = gold + result2;
+														gold = num;
+													}
+													goto IL_05f1;
+												default:
+													goto IL_05f1;
+												}
+												text3 = "power";
+												goto IL_0627;
+											}
+										}
+										else if (text == "item")
+										{
+											bool flag6 = obj4 == null;
+											object obj7 = !flag6;
+											if (obj7 == null)
+											{
+												obj4 = 1;
+											}
+											int n = Math.Max(1, result);
+											Add(result2, n);
+										}
+									}
+									else
+									{
+										if (text._stringLength == 2)
+										{
+											text3 = "hp";
+											goto IL_0627;
+										}
+										if (text._stringLength == 3)
+										{
+											char c2 = text.get_Chars(0);
+											switch (c2 & 0xFFFF)
+											{
+											case 118:
+												if (text == "vip" && result2 > vip)
+												{
+													bool flag7 = obj4 == null;
+													object obj8 = !flag7;
+													if (obj8 == null)
+													{
+														obj4 = 1;
+													}
+													int num3 = Math.Min(result2, 16);
+													vip = num3;
+												}
+												goto IL_05f1;
+											case 114:
+												if (text == "rmb")
+												{
+													long num2 = diamond + result2;
+													diamond = num2;
+												}
+												goto IL_05f1;
+											case 101:
+												break;
+											default:
+												goto IL_05f1;
+											}
+											text2 = "exp";
+											goto IL_069b;
+										}
+									}
+								}
+							}
+							goto IL_05f1;
+						}
+					}
+					goto IL_05a7;
+					IL_0627:
+					if (text == text3)
+					{
+						int num4 = result2 + stamina;
+						stamina = num4;
+					}
+					goto IL_05f1;
+					IL_069b:
+					if (text == text2)
+					{
+						int num5 = result2 + teamExp;
+						teamExp = num5;
+					}
+					goto IL_05f1;
+					IL_05f1:
+					obj2 = array.Length;
+					obj3++;
+					if ((nint)obj3 >= array.Length)
+					{
+						return;
+					}
+				}
+				goto IL_05b5;
+			}
+		}
+		goto IL_05a7;
+		IL_05b5:
+		throw new IndexOutOfRangeException();
+		IL_05a7:
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_05b5;
+	}
+
+	public OriginalState()
+	{
+		//IL_0c11: Expected I8, but got I
+		//IL_0c2e: Expected Obj, but got I4
+		//IL_0c37: Expected Obj, but got I4
+		//IL_0c45: Expected I, but got Obj
+		//IL_0c54: Expected I, but got Obj
+		//IL_0bda: Expected I8, but got I4
+		//IL_001a: Expected Obj, but got I
+		//IL_002e: Expected I4, but got Obj
+		//IL_00ea: Expected Obj, but got I
+		//IL_0112: Expected I4, but got Obj
+		//IL_0491: Expected I8, but got I4
+		//IL_04d6: Expected I4, but got I8
+		//IL_0656: Expected Obj, but got I4
+		//IL_0ba3: Expected I8, but got I
+		//IL_0bb1: Expected I, but got Obj
+		//IL_0bba: Expected I, but got Obj
+		//IL_06d5: Expected Obj, but got I4
+		//IL_0723: Expected Obj, but got I4
+		//IL_074a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_074f: Expected Obj, but got Unknown
+		//IL_0afc: Expected I8, but got I4
+		//IL_0b07: Expected I8, but got I4
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4F0270]");
+		long num = 0L;
+		servantAtkQ = 60;
+		int num2 = 60;
+		object obj = 31215616;
+		string[] array = (string[])5173248;
+		nint num3 = (nint)typeof(List<int>);
+		nint num4 = (nint)typeof(List<HeroState>);
+		gold = num;
+		diamond = 10000L;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF338]");
+		stamina = 0;
+		stamina = 240;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v118 @ X27_v2+50]");
+		obj = 0;
+		servantLv = (int)array[229];
+		teamLevel = num2;
+		inv = (List<Count>)(object)new List<System.__Canon>();
+		heroes = (List<HeroState>)(object)new List<System.__Canon>();
+		pv113 = 1;
+		spendDay113 = "";
+		wmLog113 = (List<string>)(object)new List<System.__Canon>();
+		claimed = new List<int>();
+		owned = new List<int>();
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD6090]");
+		object obj2 = 0;
+		int[] array2 = new int[5]
+		{
+			(int)obj2,
+			0,
+			0,
+			0,
+			0
+		};
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v255 @ X8_v10+10]");
+		array2[4] = 0;
+		team = array2;
+		planetHero = new int[4];
+		planetStart = new long[4];
+		summonHistory141 = (List<OriginalSummon141>)(object)new List<System.__Canon>();
+		mail14 = (List<OriginalMail14>)(object)new List<System.__Canon>();
+		universeRank13 = 128;
+		universeLog13 = (List<string>)(object)new List<System.__Canon>();
+		stars = (List<Count>)(object)new List<System.__Canon>();
+		partnerSlots = (List<Count>)(object)new List<System.__Canon>();
+		adventureLv = num2;
+		adventureEnergy = 80;
+		pokeOpen = new List<int>();
+		pokeBox = new int[3];
+		fanPrizes = (List<string>)(object)new List<System.__Canon>();
+		fanOpen = new List<int>();
+		heroExp = (List<Count>)(object)new List<System.__Canon>();
+		chat = (List<string>)(object)new List<System.__Canon>();
+		saleBought = new List<int>();
+		allianceLv = 1;
+		allianceBought = new List<int>();
+		karinFloor = 1;
+		ribbonStage = 1;
+		trainPoints = 500;
+		trainAtkLv5 = new int[5];
+		trainAtkExp5 = new int[5];
+		trainHpLv5 = new int[5];
+		trainHpExp5 = new int[5];
+		hatchOpen = 1;
+		patrolList15 = (List<PatrolTask15>)(object)new List<System.__Canon>();
+		pets15 = (List<PetOwn15>)(object)new List<System.__Canon>();
+		zcLog15 = (List<string>)(object)new List<System.__Canon>();
+		runeLv15 = (List<RuneLv15>)(object)new List<System.__Canon>();
+		jssgwUsed15 = new int[5];
+		jssgwBought15 = new int[5];
+		hallUsed15 = new List<int>();
+		hallBought15 = new List<int>();
+		wbHp15 = 500000000L;
+		wbKills15 = (List<string>)(object)new List<System.__Canon>();
+		patrolAtt15 = new int[30];
+		patrolTask = -1;
+		patrolHeroes = new List<int>();
+		wmRank = 5000;
+		unionName17 = "";
+		frames19 = new List<int>();
+		fameLike19 = new List<int>();
+		wheelLog19 = (List<string>)(object)new List<System.__Canon>();
+		teamPow19 = new long[0];
+		teamGrade19 = new int[0];
+		chamberClear18 = new List<int>();
+		hallClear18 = new List<int>();
+		unionJoinLv15 = 30;
+		unionNotice15 = "";
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF340]");
+		unionIcon15 = 0;
+		unionKicked15 = (List<string>)(object)new List<System.__Canon>();
+		List<string> list = (unionJoined15 = (List<string>)(object)new List<System.__Canon>());
+		List<string> list2 = (List<string>)(object)new List<System.__Canon>();
+		bool flag = list2 == null;
+		array = (string[])5173248;
+		if (!flag)
+		{
+			array = list2._items;
+			list2._version++;
+			if (list2._items != null)
+			{
+				if ((object)(list2._size >= array.Length) == null)
+				{
+					list2._size++;
+					if ((object)(list2._size >= array.Length) != null)
+					{
+						goto IL_0b8a;
+					}
+					object obj3 = list2._items + list2._size;
+				}
+				else
+				{
+					((List<System.__Canon>)(object)list2).AddWithResize((System.__Canon)(object)"KameHouse");
+				}
+				unionDeputy15 = list2;
+				unionHandled15 = (List<string>)(object)new List<System.__Canon>();
+				unionLog15 = (List<string>)(object)new List<System.__Canon>();
+				holidayUsed15 = (List<Count>)(object)new List<System.__Canon>();
+				servantGrowQ15 = 60;
+				servantSkills15 = new List<int>();
+				ubDead15 = new int[4];
+				ubTaken15 = new int[4];
+				ubHit15 = new long[40];
+				ubDraw15 = new int[40];
+				signAddup = new List<int>();
+				forge = (List<Count>)(object)new List<System.__Canon>();
+				wdhRank = 2000;
+				wdhLog = (List<string>)(object)new List<System.__Canon>();
+				refine = (List<Count>)(object)new List<System.__Canon>();
+				starExp = (List<Count>)(object)new List<System.__Canon>();
+				nature = (List<Count>)(object)new List<System.__Canon>();
+				babidiLeft = 5;
+				ribbonHold = new long[22];
+				ribbonCollect = new long[22];
+				ribbonLostAt = new long[22];
+				karinBuffN = new int[9];
+				ribbonLog = (List<string>)(object)new List<System.__Canon>();
+				ribbonAtt = new int[22];
+				ribbonChange = new int[22];
+				itemLv = (List<Count>)(object)new List<System.__Canon>();
+				mailKeys16 = (List<string>)(object)new List<System.__Canon>();
+				stageReset16 = (List<Count>)(object)new List<System.__Canon>();
+				stageUse16 = (List<Count>)(object)new List<System.__Canon>();
+				rankName13 = "";
+				codes13 = (List<string>)(object)new List<System.__Canon>();
+				life12 = (List<Count>)(object)new List<System.__Canon>();
+				day12 = (List<Count>)(object)new List<System.__Canon>();
+				carnBase113 = (List<Count>)(object)new List<System.__Canon>();
+				rebSpent113 = (List<Count>)(object)new List<System.__Canon>();
+				lhBase2_113 = -1L;
+				lhBase113 = -1L;
+				dlog113 = (List<string>)(object)new List<System.__Canon>();
+				lhEx113 = (List<Count>)(object)new List<System.__Canon>();
+				frameEnd113 = (List<Count>)(object)new List<System.__Canon>();
+				bets113 = (List<Count>)(object)new List<System.__Canon>();
+				base..ctor();
+				return;
+			}
+		}
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_0b8a;
+		IL_0b8a:
+		num2 = 30;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [4EF340]");
+		num = 0L;
+		num3 = (nint)typeof(int[]);
+		num4 = (nint)list;
+		throw new IndexOutOfRangeException();
+	}
+}

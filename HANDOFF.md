@@ -4,6 +4,44 @@ Port DRAGONBALL.apk sang iOS offline, khôi phục đầy đủ project rồi bu
 Không dừng ở trích xuất dữ liệu. Đưa source lên https://github.com/biguci/DragonBall.
 Ele đã cho phép push source. Khi hỏi máy Mac, Ele chỉ định dùng GitHub để cài/build.
 Đường build được chọn: GitHub Actions macOS, không yêu cầu Ele có Mac riêng.
+Ele đã đi ngủ, cho phép tự chạy build/kiểm tra và yêu cầu tải IPA thật về
+C:/Users/AdminT/Downloads nếu build thành công. Không được tạo placeholder IPA.
+
+# Kết quả mới nhất 2026-12-20
+
+Đã thêm secret UNITY_LICENSE qua GitHub API, status204, từ C:/ProgramData/Unity/Unity_lic.ulf.
+Không in license/token hoặc đưa vào source. tools/set_unity_secret.py dùng PyNaCl1.6.2
+và public key Secrets của GitHub theo API chuẩn.
+source-review.json hiện có14 lớp khôi phục đầy đủ, còn40 MonoScript tham chiếu thiếu.
+Sáu lớp bổ sung: OriginalCombatGeometry,OriginalCocosTransform,PatrolTask15,OriginalTasks12,
+OriginalMail14,OriginalFusionRules14. Metadata GUID gốc được giữ.
+Verification/run_checks.ps1 exit0:21 bridge +15 vị trí +32 pure checks.
+tools/audit_pure_sources.py <APK> exit0:5 hàm native,2 math imports,4 literal,25 task const khớp.
+tools/preflight_ios.py exit2:40 lớp thiếu,0 Resources thiếu,gameplay chưa review đủ.
+CI50532979459 verify-managed success,preflight failure,build-ios skipped.
+
+Workflow verify-unity-license.yml tách riêng việc cài Editor/kích hoạt khỏi preflight game.
+CI50533146498 cài Unity6000.6.7f1 thật trên macOS thành công, nhưng -manualLicenseFile trả1:
+[Licensing::Client] Error: Code400 while processing request (status:TimeStamp validation failed).
+Artifact17328061355 hashbd48dc4ddae43d97ad4e1d3b0862e1595d2b57d20223ab81a4ac11d12a08b13a
+đã tải và kiểm; báo cáo redacted ở reports/night-build-status.json.
+Không có project probe, Unity game compile, Xcode compile hay IPA thành công.
+Không kết luận license khác máy nếu chỉ có lỗi timestamp này; không sửa license hoặc bỏ kiểm tra.
+Lượt probe đầu50531413828 mắc TypeError của script Path.open(opener), đã sửa bằng open()
+và kiểm tra success/failure/cleanup bằng mock Editor. Lượt50532572901 mới đo import exit1;
+lượt50533146498 thêm trích đoạn lỗi được che thông tin license.
+
+Cpp2IL patch mới nối các khối native B ra ngoài rồi B trở lại method, chỉ hash binary đã đo.
+v5State:55 hàm kể nested,3 block mới,ctor trước đây chỉ còn call lỗi nay đọc được body;
+v5Battle:255 hàm kể nested; v5Nav:2752/2753,StaminaTick9 không hội tụ stack-state.
+ILSpy State/Battle exit0; Nav exit70:BuildGrid lỗi IndexOutOfRange. Diagnostic v5 còn lỗi,
+chỉ lưu reports/native-recovery/v5, không dùng làm source game.
+v6 sửa cacheADRP tuyến tính bị giữ qua register overwrite, dùng SSA address folding;
+CI50533255372 build success,artifact17327976221 hashfa2d58c9399701a21a303a490df20c3784a7c906795d8ca675a1e14076364380.
+Statev6 chạy exit0,ILSpy exit0,366 NoteDecompilerIssue nhưv5; chưa chứng minh giảm lỗi.
+Native static field/generic sharing/EH vẫn chưa đủ để khôi phục3 lớp chính.
+
+Các mục bên dưới ghi lịch sử và bằng chứng giai đoạn trước; số lớp/license mới dùng phần này.
 
 # Trạng thái đã kiểm chứng hiện tại
 

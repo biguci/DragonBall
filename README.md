@@ -1,6 +1,6 @@
 # DragonBall — khôi phục project iOS offline
 
-**Repo đã public, scene và dữ liệu gốc đã xuất; tám lớp C# đã kiểm tra. Chưa có game build được hoặc IPA.**
+**Repo đã public; đủ Resources và 14 lớp C# đã khôi phục. Còn 40 lớp tham chiếu thiếu; chưa có game build được hoặc IPA.**
 
 APK nguồn: `DRAGONBALL.apk`, 492.466.263 byte, Unity `6000.6.7f1`, IL2CPP metadata `108`.
 SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
@@ -12,6 +12,9 @@ SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
 - `OriginalCombatRules`: ba mảng vị trí đội hình, đọc trực tiếp từ native.
 - `OriginalLayout`, `OriginalNode`, `OriginalMailAttachment14`, `OriginalSummon141`,
   `PetOwn15`, `RuneLv15`: khai báo dữ liệu và constructor đã đối chiếu native.
+- `OriginalCombatGeometry`, `OriginalCocosTransform`: vùng tác động, góc xoay và phản chiếu từ ARM64.
+- `OriginalFusionRules14`: kiểm tra đủ năm nguyên liệu, cùng phẩm chất và số lượng khả dụng.
+- `PatrolTask15`, `OriginalMail14`, `OriginalTasks12`: dữ liệu tuần tra, thư và 25 hằng task.
 - MoonSharp DLL thật **2.0.0.0**, cùng phiên bản assembly quan sát trong APK.
 - 48 TextAsset runtime, 16.854.213 byte, giữ byte gốc; 263 Lua nguyên bản được giữ riêng.
 - Project có đủ 8.771/8.771 đường dẫn Resources từ 8.777 serialized file; container phiên bản 23
@@ -49,13 +52,15 @@ python tools/check_combat_lua.py
 python tools/preflight_ios.py
 ```
 
-- MS .NET Framework C# compiler: biên dịch tám lớp C# trong bộ kiểm tra riêng thành công.
+- MS .NET Framework C# compiler: biên dịch 14 lớp C# trong các executable kiểm tra thành công.
+- Hình học, xoay, tuần tra, thư và ghép nguyên liệu: **32/32** trường hợp đạt.
+- `tools/audit_pure_sources.py`: so mã ARM64 của năm hàm, hai import toán học, bốn literal và 25 hằng task với artifact gốc.
 - MoonSharp 2.0.0.0: **21/21 kiểm tra đạt**, gồm công thức và begin/end của kỹ năng.
 - Vị trí đội hình: đủ **15 Vector2** và hành vi tạo array mới mỗi lần đều đạt.
 - Lua nguyên bản: **263/263** không lỗi cú pháp; kiểm tra công thức runtime bằng Lupa: **9/9** đạt.
 - `actionlint v1.7.12`: workflow hợp lệ, exit code `0`.
 - `preflight_ios.py`: exit code **2**, đúng với project chưa hoàn tất:
-  **46 lớp MonoScript** chưa được khôi phục; **0 đường dẫn Resources còn thiếu**.
+  **40 lớp MonoScript** chưa được khôi phục; **0 đường dẫn Resources còn thiếu**.
 
 Kiểm tra C# là thực thi .NET/MoonSharp độc lập, chưa phải Unity Editor hoặc iPhone.
 Vector2 fixture nằm ngoài `Assets` và chỉ mô hình hóa lưu trữ hai float.
@@ -95,17 +100,20 @@ Chỉ mục metadata dùng tên đầy đủ của type lồng nhau, tránh gộ
 
 Installer dùng Unity CLI **1.4.0**, kiểm tra SHA-256 binary theo manifest chính thức,
 changeset Editor **b22767f04f04** và dung lượng đĩa trước khi cài.
-Cú pháp CLI đã kiểm tra bằng executable thật; **chưa thực hiện cài Editor trên macOS**.
+Cài Unity Editor thật trên macOS runner đã thành công trong workflow kiểm tra license riêng.
 Job build cần secret `UNITY_LICENSE` hợp lệ cho máy build. Hiện source preflight chưa đạt,
 repo đã public và workflow đã được push/chạy. Run iOS `50524712125` dừng ở preflight;
-chưa chạy Unity/Xcode. GitHub Actions secrets hiện chưa có Unity license.
+chưa chạy Unity/Xcode cho game. Secret `UNITY_LICENSE` đã được cập nhật trực tiếp từ file license Windows, không đưa vào Git.
 License cần được Unity cấp qua tài khoản và phương thức kích hoạt được hỗ trợ;
 đăng nhập GitHub không tự tạo license Unity.
 Unity Personal kích hoạt bằng đăng nhập Hub theo [hướng dẫn Unity](https://docs.unity.com/en-us/hub/manage-license).
 
-[Lượt kiểm tra code đầy đủ mới nhất](https://github.com/biguci/DragonBall/actions/runs/50530004802):
-Windows C#/HLSL đạt; Ubuntu xác nhận 0 Resources thiếu và 46 lớp còn thiếu, nên macOS bị skip.
-[Biên dịch công cụ khôi phục C#](https://github.com/biguci/DragonBall/actions/runs/50530007312) đạt.
+[Lượt kiểm tra code đầy đủ mới nhất](https://github.com/biguci/DragonBall/actions/runs/50532979459):
+Windows C#/HLSL đạt; preflight còn 40 lớp, nên job build game bị skip.
+[Biên dịch công cụ khôi phục C# mới](https://github.com/biguci/DragonBall/actions/runs/50533255372) đạt.
+[Kiểm tra license thực trên macOS](https://github.com/biguci/DragonBall/actions/runs/50533146498):
+cài Editor đạt; Unity nhập license trả exit 1, `Code 400 — TimeStamp validation failed`.
+Chưa có project probe chạy thành công. Đây là lỗi đo được; chưa kết luận nguyên nhân là machine binding.
 
 Artifact IPA, khi build thật thành công, mang tên `DragonBall-offline-unsigned.ipa`;
 cần ký trước khi cài lên iPhone. Chưa có artifact này trong repo hoặc trên máy.

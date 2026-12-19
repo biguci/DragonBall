@@ -221,3 +221,36 @@ index d47abce..9811e2f 100644
  
      public List<ParameterAnalysisContext> Parameters = [];
  
+diff --git a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs
+index 26ad284..d4a2a1b 100644
+--- a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs
++++ b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs
+@@ -185,7 +185,10 @@ public abstract class AsmResolverDllOutputFormat : Cpp2IlOutputFormat
+         }
+ #endif
+ 
+-        Parallel.ForEach(Partitioner.Create(work, true), FillOne);
++        if (Environment.GetEnvironmentVariable("CPP2IL_RECOVERY_SERIAL") == "1")
++            foreach (var item in work) FillOne(item);
++        else
++            Parallel.ForEach(Partitioner.Create(work, true), FillOne);
+     }
+ 
+     private List<AssemblyDefinition> BuildStubAssemblies(ApplicationAnalysisContext context)
+diff --git a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs
+index 27d1e9b..58cbe3e 100644
+--- a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs
++++ b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormatIlRecovery.cs
+@@ -42,6 +42,12 @@ public class AsmResolverDllOutputFormatIlRecovery : AsmResolverDllOutputFormat
+         var shouldSkip = moduleName.StartsWith("UnityEngine.") || moduleName.StartsWith("Unity.") ||
+                          moduleName.StartsWith("System.") || moduleName == "System" ||
+                          moduleName.StartsWith("mscorlib");
++        // Diagnostic isolation only: skipped methods remain unmistakable stubs outside the Unity project.
++        var recoveryType = Environment.GetEnvironmentVariable("CPP2IL_RECOVERY_TYPE");
++        if (!string.IsNullOrEmpty(recoveryType))
++            shouldSkip |= moduleName != "Assembly-CSharp" && moduleName != "Assembly-CSharp.dll"
++                || !(methodDefinition.DeclaringType!.FullName == recoveryType
++                    || methodDefinition.DeclaringType.FullName.StartsWith(recoveryType + "/"));
+ 
+         if (!methodDefinition.IsManagedMethodWithBody())
+             return;

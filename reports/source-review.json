@@ -8,7 +8,11 @@
     "OriginalMailAttachment14",
     "OriginalSummon141",
     "PetOwn15",
-    "RuneLv15"
+    "RuneLv15",
+    "PatrolTask15",
+    "OriginalCocosTransform",
+    "OriginalCombatGeometry",
+    "OriginalTasks12"
   ],
   "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored"
 }

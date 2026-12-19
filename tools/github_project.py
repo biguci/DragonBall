@@ -18,7 +18,7 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
 
 def main():
     parser = argparse.ArgumentParser(description="Manage recovery workflow runs without logging credentials")
-    parser.add_argument("command", choices=["runs", "dispatch", "artifacts", "download"])
+    parser.add_argument("command", choices=["runs", "dispatch", "artifacts", "download", "jobs"])
     parser.add_argument("--workflow", default="build-recovery-tool.yml")
     parser.add_argument("--ref", default="main")
     parser.add_argument("--run-id", type=int)
@@ -45,6 +45,14 @@ def main():
     elif args.command == "runs":
         runs = request("/actions/workflows/" + urllib.parse.quote(args.workflow, safe="") + "/runs?per_page=5")["workflow_runs"]
         print(json.dumps([{k: r.get(k) for k in ("id", "status", "conclusion", "html_url", "head_sha")} for r in runs], indent=2))
+    elif args.command == "jobs":
+        if not args.run_id:
+            parser.error("--run-id is required")
+        jobs = request(f"/actions/runs/{args.run_id}/jobs")["jobs"]
+        print(json.dumps([{"id": j["id"], "name": j["name"], "status": j["status"],
+                           "conclusion": j["conclusion"], "steps": [
+                               {k: s.get(k) for k in ("name", "status", "conclusion")} for s in j.get("steps", [])]}
+                          for j in jobs], indent=2))
     elif args.command == "artifacts":
         if not args.run_id:
             parser.error("--run-id is required")

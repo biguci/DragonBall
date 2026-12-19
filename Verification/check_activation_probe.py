@@ -14,6 +14,9 @@ from ci import check_unity_activation as probe
 
 
 def main():
+    sensitive = '<License account="private-name"><Email>someone@example.com</Email><Serial>ABCD-1234-SECRET-5678</Serial></License>'
+    redacted = '\n'.join(probe.redact_diagnostic('ERROR for someone@example.com private-name ABCD-1234-SECRET-5678', sensitive))
+    assert 'someone@example.com' not in redacted and 'private-name' not in redacted and 'ABCD-1234-SECRET-5678' not in redacted
     original = Path.cwd()
     for import_exit in (0, 1):
         with tempfile.TemporaryDirectory(prefix='dragonball-probe-test-') as directory:

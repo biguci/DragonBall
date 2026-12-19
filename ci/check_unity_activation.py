@@ -2,7 +2,29 @@
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
+import xml.etree.ElementTree as ET
+
+
+def redact_diagnostic(text, license_text):
+    values = {license_text}
+    try:
+        for element in ET.fromstring(license_text).iter():
+            values.update(str(value).strip() for value in element.attrib.values())
+            if element.text:
+                values.add(element.text.strip())
+    except ET.ParseError:
+        pass
+    for value in sorted((v for v in values if len(v) >= 3), key=len, reverse=True):
+        text = text.replace(value, '[license-field]')
+    text = re.sub(r'[\w.+-]+@[\w.-]+', '[email]', text)
+    text = re.sub(r'\b[0-9a-fA-F]{8}-[0-9a-fA-F-]{27,}\b', '[identifier]', text)
+    text = re.sub(r'[A-Za-z0-9+/=_-]{24,}', '[long-token]', text)
+    lines = [line for line in text.splitlines() if re.search(r'error|fail|exception|not supported|exit', line, re.I)]
+    if not lines:
+        lines = text.splitlines()[-8:]
+    return [line[:240] for line in lines[-16:]]
 
 
 def main():
@@ -29,7 +51,9 @@ def main():
         # Keep only fixed error categories; activation logs can contain account identifiers.
         log = root / 'activation-private.log'
         if log.is_file():
-            text = log.read_text(encoding='utf-8', errors='replace').lower()
+            raw_text = log.read_text(encoding='utf-8', errors='replace')
+            result['redacted_activation_diagnostic'] = redact_diagnostic(raw_text, os.environ['UNITY_LICENSE'])
+            text = raw_text.lower()
             result['diagnostic_flags'] = {name: needle in text for name, needle in {
                 'license_invalid': 'invalid license', 'license_activation_failed': 'activation failed',
                 'machine_mismatch': 'machine binding', 'license_missing': 'no valid unity editor license',

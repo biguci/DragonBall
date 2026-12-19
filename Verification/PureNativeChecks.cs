@@ -18,6 +18,10 @@ public static class PureNativeChecks
         Check(first.lv == 1 && first.state == -1 && first.seconds == 60 && first.power == 1000L, "patrol native defaults");
         first.heroes.Add(42);
         Check(second.heroes.Count == 0, "patrol lists are per-instance");
+        var mail = new OriginalMail14(); var otherMail = new OriginalMail14();
+        mail.attachments.Add(new OriginalMailAttachment14());
+        Check(otherMail.attachments.Count == 0, "mail attachment lists are per-instance");
+        Check(!mail.read && !mail.claimed && mail.id == null, "mail native zero defaults");
         Check(Shape("team", 0, 0, float.NaN, 0), "team returns before coordinate checks");
         Check(Shape("circle", 5, 0, 13, 14), "target circle includes boundary");
         Check(!Shape("circle", 4, 0, 13, 14), "target circle outside");
@@ -39,6 +43,25 @@ public static class PureNativeChecks
         Check(OriginalCocosTransform.TryOrthogonal(225, 45, out angle, out sign) && sign == -1, "orthogonal reflection");
         Check(!OriginalCocosTransform.TryOrthogonal(1, 0, out angle, out sign) && angle == 0 && sign == 1, "skew rejects with default outputs");
         Check(!OriginalCocosTransform.TryOrthogonal(float.NaN, 0, out angle, out sign) && sign == 1, "unordered comparison returns false");
+        string reason;
+        Check(!OriginalFusionRules14.Validate(null, null, null, out reason) && reason == "Cần đúng 5 ô nguyên liệu.", "fusion validates slot count first");
+        Check(!OriginalFusionRules14.Validate(new int[4], null, null, out reason), "fusion requires exactly five slots");
+        Check(!OriginalFusionRules14.Validate(new[] { 1, 0, -1, 2, 3 }, id => 2, null, out reason)
+            && reason == "Cần đủ 5 nguyên liệu (đang có 3/5).", "fusion skips empty slots before checking stock");
+        var slots = new[] { 1, 1, 1, 2, 2 };
+        int stockCalls = 0;
+        Check(OriginalFusionRules14.Validate(slots, id => 2, id => { stockCalls++; return id == 1 ? 3 : 2; }, out reason)
+            && reason == null && stockCalls == 2 && slots[0] == 1, "fusion counts duplicates and preserves slots");
+        Check(!OriginalFusionRules14.Validate(slots, id => 2, id => 2, out reason)
+            && reason == "Không đủ nguyên liệu rảnh. Hãy chọn lại.", "fusion stock must cover duplicate quantity");
+        Check(!OriginalFusionRules14.Validate(slots, id => id, id => 100, out reason)
+            && reason == "Cần 5 nguyên liệu cùng phẩm chất.", "fusion requires matching qualities");
+        Check(!OriginalFusionRules14.Validate(slots, id => 0, id => 100, out reason)
+            && reason == "Nguyên liệu không hợp lệ.", "fusion rejects invalid quality");
+        bool propagated = false;
+        try { OriginalFusionRules14.Validate(slots, null, null, out reason); }
+        catch (NullReferenceException) { propagated = true; }
+        Check(propagated, "fusion preserves delegate exception behavior");
         Console.WriteLine(count + " native-derived checks passed; no Unity/iOS execution");
     }
 }

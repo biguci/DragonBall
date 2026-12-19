@@ -12,7 +12,9 @@
     "PatrolTask15",
     "OriginalCocosTransform",
     "OriginalCombatGeometry",
-    "OriginalTasks12"
+    "OriginalTasks12",
+    "OriginalMail14",
+    "OriginalFusionRules14"
   ],
   "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored"
 }

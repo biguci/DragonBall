@@ -22,7 +22,8 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Slot compilation failed: $LASTEXITCODE" }
     & '.\.local\CombatSlotsChecks.exe'
     if ($LASTEXITCODE -ne 0) { throw "Native-derived slot checks failed: $LASTEXITCODE" }
-    $pure_sources = @('PatrolTask15.cs', 'OriginalCombatGeometry.cs', 'OriginalCocosTransform.cs') |
+    $pure_sources = @('PatrolTask15.cs', 'OriginalCombatGeometry.cs', 'OriginalCocosTransform.cs',
+        'OriginalMail14.cs', 'OriginalMailAttachment14.cs', 'OriginalFusionRules14.cs') |
         ForEach-Object { Join-Path $source_root $_ }
     & $compiler /nologo /target:exe '/out:.local\PureNativeChecks.exe' @pure_sources 'Verification\PureNativeChecks.cs'
     if ($LASTEXITCODE -ne 0) { throw "Pure native-derived compilation failed: $LASTEXITCODE" }

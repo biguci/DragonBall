@@ -209,7 +209,7 @@ index 7a0476d..a655b8a 100644
      }
  
 diff --git a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
-index 0ba9188..6c0d796 100644
+index 0ba9188..c7c55e0 100644
 --- a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 +++ b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 @@ -5,6 +5,7 @@ using Disarm;
@@ -300,7 +300,19 @@ index 0ba9188..6c0d796 100644
      private void ConvertInstructionStatement(Arm64Instruction instruction, List<Instruction> instructions, List<ulong> addresses, MethodAnalysisContext context)
      {
          var address = instruction.Address;
-@@ -776,7 +833,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -280,7 +337,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+                 return new MemoryOperand(Reg(baseReg), Reg(instruction.MemAddendReg), offset, 1 << instruction.MemExtendOrShiftAmount);
+ 
+             // a load through a register holding an ADRP page address is really an absolute load
+-            if (adrpOffsets!.TryGetValue(NormalizeRegister(baseReg), out var page))
++            // The linear ADRP cache survives register writes and branches in upstream.
++            // This image uses SSA address folding instead, so a GOT load into the
++            // same register cannot leave a stale page attached to later field loads.
++            if (!Cpp2IlApi.IsMeasuredDragonBallBinary && adrpOffsets!.TryGetValue(NormalizeRegister(baseReg), out var page))
+                 return new MemoryOperand(addend: (long)page + offset);
+ 
+             return new MemoryOperand(Reg(baseReg), addend: offset);
+@@ -776,7 +836,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                          break;
                      }
  

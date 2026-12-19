@@ -1,0 +1,60 @@
+{
+  "runtime": "Lua 5.5",
+  "scope": "Lua-only fixtures; not MoonSharp, Unity, iOS or gameplay validation",
+  "checks": [
+    {
+      "name": "critical multiplier",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "attack MP",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "name": "kill MP",
+      "actual": 40,
+      "expected": 40,
+      "passed": true
+    },
+    {
+      "name": "runtime hit floor differs from old source",
+      "actual": 60.0,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "hit >= dodge is guaranteed hit",
+      "actual": 101,
+      "expected": 101,
+      "passed": true
+    },
+    {
+      "name": "critical chance",
+      "actual": 50.0,
+      "expected": 50,
+      "passed": true
+    },
+    {
+      "name": "armor absorption",
+      "actual": 50.0,
+      "expected": 50,
+      "passed": true
+    },
+    {
+      "name": "penetration above armor",
+      "actual": 150.0,
+      "expected": 150,
+      "passed": true
+    },
+    {
+      "name": "healing scales with attack",
+      "actual": 90.0,
+      "expected": 90,
+      "passed": true
+    }
+  ]
+}

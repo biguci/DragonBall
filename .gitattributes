@@ -1,0 +1,4 @@
+* text=auto eol=lf
+recovered-lua/** -text -whitespace
+RecoveredUnity/Assets/Resources/** -text -whitespace
+reports/native-recovery/** -text -whitespace

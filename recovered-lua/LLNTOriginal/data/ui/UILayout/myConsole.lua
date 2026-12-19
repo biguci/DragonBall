@@ -1,0 +1,28 @@
+
+
+
+function init()
+	
+end
+
+function onLuaEvent(_ue, _arg0, _arg1, _arg2)
+	
+	if _ue == _G.UE_SHOW then
+		this:show();
+	elseif _ue == _G.UE_HIDE then
+		this:hide();
+	elseif _ue == _G.UE_RECEIVE_BROADCAST then
+		
+	end
+
+end
+
+function onLoadJson(_result, _jsonString)
+
+end
+
+function onClick(_sender)
+	local name = _sendergetName();
+
+end
+

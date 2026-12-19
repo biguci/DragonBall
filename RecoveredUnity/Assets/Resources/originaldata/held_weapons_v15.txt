@@ -1,0 +1,1 @@
+{"items":[{"hero":10058,"buff":158201,"eff":824,"bone":"weapon","x":0.0,"y":0.0,"rot":0.0},{"hero":110058,"buff":158201,"eff":824,"bone":"weapon","x":0.0,"y":0.0,"rot":0.0},{"hero":210058,"buff":158201,"eff":824,"bone":"weapon","x":0.0,"y":0.0,"rot":0.0}]}

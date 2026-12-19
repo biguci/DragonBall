@@ -1,0 +1,230 @@
+[
+  {
+    "global_va": "0x1dd50f0",
+    "metadata_usage_va": "0x1e35a90",
+    "string_literal_index": 7761,
+    "literal": "battle_getAttackCritRatio_C2L"
+  },
+  {
+    "global_va": "0x1dd50f8",
+    "metadata_usage_va": "0x1e35a98",
+    "string_literal_index": 7762,
+    "literal": "battle_getAttackMpValue_C2L"
+  },
+  {
+    "global_va": "0x1dd50c8",
+    "metadata_usage_va": "0x1e36738",
+    "string_literal_index": 8166,
+    "literal": "cast"
+  },
+  {
+    "global_va": "0x1dd50e0",
+    "metadata_usage_va": "0x1e3e750",
+    "string_literal_index": 12265,
+    "literal": "tolua"
+  },
+  {
+    "global_va": "0x1dd50d8",
+    "metadata_usage_va": "0x1e2d200",
+    "string_literal_index": 3385,
+    "literal": "HERO_FLAG_SKILL_NO_DAMAGE"
+  },
+  {
+    "global_va": "0x1dd50e8",
+    "metadata_usage_va": "0x1e2d208",
+    "string_literal_index": 3386,
+    "literal": "HERO_FLAG_SKILL_NO_MOVE"
+  },
+  {
+    "global_va": "0x1dd50d0",
+    "metadata_usage_va": "0x1e2aeb0",
+    "string_literal_index": 2253,
+    "literal": "CHero"
+  },
+  {
+    "global_va": "0x1dc45b0",
+    "metadata_usage_va": "0x1e38f60",
+    "string_literal_index": 9451,
+    "literal": "hit"
+  },
+  {
+    "global_va": "0x1dd5150",
+    "metadata_usage_va": "0x1e378c0",
+    "string_literal_index": 8727,
+    "literal": "dodgeRate"
+  },
+  {
+    "global_va": "0x1dd5140",
+    "metadata_usage_va": "0x1e36f98",
+    "string_literal_index": 8434,
+    "literal": "critRate"
+  },
+  {
+    "global_va": "0x1dc4598",
+    "metadata_usage_va": "0x1e3e418",
+    "string_literal_index": 12162,
+    "literal": "tenacity"
+  },
+  {
+    "global_va": "0x1dd5170",
+    "metadata_usage_va": "0x1e38680",
+    "string_literal_index": 9167,
+    "literal": "getAttackFightData"
+  },
+  {
+    "global_va": "0x1dd5138",
+    "metadata_usage_va": "0x1e38668",
+    "string_literal_index": 9164,
+    "literal": "getAimFightData"
+  },
+  {
+    "global_va": "0x1dd5168",
+    "metadata_usage_va": "0x1e38660",
+    "string_literal_index": 9163,
+    "literal": "getAimArmorBySkillType"
+  },
+  {
+    "global_va": "0x1dd5158",
+    "metadata_usage_va": "0x1e38688",
+    "string_literal_index": 9168,
+    "literal": "getAttackIgnoreBySkillType"
+  },
+  {
+    "global_va": "0x1dd5160",
+    "metadata_usage_va": "0x1e38678",
+    "string_literal_index": 9166,
+    "literal": "getAttackBySkillType"
+  },
+  {
+    "global_va": "0x1dd5148",
+    "metadata_usage_va": "0x1e35a88",
+    "string_literal_index": 7760,
+    "literal": "battle_formula_pk_C2L"
+  },
+  {
+    "global_va": "0x1dd5268",
+    "metadata_usage_va": "0x1e392c0",
+    "string_literal_index": 9559,
+    "literal": "id"
+  },
+  {
+    "global_va": "0x1dd5208",
+    "metadata_usage_va": "0x1e39650",
+    "string_literal_index": 9673,
+    "literal": "isStop"
+  },
+  {
+    "global_va": "0x1dd5238",
+    "metadata_usage_va": "0x1e39600",
+    "string_literal_index": 9663,
+    "literal": "isHideEffect"
+  },
+  {
+    "global_va": "0x1dd5250",
+    "metadata_usage_va": "0x1e395c8",
+    "string_literal_index": 9656,
+    "literal": "isAim"
+  },
+  {
+    "global_va": "0x1dd5260",
+    "metadata_usage_va": "0x1e395f0",
+    "string_literal_index": 9661,
+    "literal": "isGroupA"
+  },
+  {
+    "global_va": "0x1dd5210",
+    "metadata_usage_va": "0x1e395f8",
+    "string_literal_index": 9662,
+    "literal": "isGroupB"
+  },
+  {
+    "global_va": "0x1dd5290",
+    "metadata_usage_va": "0x1e3f398",
+    "string_literal_index": 12658,
+    "literal": "useMp"
+  },
+  {
+    "global_va": "0x1dd5298",
+    "metadata_usage_va": "0x1e3d3a0",
+    "string_literal_index": 11635,
+    "literal": "setHeroFlag"
+  },
+  {
+    "global_va": "0x1dd5220",
+    "metadata_usage_va": "0x1e3d398",
+    "string_literal_index": 11634,
+    "literal": "setEffectVisible"
+  },
+  {
+    "global_va": "0x1dd5200",
+    "metadata_usage_va": "0x1e3c918",
+    "string_literal_index": 11298,
+    "literal": "removeEffectByGroupId"
+  },
+  {
+    "global_va": "0x1dd5230",
+    "metadata_usage_va": "0x1e3ca28",
+    "string_literal_index": 11332,
+    "literal": "restartCD"
+  },
+  {
+    "global_va": "0x1dd5258",
+    "metadata_usage_va": "0x1e38670",
+    "string_literal_index": 9165,
+    "literal": "getAimTarget"
+  },
+  {
+    "global_va": "0x1dd5218",
+    "metadata_usage_va": "0x1e3d390",
+    "string_literal_index": 11633,
+    "literal": "setAimActor"
+  },
+  {
+    "global_va": "0x1dd5288",
+    "metadata_usage_va": "0x1e386e8",
+    "string_literal_index": 9180,
+    "literal": "getServantPerson"
+  },
+  {
+    "global_va": "0x1dd5240",
+    "metadata_usage_va": "0x1e386f0",
+    "string_literal_index": 9181,
+    "literal": "getSkillTemplate"
+  },
+  {
+    "global_va": "0x1dd5280",
+    "metadata_usage_va": "0x1e39658",
+    "string_literal_index": 9674,
+    "literal": "isStopped"
+  },
+  {
+    "global_va": "0x1dd5228",
+    "metadata_usage_va": "0x1e39648",
+    "string_literal_index": 9672,
+    "literal": "isShooting"
+  },
+  {
+    "global_va": "0x1dd5278",
+    "metadata_usage_va": "0x1e386b0",
+    "string_literal_index": 9173,
+    "literal": "getEffectGroupId"
+  },
+  {
+    "global_va": "0x1dd5270",
+    "metadata_usage_va": "0x1e35aa0",
+    "string_literal_index": 7763,
+    "literal": "battle_useSkillBegin_C2L"
+  },
+  {
+    "global_va": "0x1dd5248",
+    "metadata_usage_va": "0x1e35ab0",
+    "string_literal_index": 7765,
+    "literal": "battle_useSkillShooting_C2L"
+  },
+  {
+    "global_va": "0x1dd52a0",
+    "metadata_usage_va": "0x1e35aa8",
+    "string_literal_index": 7764,
+    "literal": "battle_useSkillEnd_C2L"
+  }
+]

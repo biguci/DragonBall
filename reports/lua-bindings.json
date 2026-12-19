@@ -1,0 +1,436 @@
+[
+  {
+    "lua_wrapper": "MyTimer",
+    "requested_class": "CMyTimer",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 50
+  },
+  {
+    "lua_wrapper": "SuperTools",
+    "requested_class": "CSuperTools",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 58
+  },
+  {
+    "lua_wrapper": "SuperActionManager",
+    "requested_class": "CSuperActionManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 66
+  },
+  {
+    "lua_wrapper": "ThirdPlatformManager",
+    "requested_class": "CThirdPlatformManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 74
+  },
+  {
+    "lua_wrapper": "UIManager",
+    "requested_class": "CUIManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 82
+  },
+  {
+    "lua_wrapper": "ProtocolManager",
+    "requested_class": "CProtocolManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 90
+  },
+  {
+    "lua_wrapper": "MsgBox",
+    "requested_class": "CMsgBox",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 98
+  },
+  {
+    "lua_wrapper": "GameMachine",
+    "requested_class": "CGameMachine",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 107
+  },
+  {
+    "lua_wrapper": "ScriptManager",
+    "requested_class": "CScriptManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 116
+  },
+  {
+    "lua_wrapper": "SkillTable",
+    "requested_class": "CSkillTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 125
+  },
+  {
+    "lua_wrapper": "UnionHaloTable",
+    "requested_class": "CUnionHaloTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 134
+  },
+  {
+    "lua_wrapper": "HeroManager",
+    "requested_class": "CHeroManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 143
+  },
+  {
+    "lua_wrapper": "PacketManager",
+    "requested_class": "CPacketManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 152
+  },
+  {
+    "lua_wrapper": "BagManager",
+    "requested_class": "CBagManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 161
+  },
+  {
+    "lua_wrapper": "AudioManager",
+    "requested_class": "CAudioManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 170
+  },
+  {
+    "lua_wrapper": "GameStateManager",
+    "requested_class": "CGameStateManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 179
+  },
+  {
+    "lua_wrapper": "ConfigManager",
+    "requested_class": "CConfigManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 188
+  },
+  {
+    "lua_wrapper": "TextManager",
+    "requested_class": "CTextManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 197
+  },
+  {
+    "lua_wrapper": "GuideSystemManager",
+    "requested_class": "CGuideSystemManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 206
+  },
+  {
+    "lua_wrapper": "GuideManager",
+    "requested_class": "CGuideManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 215
+  },
+  {
+    "lua_wrapper": "GuideSManager",
+    "requested_class": "CGuideSManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 224
+  },
+  {
+    "lua_wrapper": "FriendManager",
+    "requested_class": "CFriendManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 233
+  },
+  {
+    "lua_wrapper": "WorldTeamManager",
+    "requested_class": "CWorldTeamManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 241
+  },
+  {
+    "lua_wrapper": "VipTable",
+    "requested_class": "CVipTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 250
+  },
+  {
+    "lua_wrapper": "GuanKaSceneTable",
+    "requested_class": "CGuanKaSceneTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 259
+  },
+  {
+    "lua_wrapper": "GuanKaChapterTable",
+    "requested_class": "CGuanKaChapterTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 268
+  },
+  {
+    "lua_wrapper": "GuanKaLevelTable",
+    "requested_class": "CGuanKaLevelTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 277
+  },
+  {
+    "lua_wrapper": "ResourcesPath",
+    "requested_class": "CResourcesPath",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 286
+  },
+  {
+    "lua_wrapper": "UserManager",
+    "requested_class": "CUserManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 295
+  },
+  {
+    "lua_wrapper": "HeroTable",
+    "requested_class": "CHeroTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 304
+  },
+  {
+    "lua_wrapper": "MonsterTable",
+    "requested_class": "CMonsterTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 313
+  },
+  {
+    "lua_wrapper": "EquipTable",
+    "requested_class": "CEquipTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 322
+  },
+  {
+    "lua_wrapper": "ItemTable",
+    "requested_class": "CItemTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 331
+  },
+  {
+    "lua_wrapper": "TeamManager",
+    "requested_class": "CTeamManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 340
+  },
+  {
+    "lua_wrapper": "TaskTable",
+    "requested_class": "CTaskTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 349
+  },
+  {
+    "lua_wrapper": "PlotTaskTable",
+    "requested_class": "CPlotTaskTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 358
+  },
+  {
+    "lua_wrapper": "ShopManager",
+    "requested_class": "CShopManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 367
+  },
+  {
+    "lua_wrapper": "StarUpCostTable",
+    "requested_class": "CStarUpCostTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 376
+  },
+  {
+    "lua_wrapper": "ChatManager",
+    "requested_class": "CChatManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 384
+  },
+  {
+    "lua_wrapper": "EquipSuitTable",
+    "requested_class": "CEquipSuitTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 393
+  },
+  {
+    "lua_wrapper": "RuneExpTable",
+    "requested_class": "CRuneExpTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 402
+  },
+  {
+    "lua_wrapper": "ExpTable",
+    "requested_class": "CExpTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 411
+  },
+  {
+    "lua_wrapper": "BufferTable",
+    "requested_class": "CBufferTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 420
+  },
+  {
+    "lua_wrapper": "RebirthTable",
+    "requested_class": "CRebirthTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 429
+  },
+  {
+    "lua_wrapper": "StrengthenCostTable",
+    "requested_class": "CStrengthenCostTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 438
+  },
+  {
+    "lua_wrapper": "PartnerTable",
+    "requested_class": "CPartnerTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 447
+  },
+  {
+    "lua_wrapper": "GuideUiTable",
+    "requested_class": "CGuideUiTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 456
+  },
+  {
+    "lua_wrapper": "GuideUiSTable",
+    "requested_class": "CGuideUiSTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 465
+  },
+  {
+    "lua_wrapper": "FightProfileTable",
+    "requested_class": "CFightProfileTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 474
+  },
+  {
+    "lua_wrapper": "NewGuideDialogTable",
+    "requested_class": "CNewGuideDialogTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 483
+  },
+  {
+    "lua_wrapper": "ConfigData",
+    "requested_class": "CConfigData",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 492
+  },
+  {
+    "lua_wrapper": "HollowTable",
+    "requested_class": "CHollowTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 501
+  },
+  {
+    "lua_wrapper": "XiulianTable",
+    "requested_class": "CXiulianTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 509
+  },
+  {
+    "lua_wrapper": "TrainAdditionTable",
+    "requested_class": "CTrainAdditionTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 517
+  },
+  {
+    "lua_wrapper": "HeroPalaceTable",
+    "requested_class": "CHeroPalaceTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 525
+  },
+  {
+    "lua_wrapper": "ServantTable",
+    "requested_class": "CServantTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 532
+  },
+  {
+    "lua_wrapper": "ServantLevelUpTable",
+    "requested_class": "CServantLevelUpTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 541
+  },
+  {
+    "lua_wrapper": "CharacterTable",
+    "requested_class": "CCharacterTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 548
+  },
+  {
+    "lua_wrapper": "CrystalLvTable",
+    "requested_class": "CCrystalLvTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 556
+  },
+  {
+    "lua_wrapper": "HatchTable",
+    "requested_class": "CHatchTable",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 564
+  },
+  {
+    "lua_wrapper": "HatchTable",
+    "requested_class": "CUIActionManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 620
+  },
+  {
+    "lua_wrapper": "HatchTable",
+    "requested_class": "CUIActionManager",
+    "managed_type_present": false,
+    "path": "assets/LLNTOriginal/data/LuaScript/g.lua",
+    "line": 628
+  }
+]

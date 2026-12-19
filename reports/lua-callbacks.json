@@ -1,0 +1,164 @@
+[
+  {
+    "function": "battle_onGoodsCompleteAction0_C2L",
+    "parameters": "target",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_Scene_Goods.lua",
+    "line": 621
+  },
+  {
+    "function": "battle_onGoodsCompleteAction1_C2L",
+    "parameters": "target",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_Scene_Goods.lua",
+    "line": 624
+  },
+  {
+    "function": "battle_onGoodsCompleteAction2_C2L",
+    "parameters": "target",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_Scene_Goods.lua",
+    "line": 644
+  },
+  {
+    "function": "battle_isBattleOver_C2L",
+    "parameters": "script",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_scene.lua",
+    "line": 5
+  },
+  {
+    "function": "battle_targetDeath_C2L",
+    "parameters": "target",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_scene.lua",
+    "line": 181
+  },
+  {
+    "function": "battle_update_C2L",
+    "parameters": " delta ",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_scene.lua",
+    "line": 208
+  },
+  {
+    "function": "battle_battleStart_C2L",
+    "parameters": "script",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_scene.lua",
+    "line": 214
+  },
+  {
+    "function": "battle_getAttackMpValue_C2L",
+    "parameters": "",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 4
+  },
+  {
+    "function": "battle_getAttackCritRatio_C2L",
+    "parameters": "",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 9
+  },
+  {
+    "function": "battle_formula_grow_attribute_C2L",
+    "parameters": "heroPro, fightData, fType, partnerPer, rebirthPer",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 14
+  },
+  {
+    "function": "battle_formula_pk_C2L",
+    "parameters": "pkMsg, fType",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 58
+  },
+  {
+    "function": "battle_attackFrameSpeed_C2L",
+    "parameters": "atkDuration, cdTime, atkSpeed",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 154
+  },
+  {
+    "function": "battle_formula_fightPower_C2L",
+    "parameters": "fightData, gsFix",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 166
+  },
+  {
+    "function": "formula_worldmatch_fightPower_C2L",
+    "parameters": "fightData, gsFix,isAddMod",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 189
+  },
+  {
+    "function": "battle_useSkillBegin_C2L",
+    "parameters": "attActor, skillTask",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 218
+  },
+  {
+    "function": "battle_useSkillShooting_C2L",
+    "parameters": "attActor, skillTask",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 223
+  },
+  {
+    "function": "battle_useSkillEnd_C2L",
+    "parameters": "attActor, skillTask",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 245
+  },
+  {
+    "function": "useInitiativeSkillEnd_C2L",
+    "parameters": "attActor",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 297
+  },
+  {
+    "function": "battle_damageTask_execute_C2L",
+    "parameters": "damageTask, attActor, aimActor",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 456
+  },
+  {
+    "function": "battle_taskIsCanStop_C2L",
+    "parameters": "currTask, newTask",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 597
+  },
+  {
+    "function": "battle_updateHero_C2L",
+    "parameters": "hero, delta",
+    "path": "assets/LLNTOriginal/data/LuaScript/BattleScript/battle_skill.lua",
+    "line": 653
+  },
+  {
+    "function": "battle_addUIHero_C2L",
+    "parameters": "index, actorId, isBackUp, headPhotoId, heroId",
+    "path": "assets/LLNTOriginal/data/ui/UILayout/zhandoujiemian.lua",
+    "line": 893
+  },
+  {
+    "function": "battle_updateUIKillNumStatus_C2L",
+    "parameters": "",
+    "path": "assets/LLNTOriginal/data/ui/UILayout/zhandoujiemian.lua",
+    "line": 1205
+  },
+  {
+    "function": "battle_updateUIItem_C2L",
+    "parameters": "num",
+    "path": "assets/LLNTOriginal/data/ui/UILayout/zhandoujiemian.lua",
+    "line": 1269
+  },
+  {
+    "function": "battle_updateUITime_C2L",
+    "parameters": "delta, minute, second",
+    "path": "assets/LLNTOriginal/data/ui/UILayout/zhandoujiemian.lua",
+    "line": 1276
+  },
+  {
+    "function": "zjmts_rewards_C2L",
+    "parameters": "...",
+    "path": "assets/LLNTOriginal/data/ui/UILayout/zhujiemian_tansuo.lua",
+    "line": 643
+  },
+  {
+    "function": "zjmts_rewards2_C2L",
+    "parameters": "...",
+    "path": "assets/LLNTOriginal/data/ui/UILayout/zhujiemian_tansuo.lua",
+    "line": 651
+  }
+]

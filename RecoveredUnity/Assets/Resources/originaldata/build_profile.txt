@@ -1,0 +1,1 @@
+{"testAccount":false,"testVip":0,"unlockElite":false,"startGold":1000000000,"startDiamond":10000,"startHero":10953}

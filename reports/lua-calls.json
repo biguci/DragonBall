@@ -1,0 +1,2442 @@
+[
+  {
+    "receiver": "TextManager",
+    "method": "getText",
+    "occurrences": 2013
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent",
+    "occurrences": 473
+  },
+  {
+    "receiver": "UIManager",
+    "method": "getUIViewByName",
+    "occurrences": 378
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent3s",
+    "occurrences": 344
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1s",
+    "occurrences": 256
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getItemById",
+    "occurrences": 184
+  },
+  {
+    "receiver": "TextManager",
+    "method": "getText2",
+    "occurrences": 149
+  },
+  {
+    "receiver": "getLayout",
+    "method": "findChildByName",
+    "occurrences": 140
+  },
+  {
+    "receiver": "HeroTable",
+    "method": "getItemById",
+    "occurrences": 136
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1f",
+    "occurrences": 133
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "splitString",
+    "occurrences": 126
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "showDamper_Net",
+    "occurrences": 124
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroFromCallMap",
+    "occurrences": 122
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "hasTag",
+    "occurrences": 112
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getLevel",
+    "occurrences": 110
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "batchSetColor",
+    "occurrences": 101
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "playUiEffectNode",
+    "occurrences": 100
+  },
+  {
+    "receiver": "MyTimer",
+    "method": "unregisterAgent",
+    "occurrences": 99
+  },
+  {
+    "receiver": "MyTimer",
+    "method": "registerAgent",
+    "occurrences": 94
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent2s",
+    "occurrences": 78
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeWidgetEffect",
+    "occurrences": 75
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getItemByBagId",
+    "occurrences": 73
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeAllSpine",
+    "occurrences": 73
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "getNumByWidgetName",
+    "occurrences": 73
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent2f",
+    "occurrences": 68
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getHeroIdByIndex",
+    "occurrences": 63
+  },
+  {
+    "receiver": "BagManager",
+    "method": "calculateAllItem",
+    "occurrences": 63
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "rem",
+    "occurrences": 60
+  },
+  {
+    "receiver": "MsgBox",
+    "method": "addConfirmAgain2",
+    "occurrences": 59
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeAllCountDown",
+    "occurrences": 57
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "displaySpine",
+    "occurrences": 57
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addHero",
+    "occurrences": 55
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getItemByTypeSize",
+    "occurrences": 55
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "buildArrangeLayout",
+    "occurrences": 53
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getItemByIndex",
+    "occurrences": 52
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getMemberNum",
+    "occurrences": 49
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getRmb",
+    "occurrences": 45
+  },
+  {
+    "receiver": "SkillTable",
+    "method": "getItemById",
+    "occurrences": 40
+  },
+  {
+    "receiver": "ConfigManager",
+    "method": "getWindowSize",
+    "occurrences": 37
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "createCountDown",
+    "occurrences": 37
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "addControlHero",
+    "occurrences": 35
+  },
+  {
+    "receiver": "UIManager",
+    "method": "addFightHideUI",
+    "occurrences": 35
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addEnemy",
+    "occurrences": 32
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getMoney",
+    "occurrences": 32
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeUIEffect",
+    "occurrences": 32
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getCurBattleData",
+    "occurrences": 31
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "createColor4B",
+    "occurrences": 31
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "setCurLevelId",
+    "occurrences": 30
+  },
+  {
+    "receiver": "ServantTable",
+    "method": "getItemById",
+    "occurrences": 26
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getItemById",
+    "occurrences": 26
+  },
+  {
+    "receiver": "CrystalLvTable",
+    "method": "getCrystalLvDataByIdAndLv",
+    "occurrences": 26
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getVipLv",
+    "occurrences": 26
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getPositionXmin",
+    "occurrences": 22
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "isExistInTeam",
+    "occurrences": 22
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "isExistInFriends",
+    "occurrences": 22
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isTimeOver_L2C",
+    "occurrences": 20
+  },
+  {
+    "receiver": "CharacterTable",
+    "method": "getCharacterDataByTypeAndLv",
+    "occurrences": 20
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "assert_L2C",
+    "occurrences": 19
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "setValue",
+    "occurrences": 19
+  },
+  {
+    "receiver": "BufferTable",
+    "method": "getItemById",
+    "occurrences": 19
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getNormalRaidListSize",
+    "occurrences": 18
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeCountDown",
+    "occurrences": 18
+  },
+  {
+    "receiver": "ExpTable",
+    "method": "getExpDataByLv",
+    "occurrences": 18
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroBattleServantDataSize",
+    "occurrences": 17
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getBasicFightData",
+    "occurrences": 17
+  },
+  {
+    "receiver": "SkillTable",
+    "method": "searchHeroSkills",
+    "occurrences": 17
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeSpine",
+    "occurrences": 17
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "setDelayTimeForBtn",
+    "occurrences": 17
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1s2f",
+    "occurrences": 17
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getRand",
+    "occurrences": 16
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroBattleSerDataByIndex",
+    "occurrences": 16
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "createControlServantHero",
+    "occurrences": 16
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "createHeroBattleServantData",
+    "occurrences": 16
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1s1f",
+    "occurrences": 16
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getMyEnemydataSize",
+    "occurrences": 15
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getMyEnemydata",
+    "occurrences": 15
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setUpdateRoleFight",
+    "occurrences": 15
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1f2s",
+    "occurrences": 15
+  },
+  {
+    "receiver": "getRendererNormal",
+    "method": "getSrcFileName",
+    "occurrences": 15
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setCallMapType",
+    "occurrences": 15
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getHeroPropFromCallMap",
+    "occurrences": 15
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getBagSize",
+    "occurrences": 14
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "playEffect",
+    "occurrences": 14
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "createControlSpecialHero",
+    "occurrences": 13
+  },
+  {
+    "receiver": "MonsterTable",
+    "method": "getItemById",
+    "occurrences": 13
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "createGradientTips",
+    "occurrences": 13
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setCurSelectHero",
+    "occurrences": 13
+  },
+  {
+    "receiver": "RebirthTable",
+    "method": "getItemByLv",
+    "occurrences": 13
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getMyEmBattleData",
+    "occurrences": 12
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "switchPauseFight",
+    "occurrences": 12
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroToCallSize",
+    "occurrences": 12
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "splitStringSize",
+    "occurrences": 12
+  },
+  {
+    "receiver": "StarUpCostTable",
+    "method": "getItemById",
+    "occurrences": 12
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getSecondRaidListSize",
+    "occurrences": 11
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addHeroBattleData",
+    "occurrences": 11
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "debug",
+    "occurrences": 11
+  },
+  {
+    "receiver": "StrengthenCostTable",
+    "method": "getStrengthenCostData",
+    "occurrences": 11
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "setLevelStatus",
+    "occurrences": 11
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "getRandom",
+    "occurrences": 11
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "isFinishAllGuide",
+    "occurrences": 11
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getUuid",
+    "occurrences": 11
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent4s",
+    "occurrences": 11
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getServantByIndex",
+    "occurrences": 10
+  },
+  {
+    "receiver": "ConfigManager",
+    "method": "getResType",
+    "occurrences": 10
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "setCurNormalRaidId",
+    "occurrences": 10
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "isPauseFight",
+    "occurrences": 10
+  },
+  {
+    "receiver": "RuneExpTable",
+    "method": "getRuneData",
+    "occurrences": 10
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "updatePartnerOfHero",
+    "occurrences": 10
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getNickName",
+    "occurrences": 10
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getItem",
+    "occurrences": 10
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getDisplayHero",
+    "occurrences": 10
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "updateCurTeamTypeAndIndex",
+    "occurrences": 10
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getWorldTeamIndex",
+    "occurrences": 10
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroPropFromCallMap",
+    "occurrences": 10
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getServantSize",
+    "occurrences": 9
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getDeadHeroCount",
+    "occurrences": 9
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getHp",
+    "occurrences": 9
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "updateCallHeroMap",
+    "occurrences": 9
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "debug",
+    "occurrences": 9
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "addBuff_L2C",
+    "occurrences": 8
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getIsBreakFight",
+    "occurrences": 8
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "playBackgroundSound",
+    "occurrences": 8
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHero",
+    "occurrences": 8
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "getValue",
+    "occurrences": 8
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getPlayerIcon",
+    "occurrences": 8
+  },
+  {
+    "receiver": "GuanKaChapterTable",
+    "method": "getItemById",
+    "occurrences": 8
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeEffectNode",
+    "occurrences": 8
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addEnemyBattleData",
+    "occurrences": 7
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "createEnemyBattleServantData",
+    "occurrences": 7
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getIsWin",
+    "occurrences": 7
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "setCurSecondRaidId",
+    "occurrences": 7
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "isBelongStringSet",
+    "occurrences": 7
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroPropertyByIndex",
+    "occurrences": 7
+  },
+  {
+    "receiver": "VipTable",
+    "method": "getItemById",
+    "occurrences": 7
+  },
+  {
+    "receiver": "GameStateManager",
+    "method": "exitGame",
+    "occurrences": 7
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getConversationByConversationId",
+    "occurrences": 7
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getPlayerKuang",
+    "occurrences": 7
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getPartnerSize",
+    "occurrences": 7
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getPartnerHeroId",
+    "occurrences": 7
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "isScript",
+    "occurrences": 7
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getLevelStatus",
+    "occurrences": 6
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addDropItemId",
+    "occurrences": 6
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "createControlHero",
+    "occurrences": 6
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getSkillId",
+    "occurrences": 6
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getHeroByBaseId",
+    "occurrences": 6
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getIsNewPlayer",
+    "occurrences": 6
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "setNodeGray",
+    "occurrences": 6
+  },
+  {
+    "receiver": "BagManager",
+    "method": "calculateHeroEquip",
+    "occurrences": 6
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroPropertySize",
+    "occurrences": 6
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getOneRune",
+    "occurrences": 6
+  },
+  {
+    "receiver": "ConfigManager",
+    "method": "getLastWishingHeroTId",
+    "occurrences": 6
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getHpMax",
+    "occurrences": 6
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getHeroToCallSize",
+    "occurrences": 6
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "updateXiulian",
+    "occurrences": 6
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "setDribble",
+    "occurrences": 6
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getFriendInfoSize",
+    "occurrences": 6
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getPeaceMedal",
+    "occurrences": 6
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "removeAllEffNode",
+    "occurrences": 6
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getTeamCapacity",
+    "occurrences": 6
+  },
+  {
+    "receiver": "BagManager",
+    "method": "resetRonglu",
+    "occurrences": 6
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getCurBattleCount",
+    "occurrences": 5
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getKillAimNum",
+    "occurrences": 5
+  },
+  {
+    "receiver": "GameStateManager",
+    "method": "NextState",
+    "occurrences": 5
+  },
+  {
+    "receiver": "getFightData",
+    "method": "getFightDataFinally",
+    "occurrences": 5
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getOtherEnemyDataSize",
+    "occurrences": 5
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getOtherEnemyData",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getAttributeByLv",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ConfigManager",
+    "method": "geIphoneX",
+    "occurrences": 5
+  },
+  {
+    "receiver": "PlotTaskTable",
+    "method": "getItemById",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "callReLogin",
+    "occurrences": 5
+  },
+  {
+    "receiver": "MsgBox",
+    "method": "showSimpleMsg",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getServerById",
+    "occurrences": 5
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1f3s",
+    "occurrences": 5
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "switchLocation",
+    "occurrences": 5
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getFriendIdByIndex",
+    "occurrences": 5
+  },
+  {
+    "receiver": "PartnerTable",
+    "method": "getItemByName",
+    "occurrences": 5
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "joinTeam",
+    "occurrences": 5
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent3f",
+    "occurrences": 5
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getFriendApplyNum",
+    "occurrences": 5
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getFriendInfoByIndex",
+    "occurrences": 5
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getFriendInfoByUuid",
+    "occurrences": 5
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getManorIntegral",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getServerCount",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getServerByIndex",
+    "occurrences": 5
+  },
+  {
+    "receiver": "HatchTable",
+    "method": "getItemById",
+    "occurrences": 5
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getRiskPower",
+    "occurrences": 5
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getBladePoint",
+    "occurrences": 5
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getUnionRmb",
+    "occurrences": 5
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getHeroDamgeById",
+    "occurrences": 5
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setAutoFight",
+    "occurrences": 5
+  },
+  {
+    "receiver": "HeroPalaceTable",
+    "method": "getItemById",
+    "occurrences": 5
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getTargetByUniqueId_L2C",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getUpdateRoleFight",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getNextAttServantInfo",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getAllKillAimCount",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getKillAimId",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getKillAimExpectCount",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getKillAimExpectId",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getKillAimExpectNum",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "closeGuide",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GuideSManager",
+    "method": "closeGuide",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "allHero",
+    "occurrences": 4
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent2s1f",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getPartnerPropByHeroId",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getTeamXiulian",
+    "occurrences": 4
+  },
+  {
+    "receiver": "XiulianTable",
+    "method": "getItem",
+    "occurrences": 4
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent4f",
+    "occurrences": 4
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "selectServer",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getCurLevelId",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setHatchParentLv",
+    "occurrences": 4
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getExp",
+    "occurrences": 4
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getFirstRecharget",
+    "occurrences": 4
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getArenaPoint",
+    "occurrences": 4
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getTansuoScore",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "quitTeam",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "clearHeroFightEffect",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "removeFriend",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "addFriend",
+    "occurrences": 4
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setPartnerStatus2",
+    "occurrences": 4
+  },
+  {
+    "receiver": "StrengthenCostTable",
+    "method": "getItemByAddExp",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getDeadEnemyCount",
+    "occurrences": 4
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "resetRonglu",
+    "occurrences": 4
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setTimeScale",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getEnemyDamage",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldMacthEnemyDamageByCount",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldMacthHeroDamageByCount",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isTowerDead_L2C",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "setEnemyServantCDTime_L2C",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getBackupCDTime_L2C",
+    "occurrences": 3
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "filterEnemy",
+    "occurrences": 3
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getEmBattleDataNum",
+    "occurrences": 3
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getEnemyCount",
+    "occurrences": 3
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getBossCount",
+    "occurrences": 3
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getBossId",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getOtherEmBattleDataSize",
+    "occurrences": 3
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getPointFightDeadNum",
+    "occurrences": 3
+  },
+  {
+    "receiver": "BagManager",
+    "method": "calculateDuanzao",
+    "occurrences": 3
+  },
+  {
+    "receiver": "TaskTable",
+    "method": "getItemById",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "getUnionId",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "sendGameStatus",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GuideSystemManager",
+    "method": "addFightGuideEnemy",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ConfigManager",
+    "method": "setLastWishingHeroTId",
+    "occurrences": 3
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "restoreTeam",
+    "occurrences": 3
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getVipExp",
+    "occurrences": 3
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent4s1f",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getRoleSimpleInfoCount",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getLCbyChapterId",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getBLbyChapterId",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isBattleOver_L2C",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "setLevelGradeAdd",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ChatManager",
+    "method": "getChatInfoSize",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GuideSystemManager",
+    "method": "clickCloneButton",
+    "occurrences": 3
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "setPlayBgMusic",
+    "occurrences": 3
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "setPlayEffect",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldHeroDamageByShareIdAndTeamIndex",
+    "occurrences": 3
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldEmenyDamageByShareIdAndTeamIndex",
+    "occurrences": 3
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "isExistInFriends",
+    "occurrences": 3
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "isExistInWorldTeam",
+    "occurrences": 3
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setPartnerStatus",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "setBackupCDTime_L2C",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "setServantCDTime_L2C",
+    "occurrences": 3
+  },
+  {
+    "receiver": "MsgBox",
+    "method": "showSimpleMsg2",
+    "occurrences": 3
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getMagic_L2C",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getABTargetsByCircle_L2C",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setPlayingServantSkill",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getPlayingServantSkill",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getServantCDTime_L2C",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "addServantSkill",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getTargetsByCircle_L2C",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "clearDieAim",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "setEnemyIsAim",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getOtherEmBattleData",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "setIsWorldBoss",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getTowerId",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "saveTowerHp",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getEnemyIdByIndex",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setCurBattleCount",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getPointFightAimId",
+    "occurrences": 2
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "itoa",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ConfigManager",
+    "method": "getUnionId",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ServantLevelUpTable",
+    "method": "getItemById",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getLastSavePswStatus",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "setLastSavePswStatus",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ConfigData",
+    "method": "getGameConfig",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "isAutoEntryGame",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuideUiTable",
+    "method": "getItemById",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "nextDialog",
+    "occurrences": 2
+  },
+  {
+    "receiver": "NewGuideDialogTable",
+    "method": "getItemById",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "callTarget",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuideSManager",
+    "method": "callTarget",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuideUiSTable",
+    "method": "getItemById",
+    "occurrences": 2
+  },
+  {
+    "receiver": "BagManager",
+    "method": "isExistBox",
+    "occurrences": 2
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getEquipHeroSize",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getCurSelectHero",
+    "occurrences": 2
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "replaceString",
+    "occurrences": 2
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getHaloLv",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getFriendsSize",
+    "occurrences": 2
+  },
+  {
+    "receiver": "XiulianTable",
+    "method": "getXiulianAttrSize",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TrainAdditionTable",
+    "method": "getItemByLv",
+    "occurrences": 2
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getHasSendPowerTimes",
+    "occurrences": 2
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getHasSendPieceTimes",
+    "occurrences": 2
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getHasZanTimes",
+    "occurrences": 2
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "deleteConversationByConversationId",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getSize",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getItemByIndex",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HollowTable",
+    "method": "getItemById",
+    "occurrences": 2
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getManorPower",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getRoleSimpleInfoByIndex",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getLastLoginSev",
+    "occurrences": 2
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "stopBackgroundSound",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuankaLevelTable",
+    "method": "getLevelState",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuideSManager",
+    "method": "trigger",
+    "occurrences": 2
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "isBelongIntSet",
+    "occurrences": 2
+  },
+  {
+    "receiver": "UIManager",
+    "method": "hideAllUI",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "setIsBreakFight",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setGameOver",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ChatManager",
+    "method": "setChatOpen",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ChatManager",
+    "method": "chatInsertColorCode",
+    "occurrences": 2
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getVipSetting",
+    "occurrences": 2
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1f1s",
+    "occurrences": 2
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "playRotateAct",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "isExistShangZheng",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setHeroSeating",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "clearFriends",
+    "occurrences": 2
+  },
+  {
+    "receiver": "BagManager",
+    "method": "getBagItemByIndex",
+    "occurrences": 2
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "getIsPlayBgMusic",
+    "occurrences": 2
+  },
+  {
+    "receiver": "AudioManager",
+    "method": "getIsPlayEffect",
+    "occurrences": 2
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getWorldTeamHeroId",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getPartnerBuff",
+    "occurrences": 2
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getHeroTempletePartnerDefaultBuff",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "previewUpgradeHeroClass",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "isNeedNextStep",
+    "occurrences": 2
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getPartnerPropByHeroId",
+    "occurrences": 2
+  },
+  {
+    "receiver": "RebirthTable",
+    "method": "getSize",
+    "occurrences": 2
+  },
+  {
+    "receiver": "RebirthTable",
+    "method": "getItemByIndex",
+    "occurrences": 2
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getAllEnemyCount",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getCrystalSize",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getCrystalDataByIndex",
+    "occurrences": 2
+  },
+  {
+    "receiver": "BagManager",
+    "method": "addRonglu",
+    "occurrences": 2
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addRonglu",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ShopManager",
+    "method": "getShop",
+    "occurrences": 2
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getGoodsTarget_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getPrepareMagic_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getHeroDamage",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "isCurBattleAllHeroDead",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isCurBattleAllHeroDead",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "isCurBattleAllEnemyDead",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isCurBattleAllEnemyDead",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isAllHeroDead_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isAllEnemyDead_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isBDHeroDead_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isMoveEnd_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isPatrolmanDead_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UIManager",
+    "method": "showBeforeHideUI",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setWorldMacthResult",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "beforeNextBattle",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldMacthWinCount",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldMacthLoseCount",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "isFriendGroup",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "playServantSkillEff",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getEnemyServantCDTime_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "hasBackupPerson",
+    "occurrences": 1
+  },
+  {
+    "receiver": "reverse",
+    "method": "sub",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addEnemyExtraBuff",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addHeroExtraBuff",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getHeroFromSpecialMap",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "addEnemyBoss",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getTowerHp",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "setEnemyBornHp",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getWorldMacthResultByCount",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getIsPatrolmanMoveEnd",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getIsPatrolmanDead",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "setFightPointById",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "setPointFightAimNum",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getPointFightNum",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "atob",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "itob",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "btoi",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "btoa",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "ftoa",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "lltoa",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "atoi",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "atof",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "ftoi",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GetInstance",
+    "method": "CreateActionTimer",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GetInstance",
+    "method": "AbortAction",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getFinishedNormalRaidByIndex",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getFinishedSecondRaidByIndex",
+    "occurrences": 1
+  },
+  {
+    "receiver": "EquipSuitTable",
+    "method": "getItemById",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getEquipSuitSize",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ItemTable",
+    "method": "getEquipSuitIndex",
+    "occurrences": 1
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getCurMod",
+    "occurrences": 1
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getCurModMsgStr",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "openMyConsole",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "setMoveTimeDefiniteValue",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "setMoveTimeChangeValue",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "cleanOldPswd",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "setWidgetGray",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "login",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "registerAccount",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getLastLoginAccount",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getLastLoginPswd",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "isThirdLogin",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "isShowUILoginBtn",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "getGuestPassword",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getRecentlyServerId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "isGameOver",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuideSystemManager",
+    "method": "addFightGuideHero",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuideManager",
+    "method": "setGuiding",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuideSManager",
+    "method": "setGuiding",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "isExistDispatchHero",
+    "occurrences": 1
+  },
+  {
+    "receiver": "BagManager",
+    "method": "fuwen",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getFriendsCapacity",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UnionHaloTable",
+    "method": "getItemByLv",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "getGiftComplete",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getUuidStr",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getNewFriendChatInfo",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "addNewFriendChatInfo",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "updateFriendChatInfo",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "getTime",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "getCurrentTime",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "deleteFriendInfoByUuid",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "removeAllFriendInfo",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "setCurFriendNum",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "setLimitFriendNum",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "getNewFriendInfo",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FriendManager",
+    "method": "updateFriendInfo",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getLastPlayerName",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameStateManager",
+    "method": "getCurrState",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getRewardId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TextManager",
+    "method": "c2",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "getLevelGradeAdd",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "addToNormalRaidList",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuanKaLevelTable",
+    "method": "addToSecondRaidList",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ChatManager",
+    "method": "sendChatMessage",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ChatManager",
+    "method": "getChatInfoIndex",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "changePassword",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "pushNoticeMsg",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "registerAgent",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "setOpacity",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "playFadeAct",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ChatManager",
+    "method": "sendKuaFuChatMessage",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent6s2f",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ProtocolManager",
+    "method": "getAnnounce2",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ShopManager",
+    "method": "getShopItem",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getHeroRealId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getHeroId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getEnemyRealId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "getEnemyId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "getActionTimeline",
+    "method": "clone",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getSkillSize",
+    "occurrences": 1
+  },
+  {
+    "receiver": "servantLevelUpTable",
+    "method": "getItemByLv",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setSkxldBattleLv",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setSkxldCurHeroId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "setSkxldCurTaskId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "isExitJiBanHeroList",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "isExistInHatchParents",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getLoginId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getUnionId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "playFightBgMusic",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ThirdPlatformManager",
+    "method": "recharge",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getFriendsCapacity2",
+    "occurrences": 1
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getFriendIdByIndex",
+    "occurrences": 1
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getWorldTeamHeroCount",
+    "occurrences": 1
+  },
+  {
+    "receiver": "TeamManager",
+    "method": "getHeroFromCallMap",
+    "occurrences": 1
+  },
+  {
+    "receiver": "WorldTeamManager",
+    "method": "getWorldTeamPos",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GuideSManager",
+    "method": "getCurGuideID",
+    "occurrences": 1
+  },
+  {
+    "receiver": "getProperty",
+    "method": "getInstanceId",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent1s3f",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "previewUpgradeHeroRebirthLv",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "getPointFightAimNum",
+    "occurrences": 1
+  },
+  {
+    "receiver": "SuperTools",
+    "method": "playUiEffectNode2",
+    "occurrences": 1
+  },
+  {
+    "receiver": "getProperty",
+    "method": "getPinjie",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "setFrameSpeed",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "useSkill_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "isInBoundingBox_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "replaceBackupPerson_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UIManager",
+    "method": "FireEvent4s2f",
+    "occurrences": 1
+  },
+  {
+    "receiver": "ScriptManager",
+    "method": "getBackupCDNode_L2C",
+    "occurrences": 1
+  },
+  {
+    "receiver": "GameMachine",
+    "method": "startNextBattle",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FightProfileTable",
+    "method": "getItem3",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FightProfileTable",
+    "method": "getItem2",
+    "occurrences": 1
+  },
+  {
+    "receiver": "FightProfileTable",
+    "method": "getItem",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "tuiHuaHero",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "fenJieHero",
+    "occurrences": 1
+  },
+  {
+    "receiver": "HeroManager",
+    "method": "rebornHero",
+    "occurrences": 1
+  },
+  {
+    "receiver": "BagManager",
+    "method": "rongluEquip",
+    "occurrences": 1
+  },
+  {
+    "receiver": "UserManager",
+    "method": "getRiskPowerLimit",
+    "occurrences": 1
+  }
+]

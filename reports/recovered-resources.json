@@ -1,0 +1,393 @@
+{
+  "status": "Resources recovered; gameplay C# and executable scene are not restored.",
+  "ready_for_ios": false,
+  "all_text_requested": false,
+  "resource_count": 48,
+  "bytes": 16854213,
+  "resources": [
+    {
+      "resource_path": "originalcombatlua/battle_skill",
+      "apk_path": "assets/bin/Data/b94e08bfdbd649e6994d8248beee5f9a",
+      "path_id": 1,
+      "bytes": 49359,
+      "sha256": "06c5c9d377fa2e952694d79187e8690f929e13f438c99d31012133717c686aa4",
+      "file": "Assets/Resources/originalcombatlua/battle_skill.txt"
+    },
+    {
+      "resource_path": "originaldata/achievements",
+      "apk_path": "assets/bin/Data/0073870259654d75b65d475b6a8ebee4",
+      "path_id": 1,
+      "bytes": 11088,
+      "sha256": "625a4cc153f1b363fe7f8765a3372ec1c76968598ee4e71fdfa6a82402d2206d",
+      "file": "Assets/Resources/originaldata/achievements.txt"
+    },
+    {
+      "resource_path": "originaldata/achievements12",
+      "apk_path": "assets/bin/Data/0dd9531eac4cbde4698a88c1d36f6626",
+      "path_id": 1,
+      "bytes": 103897,
+      "sha256": "0518ea4a32f7491d754bfb157a0f64fb4622b63c7841341838ac57af04d5009b",
+      "file": "Assets/Resources/originaldata/achievements12.txt"
+    },
+    {
+      "resource_path": "originaldata/android_skills15",
+      "apk_path": "assets/bin/Data/404eb3f619c7ea845b728413c5c60f83",
+      "path_id": 1,
+      "bytes": 13595,
+      "sha256": "9a036718936ef367bc43e31115e80f85556396c805250e3408c932c4edcaad85",
+      "file": "Assets/Resources/originaldata/android_skills15.txt"
+    },
+    {
+      "resource_path": "originaldata/avatar_ink_v15",
+      "apk_path": "assets/bin/Data/e55ddf211d5545cc90e99bec259978ab",
+      "path_id": 1,
+      "bytes": 10526,
+      "sha256": "09ec4fe0422c8d1847413cf193ce6d5e4704280561f106022cb570055eddfa2e",
+      "file": "Assets/Resources/originaldata/avatar_ink_v15.txt"
+    },
+    {
+      "resource_path": "originaldata/bag_crystals",
+      "apk_path": "assets/bin/Data/4ca387f5e74a4858accc733e5e230ba4",
+      "path_id": 1,
+      "bytes": 2096,
+      "sha256": "e50c5e33f4d7ffc4cf532e159213b8d4ceabfc81819bc10624fd7936493148dd",
+      "file": "Assets/Resources/originaldata/bag_crystals.txt"
+    },
+    {
+      "resource_path": "originaldata/bag_equips",
+      "apk_path": "assets/bin/Data/e3fdce04c0da48b1ac108f8ea2e52a49",
+      "path_id": 1,
+      "bytes": 61970,
+      "sha256": "297fb076cbe6b68cbe00afbc1472e5c68240b4d7d0cd33dea92cfc64f1a936b3",
+      "file": "Assets/Resources/originaldata/bag_equips.txt"
+    },
+    {
+      "resource_path": "originaldata/bag_items",
+      "apk_path": "assets/bin/Data/9d40fb5375ab449ca2692eb7a170d247",
+      "path_id": 1,
+      "bytes": 116865,
+      "sha256": "00bcf8decec52bc68105e7cecac196630031b121289aaef98f6c12b986c590e2",
+      "file": "Assets/Resources/originaldata/bag_items.txt"
+    },
+    {
+      "resource_path": "originaldata/bag_runes",
+      "apk_path": "assets/bin/Data/9ce8d0694e294024b84839e8686b63b6",
+      "path_id": 1,
+      "bytes": 35327,
+      "sha256": "72d5554b2d96f6d24edfab6c245cd6fb97756a8eed802f2be2bcb63d9f4d3046",
+      "file": "Assets/Resources/originaldata/bag_runes.txt"
+    },
+    {
+      "resource_path": "originaldata/battle_fx",
+      "apk_path": "assets/bin/Data/53a9384cb97242d191ebe1c16ace80e4",
+      "path_id": 1,
+      "bytes": 4009748,
+      "sha256": "1495cb027fcb5972df4984cbb88a3e7ccff9c55b7c368608559898d95812de2b",
+      "file": "Assets/Resources/originaldata/battle_fx.txt"
+    },
+    {
+      "resource_path": "originaldata/buff_sp_effects_v15_1",
+      "apk_path": "assets/bin/Data/57a9d678c39bb874b95d620165e49506",
+      "path_id": 1,
+      "bytes": 1150,
+      "sha256": "1b471310b54daf77029d999ec88893f3eac36145881c975650d87a829155953a",
+      "file": "Assets/Resources/originaldata/buff_sp_effects_v15_1.txt"
+    },
+    {
+      "resource_path": "originaldata/build_profile",
+      "apk_path": "assets/bin/Data/137c57b31b3e578399a40955e432e18b",
+      "path_id": 1,
+      "bytes": 115,
+      "sha256": "b667b6a1844268e820c76b63b085050cab579d5d56f4749e4a148c20110f6d00",
+      "file": "Assets/Resources/originaldata/build_profile.txt"
+    },
+    {
+      "resource_path": "originaldata/canonical_combat",
+      "apk_path": "assets/bin/Data/1be77aa05c0f4453a108f70ba7ecfbca",
+      "path_id": 1,
+      "bytes": 2793441,
+      "sha256": "2f063e40bbf37ef194c64866cca9969a827be0a289f5497e971e4bbe5443d373",
+      "file": "Assets/Resources/originaldata/canonical_combat.txt"
+    },
+    {
+      "resource_path": "originaldata/carnival12",
+      "apk_path": "assets/bin/Data/75b751755cede0042bbf67048af54c39",
+      "path_id": 1,
+      "bytes": 23521,
+      "sha256": "f25b7f8a9c6154617451098e9a8327d2766edf1b9632f38b75d9a48ec04ed0bc",
+      "file": "Assets/Resources/originaldata/carnival12.txt"
+    },
+    {
+      "resource_path": "originaldata/chapters",
+      "apk_path": "assets/bin/Data/90ab3c92ae5b48119d76ffbc7f27a96b",
+      "path_id": 1,
+      "bytes": 60241,
+      "sha256": "771da6197603ba2943d3de67e550dbb1f667c7485c2d0cd941f64ecd23a86415",
+      "file": "Assets/Resources/originaldata/chapters.txt"
+    },
+    {
+      "resource_path": "originaldata/crystal_levels",
+      "apk_path": "assets/bin/Data/f42dff391a1547fc9570ecc6ba964c67",
+      "path_id": 1,
+      "bytes": 17516,
+      "sha256": "7c8aaa118c98a6684c702f5021a39368be2c7def6d5fff5e745e172b8ef53eb8",
+      "file": "Assets/Resources/originaldata/crystal_levels.txt"
+    },
+    {
+      "resource_path": "originaldata/custom_heroes",
+      "apk_path": "assets/bin/Data/5a7c068328644796b9564fbdd590b090",
+      "path_id": 1,
+      "bytes": 812,
+      "sha256": "2d5d529cb3f409cd7599803bce65f8412a19856f5a4bf129fee4b1909d5f72bb",
+      "file": "Assets/Resources/originaldata/custom_heroes.txt"
+    },
+    {
+      "resource_path": "originaldata/daily_tasks",
+      "apk_path": "assets/bin/Data/520b686b12e4404095bb71318e5278f5",
+      "path_id": 1,
+      "bytes": 3051,
+      "sha256": "41e8d753e3bebc2803223ff69070659229c2cf79c2dd9628594891843faabe7a",
+      "file": "Assets/Resources/originaldata/daily_tasks.txt"
+    },
+    {
+      "resource_path": "originaldata/effect_inventory141",
+      "apk_path": "assets/bin/Data/5fa8b9a05faf5cb6856d1356ea2465ac",
+      "path_id": 1,
+      "bytes": 3351,
+      "sha256": "97d7524b5af13bf6ab70ecd23e04145c1e89283ec6789481ad292a7bcc1c13eb",
+      "file": "Assets/Resources/originaldata/effect_inventory141.txt"
+    },
+    {
+      "resource_path": "originaldata/held_weapons_v15",
+      "apk_path": "assets/bin/Data/c731612e2de643f08e6ec8a09310a4e4",
+      "path_id": 1,
+      "bytes": 257,
+      "sha256": "3a0d79151187084082f663eb7cbf3516ba9361e29926337071aaf60af751d346",
+      "file": "Assets/Resources/originaldata/held_weapons_v15.txt"
+    },
+    {
+      "resource_path": "originaldata/hero_cards",
+      "apk_path": "assets/bin/Data/987d68eb6ca24dd59c956d0a2430ff1d",
+      "path_id": 1,
+      "bytes": 4666,
+      "sha256": "248474ec27a414ae658ad35251fb57aa544f0995ae554ffe24f42fbc7f3a012a",
+      "file": "Assets/Resources/originaldata/hero_cards.txt"
+    },
+    {
+      "resource_path": "originaldata/hero_hall",
+      "apk_path": "assets/bin/Data/2e1cc8b08286460eb0d1c195e3fcf303",
+      "path_id": 1,
+      "bytes": 6257,
+      "sha256": "8f67d54eb8b198330b4e3e4075cebca6ba2d981e25859198ea044117eb525b9f",
+      "file": "Assets/Resources/originaldata/hero_hall.txt"
+    },
+    {
+      "resource_path": "originaldata/hero_mutants113",
+      "apk_path": "assets/bin/Data/d5ff06c5d704454385d026aa18a60913",
+      "path_id": 1,
+      "bytes": 261312,
+      "sha256": "296d2d07ba5d5bbd28caa6af91e01d8f5e46f3f5ae981a8ece9f4249b8e41958",
+      "file": "Assets/Resources/originaldata/hero_mutants113.txt"
+    },
+    {
+      "resource_path": "originaldata/hero_train",
+      "apk_path": "assets/bin/Data/a739414ab812b654cab95f55a84e828f",
+      "path_id": 1,
+      "bytes": 7851,
+      "sha256": "6f1c839621e1b5f328f9617b3378b778ed0396f886fb0dea39189d7198a665b3",
+      "file": "Assets/Resources/originaldata/hero_train.txt"
+    },
+    {
+      "resource_path": "originaldata/hero_train2",
+      "apk_path": "assets/bin/Data/677a2df329f5cc445bc96365af44cbee",
+      "path_id": 1,
+      "bytes": 2113,
+      "sha256": "4ef55b8ba02c89557e46b76fe13d38308fc29cb0fe41e90f3c1a1330fe5e4e13",
+      "file": "Assets/Resources/originaldata/hero_train2.txt"
+    },
+    {
+      "resource_path": "originaldata/heroes",
+      "apk_path": "assets/bin/Data/da86f3ddd8ef4f948786236614b3bc92",
+      "path_id": 1,
+      "bytes": 232790,
+      "sha256": "d77451c15df5d5eb37d57202f55d0ed9af5baa5aef9f4c3738ab9aa966ca023e",
+      "file": "Assets/Resources/originaldata/heroes.txt"
+    },
+    {
+      "resource_path": "originaldata/item_index",
+      "apk_path": "assets/bin/Data/434ffd741edf4e2683ec99f61173980c",
+      "path_id": 1,
+      "bytes": 57329,
+      "sha256": "a233c60c3e2bd5e1945c59bcde2e1249373af9168b0eebcd80368927135ec544",
+      "file": "Assets/Resources/originaldata/item_index.txt"
+    },
+    {
+      "resource_path": "originaldata/limited_partner_v15",
+      "apk_path": "assets/bin/Data/af4d64b90f1e44a38e23362c38d9ef20",
+      "path_id": 1,
+      "bytes": 1473,
+      "sha256": "d2f74f4bd795e38b837675d18ce03b7c2287da8c79860b66733ea8fe7d800631",
+      "file": "Assets/Resources/originaldata/limited_partner_v15.txt"
+    },
+    {
+      "resource_path": "originaldata/monster_heads",
+      "apk_path": "assets/bin/Data/021cff0b927548b6bf7ec68a4a680d27",
+      "path_id": 1,
+      "bytes": 309,
+      "sha256": "9778b67c3e9663e2fcaf3729adda9a5e6f525bcaaba6af54fe15079c1cdc877d",
+      "file": "Assets/Resources/originaldata/monster_heads.txt"
+    },
+    {
+      "resource_path": "originaldata/monsters",
+      "apk_path": "assets/bin/Data/d64d46400ace4eec83521d6b59969f68",
+      "path_id": 1,
+      "bytes": 3481285,
+      "sha256": "3d731db8e2fed1b53cdf510353d96e423aa143c8732442236d74e36c689a3acb",
+      "file": "Assets/Resources/originaldata/monsters.txt"
+    },
+    {
+      "resource_path": "originaldata/open_levels",
+      "apk_path": "assets/bin/Data/e99295dfda8e49ce8e31abb037ea2f55",
+      "path_id": 1,
+      "bytes": 1513,
+      "sha256": "5d167468b207463cccf4096dc46f6e114521bc07c33f9facc58ad67fc86af9a8",
+      "file": "Assets/Resources/originaldata/open_levels.txt"
+    },
+    {
+      "resource_path": "originaldata/rebirth",
+      "apk_path": "assets/bin/Data/1d52df0d27314dd783ebf05550b6e5e9",
+      "path_id": 1,
+      "bytes": 2731,
+      "sha256": "5c4a984f7263874e39aefe085c65d205d4901abb2839a7e9dad50bb15b662b00",
+      "file": "Assets/Resources/originaldata/rebirth.txt"
+    },
+    {
+      "resource_path": "originaldata/rebirth_skills",
+      "apk_path": "assets/bin/Data/ff007e56c54e445395340fd6f45fd6fc",
+      "path_id": 1,
+      "bytes": 123824,
+      "sha256": "d33196c7ae187ddc240ac9a1ead9fcbee52698c425f173cffb6a1e0bc1e202d1",
+      "file": "Assets/Resources/originaldata/rebirth_skills.txt"
+    },
+    {
+      "resource_path": "originaldata/rules_v16",
+      "apk_path": "assets/bin/Data/9ca9c5cd76b8113468c23b2d6a3df9a6",
+      "path_id": 1,
+      "bytes": 19033,
+      "sha256": "eb3ac972b2f7d21353e6ad406ad3933ebf667d6602a52db3f276b2c6720885ff",
+      "file": "Assets/Resources/originaldata/rules_v16.txt"
+    },
+    {
+      "resource_path": "originaldata/rune_exp_v15",
+      "apk_path": "assets/bin/Data/8dee199aa7fbba343a9820d96bcb4767",
+      "path_id": 1,
+      "bytes": 64984,
+      "sha256": "bcc023776fd72c07eeff6492b48831ec5ee5c28c1208b8b3b114a1c776cbe612",
+      "file": "Assets/Resources/originaldata/rune_exp_v15.txt"
+    },
+    {
+      "resource_path": "originaldata/servant",
+      "apk_path": "assets/bin/Data/371423e9b3934b4d8e49a137b0bc2579",
+      "path_id": 1,
+      "bytes": 19790,
+      "sha256": "c89c0eeaa146c1945e9d06a4315f95e4710cba5139de0230d9263c35630c41b3",
+      "file": "Assets/Resources/originaldata/servant.txt"
+    },
+    {
+      "resource_path": "originaldata/sprite_index",
+      "apk_path": "assets/bin/Data/3f67378160af429cbf81a8a5752592cc",
+      "path_id": 1,
+      "bytes": 109264,
+      "sha256": "c7330603f76e288e3927aa3b2062ecd433128d8c6bff5a42d5275fc2c069c4a3",
+      "file": "Assets/Resources/originaldata/sprite_index.txt"
+    },
+    {
+      "resource_path": "originaldata/stages",
+      "apk_path": "assets/bin/Data/848f253b03684721860e6e53e2713e49",
+      "path_id": 1,
+      "bytes": 1516222,
+      "sha256": "921304965c748612bb44c00add81ede0eaf6a6b2c8ff57cb8630dc72a2e505cf",
+      "file": "Assets/Resources/originaldata/stages.txt"
+    },
+    {
+      "resource_path": "originaldata/stories14",
+      "apk_path": "assets/bin/Data/a1c98a575e305cc3b2b9f80e8655ccee",
+      "path_id": 1,
+      "bytes": 57449,
+      "sha256": "d715f853898290ab040d0231e87cefd29323cf8380e58fb351380a1bb774ea4d",
+      "file": "Assets/Resources/originaldata/stories14.txt"
+    },
+    {
+      "resource_path": "originaldata/suits",
+      "apk_path": "assets/bin/Data/ffa1eb222da649658daaff645d810f31",
+      "path_id": 1,
+      "bytes": 11228,
+      "sha256": "6a84e46e2bd1ea1893788d5e0f743c518b037481ae58cce876f9ca1373846153",
+      "file": "Assets/Resources/originaldata/suits.txt"
+    },
+    {
+      "resource_path": "originaldata/texts",
+      "apk_path": "assets/bin/Data/d9e63b6624a14263b112be9607bffcb6",
+      "path_id": 1,
+      "bytes": 137344,
+      "sha256": "429ef26b06c800c56b543d73c730695885932bd0890e352fd9bb32f16536fc65",
+      "file": "Assets/Resources/originaldata/texts.txt"
+    },
+    {
+      "resource_path": "originaldata/v10",
+      "apk_path": "assets/bin/Data/6415b3f500014a6dabc5fc10ab486bf3",
+      "path_id": 1,
+      "bytes": 1177,
+      "sha256": "1fcba2842d00da198a9aa5477a91dc9c31de03c852193a10320ef7f41ca6ab27",
+      "file": "Assets/Resources/originaldata/v10.txt"
+    },
+    {
+      "resource_path": "originaldata/v11",
+      "apk_path": "assets/bin/Data/2460a461443f4b8b91ee655b78cb85ad",
+      "path_id": 1,
+      "bytes": 29667,
+      "sha256": "e47a273147e2a0703799e27a332bbe350c19be981055d93834e024818c872045",
+      "file": "Assets/Resources/originaldata/v11.txt"
+    },
+    {
+      "resource_path": "originaldata/v12",
+      "apk_path": "assets/bin/Data/32a60e6b58034aafa6c520a799de1cfe",
+      "path_id": 1,
+      "bytes": 3315804,
+      "sha256": "e62287aa13681191211d8e30753c0d8b1665469820d7862222abefcc6292164f",
+      "file": "Assets/Resources/originaldata/v12.txt"
+    },
+    {
+      "resource_path": "originaldata/v13",
+      "apk_path": "assets/bin/Data/b6ecec0331a143bd91fb16e0081b6da2",
+      "path_id": 1,
+      "bytes": 26462,
+      "sha256": "5a46efe0fc00afcc17381d88a291d990959c4e8a60104acbc96c4ad4c9f34dc5",
+      "file": "Assets/Resources/originaldata/v13.txt"
+    },
+    {
+      "resource_path": "originaldata/v141",
+      "apk_path": "assets/bin/Data/c34280aa78fa521e9c3b8011efe4bc65",
+      "path_id": 1,
+      "bytes": 276,
+      "sha256": "85845097579fd2d7eb5e8528d5688e61da4de158bf34f541d9ddb10d1140b3d6",
+      "file": "Assets/Resources/originaldata/v141.txt"
+    },
+    {
+      "resource_path": "originaldata/v93",
+      "apk_path": "assets/bin/Data/b25aa7a58ff54f149522deec7b02bf6c",
+      "path_id": 1,
+      "bytes": 36458,
+      "sha256": "83a45c49acb88d4d65ad4b06ddc5ac4189957fc46692abdafa3adb07762870f0",
+      "file": "Assets/Resources/originaldata/v93.txt"
+    },
+    {
+      "resource_path": "originaldata/vip",
+      "apk_path": "assets/bin/Data/34cde504452540fe96083c751b64d5c2",
+      "path_id": 1,
+      "bytes": 7676,
+      "sha256": "512a1e4cd7ed5b561bbf22aa152c5b66998b69cda94e3e82ad6e9caf4c65ff32",
+      "file": "Assets/Resources/originaldata/vip.txt"
+    }
+  ]
+}

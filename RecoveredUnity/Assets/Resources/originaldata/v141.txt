@@ -1,0 +1,1 @@
+{"materials":[{"quality":1,"exp":4,"gold":10000},{"quality":2,"exp":20,"gold":10000},{"quality":3,"exp":100,"gold":10000},{"quality":4,"exp":500,"gold":10000},{"quality":5,"exp":2500,"gold":10000},{"quality":6,"exp":12500,"gold":10000},{"quality":7,"exp":62500,"gold":10000}]}

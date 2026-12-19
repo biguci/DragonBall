@@ -1,0 +1,36 @@
+{
+  "apk": "C:\\Users\\AdminT\\Downloads\\DRAGONBALL.apk",
+  "size_bytes": 492466263,
+  "sha256": "9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c",
+  "unity_versions": [
+    "6000.6.7f1"
+  ],
+  "metadata_magic": "0xfab11baf",
+  "metadata_version": 108,
+  "native_libraries": [
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libgame.so",
+    "lib/arm64-v8a/libil2cpp.so",
+    "lib/arm64-v8a/libmain.so",
+    "lib/arm64-v8a/libswappywrapper.so",
+    "lib/arm64-v8a/libunity.so"
+  ],
+  "metadata_strings_selected": [
+    "0Assembly-CSharp-testable",
+    "0http://www.moonsharp.org",
+    ">Assembly-CSharp-Editor-testable",
+    "Assembly-CSharp",
+    "Assembly-CSharp.dll",
+    "DAssembly-CSharp-firstpass-testable",
+    "RAssembly-CSharp-Editor-firstpass-testable",
+    "This class has been deprecated.  http://go.microsoft.com/fwlink/?linkid=14202",
+    "This method has been deprecated. Please use Assembly.Load() instead. http://go.microsoft.com/fwlink/?linkid=14202",
+    "Use HandleEventBubbleUp. Before proceeding, make sure you understand the latest changes to UIToolkit event propagation rules by visiting Unity's manual page https://docs.unity3d.com/Manual/UIE-Events-Dispatching.html",
+    "dAtlasPopulationMode.Static is deprecated. Use Dynamic or DynamicOS instead. See https://docs.unity3d.com/Manual/ui-systems/migrate-static-font-assets.html for migration guidance.",
+    "https://docs.unity3d.com/2023.3/Documentation/Manual/UIE-sprite.html",
+    "i . No receiver for uri . Please commit the newly serialized value.. Returned values may be incorrect.. See <a href=\"https://docs.unity3d.com/Manual/ui-systems/migrate-static-font-assets.html\">migration guidance</a>.. This typically indicates a user-defined GetHashCode or Equals on the key type threw.. Thu: . Ti",
+    "nghphp1hp2hpImagehpLayouthpProgresshp_nexthp_uphp_zizhihpaddhpadd_hpcheckhpmaxaddhrhsbhttphttp://schemas.microsoft.com/clr/assem/http://schemas.microsoft.com/clr/ns/http://schemas.microsoft.com/clr/nsassem/http://www.moonsharp.orghttpshttps://docs.unity3d.com/Packages/com.unity.ugui@https://localhost/huhue-rotatehuizhanghuode_all_txthuode_effhuodonghuodong_Btnhuodong_Btn_redpointhuodong_baiwanzhaocaihuodong_fanbeizhuanpanhuodong_longhunhuodong_namehuodong_qitiankuanghuanhuodong_saiyarenhuodong_shikongxunluoduihuodong_titlehuodong_xianshihuobanhuodong_xianshimiaoshahuodong_yunyinghuodonghuoyuedu_loadingbarhurt_listhurt_txthurt_value_txthurtdurationhyhyd_baoxiang_btnhyd_baoxiang_closehyd_baoxiang_openhyd_effhyd_imghyd_txthz-gb-2312hz_numshz_shop_btnhz_shop_txth"
+  ],
+  "status": "Static inspection only; no recovered gameplay source or iOS build.",
+  "recovered_lua_files": 263
+}

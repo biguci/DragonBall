@@ -1,0 +1,14 @@
+.tools/
+.local/
+*.apk
+*.ipa
+*.zip
+__pycache__/
+*.pyc
+**/Library/
+**/Temp/
+**/Obj/
+**/Logs/
+**/UserSettings/
+**/Builds/
+.publication/

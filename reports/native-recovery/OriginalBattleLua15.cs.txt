@@ -1,0 +1,939 @@
+using System;
+using Cpp2ILInjected;
+using MoonSharp.Interpreter;
+
+public sealed class OriginalBattleLua15
+{
+	public sealed class Flags
+	{
+		public bool immune;
+
+		public bool locked;
+
+		public bool hidden;
+
+		public bool spend;
+
+		public bool restart;
+
+		public bool clearEffects;
+
+		public bool clearTarget;
+
+		internal Table actor;
+
+		internal Table task;
+
+		internal bool stopped;
+	}
+
+	private readonly Script vm;
+
+	public float CritMultiplier
+	{
+		get
+		{
+			//IL_0015: Expected Obj, but got I
+			Script script = vm;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50F0]");
+			object key = 0;
+			DynValue function = script.m_GlobalTable.Get((string)key);
+			DynValue dynValue = script.Call(function);
+			return (float)dynValue.m_Number;
+		}
+	}
+
+	public float AttackMp
+	{
+		get
+		{
+			//IL_0037: Expected Obj, but got I
+			Script script = vm;
+			if (vm != null && script.m_GlobalTable != null)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50F8]");
+				object key = 0;
+				DynValue function = script.m_GlobalTable.Get((string)key);
+				DynValue dynValue = vm.Call(function);
+				if (dynValue != null)
+				{
+					DynValue[] tuple = dynValue.Tuple;
+					if (tuple != null)
+					{
+						DynValue dynValue2 = tuple[0];
+						if (tuple[0] != null)
+						{
+							return (float)dynValue2.m_Number;
+						}
+					}
+				}
+			}
+			NullReferenceException ex = new NullReferenceException();
+			throw new IndexOutOfRangeException();
+		}
+	}
+
+	public float KillMp
+	{
+		get
+		{
+			//IL_0037: Expected Obj, but got I
+			Script script = vm;
+			if (vm != null && script.m_GlobalTable != null)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50F8]");
+				object key = 0;
+				DynValue function = script.m_GlobalTable.Get((string)key);
+				DynValue dynValue = vm.Call(function);
+				if (dynValue != null)
+				{
+					DynValue[] tuple = dynValue.Tuple;
+					if (tuple != null)
+					{
+						DynValue dynValue2 = tuple[1];
+						if (tuple[1] != null)
+						{
+							return (float)dynValue2.m_Number;
+						}
+					}
+				}
+			}
+			NullReferenceException ex = new NullReferenceException();
+			throw new IndexOutOfRangeException();
+		}
+	}
+
+	private static DynValue Callback(Func<CallbackArguments, DynValue> callback)
+	{
+		//IL_0010: Expected Obj, but got I
+		//IL_0025: Expected Obj, but got I
+		//IL_0035: Expected Obj, but got I
+		//IL_003e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0043: Expected Obj, but got Unknown
+		//IL_0062: Expected I, but got Obj
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5080]");
+		object obj = 0;
+		object obj2 = new object();
+		if (obj2 != null)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5090]");
+			object obj3 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5098]");
+			object obj4 = 0;
+			object obj5 = obj2 + 16;
+			obj5 = callback;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+			Func<System.__Canon, System.__Canon, System.__Canon> callBack = new Func<System.__Canon, System.__Canon, System.__Canon>(obj2, (IntPtr)obj4);
+			return DynValue.NewCallback((Func<ScriptExecutionContext, CallbackArguments, DynValue>)(object)callBack);
+		}
+		return (DynValue)(object)new NullReferenceException();
+	}
+
+	public OriginalBattleLua15(string source)
+	{
+		//IL_0010: Expected Obj, but got I
+		//IL_0020: Expected Obj, but got I
+		//IL_0030: Expected Obj, but got I
+		//IL_022f: Expected Obj, but got I
+		//IL_003b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0040: Expected Obj, but got Unknown
+		//IL_0259: Expected Obj, but got I
+		//IL_0269: Expected Obj, but got I
+		//IL_028b: Expected Obj, but got I4
+		//IL_0082: Expected Obj, but got I
+		//IL_008f: Expected I, but got Obj
+		//IL_00a3: Expected Obj, but got I
+		//IL_0134: Expected Obj, but got I
+		//IL_014d: Expected Obj, but got I
+		//IL_00c1: Expected Obj, but got I
+		//IL_00dc: Expected Obj, but got I
+		//IL_0170: Expected Obj, but got I
+		//IL_018f: Expected Obj, but got I
+		//IL_019f: Expected Obj, but got I
+		//IL_01ed: Expected Obj, but got I
+		//IL_0206: Expected Obj, but got I
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50A0]");
+		object obj = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50A8]");
+		object obj2 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50B0]");
+		object obj3 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50C8]");
+		object key = 0;
+		base..ctor();
+		Script script = new Script(CoreModules.Preset_HardSandbox);
+		object obj4 = this + 16;
+		obj4 = script;
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+		Table table = new Table((Script)obj4);
+		object obj5 = obj3;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v99 @ X0_v10+98]");
+		object obj6 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v101 @ X8_v4+8]");
+		Func<System.__Canon, System.__Canon> callback = (Func<System.__Canon, System.__Canon>)0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v101 @ X8_v4+8]");
+		bool flag = (nint)0 == 0;
+		object obj7 = !flag;
+		if (obj7 == null)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50B8]");
+			object obj8 = 0;
+			object obj9 = default;
+			Func<System.__Canon, System.__Canon> func = new Func<System.__Canon, System.__Canon>(obj6, (IntPtr)obj9);
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50C0]");
+			obj9 = 0;
+			object obj10 = obj3;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v138 @ X8_v20+98]");
+			object obj11 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v138 @ X8_v20+98]");
+			object obj12 = (nint)0 + (nint)8;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+			callback = func;
+		}
+		table.set_Item(key, (object)Callback((Func<CallbackArguments, DynValue>)(object)callback));
+		object obj13 = obj4;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50E0]");
+		object key2 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v178 @ X8_v7+28]");
+		((Table)0).set_Item(key2, (object)table);
+		Table table2 = new Table((Script)obj4);
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD3C48]");
+		object obj14 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50D8]");
+		object key3 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50E8]");
+		object key4 = 0;
+		object value = default;
+		table2.set_Item(key3, value);
+		Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+		object value2 = default;
+		table2.set_Item(key4, value2);
+		object obj15 = obj4;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50D0]");
+		object key5 = 0;
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v180 @ X8_v14+28]");
+		((Table)0).set_Item(key5, (object)table2);
+		DynValue dynValue = ((Script)obj4).DoString(source, (Table)null, (string)null);
+	}
+
+	public float Formula(int type, float attack, float armor, float ignore, float hit, float dodge, float crit, float tenacity)
+	{
+		//IL_0010: Expected Obj, but got I
+		//IL_002a: Expected Obj, but got I
+		//IL_0052: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0057: Expected Obj, but got Unknown
+		//IL_0079: Expected Obj, but got I
+		//IL_00b5: Expected Obj, but got I
+		//IL_00d6: Expected Obj, but got I
+		//IL_0112: Expected Obj, but got I
+		//IL_015f: Expected Obj, but got I
+		//IL_01ac: Expected Obj, but got I
+		//IL_01db: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01e0: Expected Obj, but got Unknown
+		//IL_02e5: Expected Obj, but got I
+		//IL_02f5: Expected Obj, but got I
+		//IL_0328: Expected I, but got Obj
+		//IL_0371: Expected Obj, but got I
+		//IL_0381: Expected Obj, but got I
+		//IL_0391: Expected Obj, but got I
+		//IL_03a1: Expected Obj, but got I
+		//IL_03b1: Expected Obj, but got I
+		//IL_03c1: Expected Obj, but got I
+		//IL_03d1: Expected Obj, but got I
+		//IL_03e1: Expected Obj, but got I
+		//IL_03ff: Expected I, but got Obj
+		//IL_0439: Expected I, but got Obj
+		//IL_0473: Expected I, but got Obj
+		//IL_04ad: Expected I, but got Obj
+		//IL_04d9: Expected Obj, but got I
+		//IL_0545: Expected Obj, but got I
+		//IL_0555: Expected Obj, but got I
+		//IL_05d1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05d6: Expected Obj, but got Unknown
+		//IL_05f1: Expected F8, but got I4
+		//IL_0614: Expected Obj, but got I8
+		//IL_062b: Expected F4, but got I4
+		//IL_0642: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0647: Expected Obj, but got Unknown
+		//IL_068c: Expected F4, but got I4
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5100]");
+		object obj = 0;
+		object obj2 = new object();
+		if (obj2 != null)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50A8]");
+			object obj3 = 0;
+			Table table = new Table(vm);
+			object obj4 = obj2 + 16;
+			obj4 = table;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5178]");
+			object obj5 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+			if (obj4 != null)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DC45B0]");
+				object key = 0;
+				object value = default;
+				((Table)obj4).set_Item(key, value);
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD3C48]");
+				object obj6 = 0;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+				if (obj4 != null)
+				{
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5150]");
+					object key2 = 0;
+					object value2 = default;
+					((Table)obj4).set_Item(key2, value2);
+					Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+					if (obj4 != null)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5140]");
+						object key3 = 0;
+						object value3 = default;
+						((Table)obj4).set_Item(key3, value3);
+						Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+						if (obj4 != null)
+						{
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DC4598]");
+							object key4 = 0;
+							object value4 = default;
+							((Table)obj4).set_Item(key4, value4);
+							Table table2 = new Table(vm);
+							object obj7 = obj2 + 24;
+							obj7 = table2;
+							Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+							Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+							if (obj7 != null)
+							{
+								object value5 = default;
+								((Table)obj7).set_Item(key, value5);
+								Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+								if (obj7 != null)
+								{
+									object value6 = default;
+									((Table)obj7).set_Item(key2, value6);
+									Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+									if (obj7 != null)
+									{
+										object value7 = default;
+										((Table)obj7).set_Item(key3, value7);
+										Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+										if (obj7 != null)
+										{
+											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50B8]");
+											object obj8 = 0;
+											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5110]");
+											object obj9 = 0;
+											object value8 = default;
+											((Table)obj7).set_Item(key4, value8);
+											Table table3 = new Table(vm);
+											Func<System.__Canon, System.__Canon> callback = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj9);
+											DynValue value9 = Callback((Func<CallbackArguments, DynValue>)(object)callback);
+											if (table3 != null)
+											{
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5170]");
+												object key5 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5118]");
+												object obj10 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5138]");
+												object key6 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5120]");
+												object obj11 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5168]");
+												object key7 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5128]");
+												object obj12 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5158]");
+												object key8 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5130]");
+												object obj13 = 0;
+												table3.set_Item(key5, (object)value9);
+												Func<System.__Canon, System.__Canon> callback2 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj10);
+												DynValue value10 = Callback((Func<CallbackArguments, DynValue>)(object)callback2);
+												table3.set_Item(key6, (object)value10);
+												Func<System.__Canon, System.__Canon> callback3 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj11);
+												DynValue value11 = Callback((Func<CallbackArguments, DynValue>)(object)callback3);
+												table3.set_Item(key7, (object)value11);
+												Func<System.__Canon, System.__Canon> callback4 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj12);
+												DynValue value12 = Callback((Func<CallbackArguments, DynValue>)(object)callback4);
+												table3.set_Item(key8, (object)value12);
+												Func<System.__Canon, System.__Canon> callback5 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj13);
+												DynValue value13 = Callback((Func<CallbackArguments, DynValue>)(object)callback5);
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5160]");
+												object key9 = 0;
+												table3.set_Item(key9, (object)value13);
+												Script script = vm;
+												if (vm != null && script.m_GlobalTable != null)
+												{
+													Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5148]");
+													object key10 = 0;
+													Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5108]");
+													object obj14 = 0;
+													DynValue function = script.m_GlobalTable.Get((string)key10);
+													Cpp2ILHelpers.NoteDecompilerIssue("Unknown call target operand: \"SzArrayNew\"");
+													DynValue dynValue = DynValue.NewTable(table3);
+													DynValue[] array = default;
+													if (array != null)
+													{
+														if (array.Length != 0)
+														{
+															object obj15 = array + 32;
+															obj15 = dynValue;
+															Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+															DynValue dynValue2 = DynValue.NewNumber(type);
+															Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v193 @ X22_v13-8]");
+															object obj16 = 0 & 0xFFFFFFFEL;
+															bool flag = obj16 == null;
+															float num = type;
+															if (!flag)
+															{
+																object obj17 = array + 40;
+																obj17 = dynValue2;
+																Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																DynValue dynValue3 = vm.Call(function, array);
+																bool flag2 = dynValue3 == null;
+																num = type;
+																if (!flag2)
+																{
+																	return (float)dynValue3.m_Number;
+																}
+																goto IL_06a4;
+															}
+														}
+														goto IL_06b2;
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		goto IL_06a4;
+		IL_06b2:
+		throw new IndexOutOfRangeException();
+		IL_06a4:
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_06b2;
+	}
+
+	public Flags Begin(int id, int sys, int isStop, int isHideEffect, int isAim, bool selfTarget = false)
+	{
+		//IL_0010: Expected Obj, but got I
+		//IL_0025: Expected Obj, but got I
+		//IL_0035: Expected Obj, but got I
+		//IL_005c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0061: Expected Obj, but got Unknown
+		//IL_0091: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0096: Expected Obj, but got Unknown
+		//IL_00cb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00d0: Expected Obj, but got Unknown
+		//IL_0107: Expected Obj, but got I
+		//IL_0143: Expected Obj, but got I
+		//IL_0190: Expected Obj, but got I
+		//IL_01dd: Expected Obj, but got I
+		//IL_022a: Expected Obj, but got I
+		//IL_023a: Expected Obj, but got I
+		//IL_024a: Expected Obj, but got I
+		//IL_0eef: Expected Obj, but got I
+		//IL_0eff: Expected Obj, but got I
+		//IL_0f0f: Expected Obj, but got I
+		//IL_0f31: Expected Obj, but got I4
+		//IL_0276: Expected I, but got Obj
+		//IL_028a: Expected Obj, but got I
+		//IL_0315: Expected Obj, but got I
+		//IL_033e: Expected Obj, but got I
+		//IL_034e: Expected Obj, but got I
+		//IL_0370: Expected Obj, but got I4
+		//IL_02a8: Expected Obj, but got I
+		//IL_02c3: Expected Obj, but got I
+		//IL_038c: Expected I, but got Obj
+		//IL_03a0: Expected Obj, but got I
+		//IL_042b: Expected Obj, but got I
+		//IL_0449: Expected I, but got Obj
+		//IL_03be: Expected Obj, but got I
+		//IL_03d9: Expected Obj, but got I
+		//IL_049a: Expected Obj, but got I
+		//IL_04aa: Expected Obj, but got I
+		//IL_04c3: Expected Obj, but got I
+		//IL_04d0: Expected I, but got Obj
+		//IL_0521: Expected Obj, but got I
+		//IL_0531: Expected Obj, but got I
+		//IL_054a: Expected Obj, but got I
+		//IL_0557: Expected I, but got Obj
+		//IL_05a8: Expected Obj, but got I
+		//IL_05b8: Expected Obj, but got I
+		//IL_05d1: Expected Obj, but got I
+		//IL_05de: Expected I, but got Obj
+		//IL_062f: Expected Obj, but got I
+		//IL_063f: Expected Obj, but got I
+		//IL_0658: Expected Obj, but got I
+		//IL_0665: Expected I, but got Obj
+		//IL_06b6: Expected Obj, but got I
+		//IL_06c6: Expected Obj, but got I
+		//IL_06df: Expected Obj, but got I
+		//IL_06ec: Expected I, but got Obj
+		//IL_073d: Expected Obj, but got I
+		//IL_074d: Expected Obj, but got I
+		//IL_0766: Expected Obj, but got I
+		//IL_0773: Expected I, but got Obj
+		//IL_07c4: Expected Obj, but got I
+		//IL_07d4: Expected Obj, but got I
+		//IL_07ee: Expected Obj, but got I
+		//IL_0806: Expected Obj, but got I
+		//IL_0816: Expected Obj, but got I
+		//IL_0838: Expected Obj, but got I4
+		//IL_0853: Expected I, but got Obj
+		//IL_0867: Expected Obj, but got I
+		//IL_08f2: Expected Obj, but got I
+		//IL_0910: Expected I, but got Obj
+		//IL_0885: Expected Obj, but got I
+		//IL_08a0: Expected Obj, but got I
+		//IL_0959: Expected Obj, but got I
+		//IL_0969: Expected Obj, but got I
+		//IL_0979: Expected Obj, but got I
+		//IL_0989: Expected Obj, but got I
+		//IL_0999: Expected Obj, but got I
+		//IL_09a9: Expected Obj, but got I
+		//IL_09c7: Expected I, but got Obj
+		//IL_0a0d: Expected Obj, but got I
+		//IL_0a1d: Expected Obj, but got I
+		//IL_0a3f: Expected Obj, but got I4
+		//IL_0aef: Expected I, but got Obj
+		//IL_0a5a: Expected I, but got Obj
+		//IL_0a6e: Expected Obj, but got I
+		//IL_0a8c: Expected Obj, but got I
+		//IL_0aa7: Expected Obj, but got I
+		//IL_0b57: Expected Obj, but got I
+		//IL_0b8f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b94: Expected Obj, but got Unknown
+		//IL_0c01: Expected Obj, but got I
+		//IL_0c11: Expected Obj, but got I
+		//IL_0c8d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c92: Expected Obj, but got Unknown
+		//IL_0cd0: Expected Obj, but got I8
+		//IL_0cf6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0cfb: Expected Obj, but got Unknown
+		//IL_0d84: Expected Obj, but got I
+		//IL_0dfb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e00: Expected Obj, but got Unknown
+		//IL_0e3e: Expected Obj, but got I8
+		//IL_0e64: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e69: Expected Obj, but got Unknown
+		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5180]");
+		object obj = 0;
+		object obj2 = new object();
+		if (obj2 != null)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5188]");
+			object obj3 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50A8]");
+			object obj4 = 0;
+			object obj5 = new object();
+			object obj6 = obj2 + 16;
+			obj6 = obj5;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+			Table table = new Table(vm);
+			object obj7 = obj2 + 32;
+			obj7 = table;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+			Table table2 = new Table(vm);
+			object obj8 = obj2 + 40;
+			obj8 = table2;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+			Table table3 = new Table(vm);
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD3C48]");
+			object obj9 = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+			if (obj8 != null)
+			{
+				Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5268]");
+				object key = 0;
+				object value = default;
+				((Table)obj8).set_Item(key, value);
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+				if (obj8 != null)
+				{
+					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5208]");
+					object key2 = 0;
+					object value2 = default;
+					((Table)obj8).set_Item(key2, value2);
+					Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+					if (obj8 != null)
+					{
+						Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5238]");
+						object key3 = 0;
+						object value3 = default;
+						((Table)obj8).set_Item(key3, value3);
+						Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA06CC");
+						if (obj8 != null)
+						{
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5250]");
+							object key4 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50B0]");
+							object obj10 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5260]");
+							object key5 = 0;
+							object value4 = default;
+							((Table)obj8).set_Item(key4, value4);
+							object obj11 = obj10;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v535 @ X0_v35+98]");
+							object obj12 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v537 @ X8_v16+10]");
+							Func<System.__Canon, System.__Canon> callback = (Func<System.__Canon, System.__Canon>)0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD50B8]");
+							object obj13 = 0;
+							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v537 @ X8_v16+10]");
+							bool flag = (nint)0 == 0;
+							object obj14 = !flag;
+							if (obj14 == null)
+							{
+								object obj15 = default;
+								Func<System.__Canon, System.__Canon> func = new Func<System.__Canon, System.__Canon>(obj12, (IntPtr)obj15);
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5190]");
+								obj15 = 0;
+								object obj16 = obj10;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v566 @ X8_v69+98]");
+								object obj17 = 0;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v566 @ X8_v69+98]");
+								object obj18 = (nint)0 + (nint)16;
+								Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+								callback = func;
+							}
+							DynValue value5 = Callback((Func<CallbackArguments, DynValue>)(object)callback);
+							if (obj7 != null)
+							{
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5210]");
+								object key6 = 0;
+								((Table)obj7).set_Item(key5, (object)value5);
+								object obj19 = obj10;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v576 @ X8_v18+98]");
+								object obj20 = 0;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v577 @ X8_v19+18]");
+								Func<System.__Canon, System.__Canon> callback2 = (Func<System.__Canon, System.__Canon>)0;
+								Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v577 @ X8_v19+18]");
+								bool flag2 = (nint)0 == 0;
+								object obj21 = !flag2;
+								if (obj21 == null)
+								{
+									object obj22 = default;
+									Func<System.__Canon, System.__Canon> func2 = new Func<System.__Canon, System.__Canon>(obj20, (IntPtr)obj22);
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51A0]");
+									obj22 = 0;
+									object obj23 = obj10;
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v605 @ X8_v65+98]");
+									object obj24 = 0;
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v605 @ X8_v65+98]");
+									object obj25 = (nint)0 + (nint)24;
+									Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+									callback2 = func2;
+								}
+								DynValue value6 = Callback((Func<CallbackArguments, DynValue>)(object)callback2);
+								if (obj7 != null)
+								{
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51C8]");
+									object obj26 = 0;
+									((Table)obj7).set_Item(key6, (object)value6);
+									Func<System.__Canon, System.__Canon> callback3 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj26);
+									DynValue value7 = Callback((Func<CallbackArguments, DynValue>)(object)callback3);
+									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+									if ((nint)0 != 0)
+									{
+										Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5290]");
+										object key7 = 0;
+										Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51D0]");
+										object obj27 = 0;
+										Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+										((Table)0).set_Item(key7, (object)value7);
+										Func<System.__Canon, System.__Canon> callback4 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj27);
+										DynValue value8 = Callback((Func<CallbackArguments, DynValue>)(object)callback4);
+										Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+										if ((nint)0 != 0)
+										{
+											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5298]");
+											object key8 = 0;
+											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51D8]");
+											object obj28 = 0;
+											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+											((Table)0).set_Item(key8, (object)value8);
+											Func<System.__Canon, System.__Canon> callback5 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj28);
+											DynValue value9 = Callback((Func<CallbackArguments, DynValue>)(object)callback5);
+											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+											if ((nint)0 != 0)
+											{
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5220]");
+												object key9 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51E0]");
+												object obj29 = 0;
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+												((Table)0).set_Item(key9, (object)value9);
+												Func<System.__Canon, System.__Canon> callback6 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj29);
+												DynValue value10 = Callback((Func<CallbackArguments, DynValue>)(object)callback6);
+												Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+												if ((nint)0 != 0)
+												{
+													Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5200]");
+													object key10 = 0;
+													Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51E8]");
+													object obj30 = 0;
+													Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+													((Table)0).set_Item(key10, (object)value10);
+													Func<System.__Canon, System.__Canon> callback7 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj30);
+													DynValue value11 = Callback((Func<CallbackArguments, DynValue>)(object)callback7);
+													Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+													if ((nint)0 != 0)
+													{
+														Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5230]");
+														object key11 = 0;
+														Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51F0]");
+														object obj31 = 0;
+														Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+														((Table)0).set_Item(key11, (object)value11);
+														Func<System.__Canon, System.__Canon> callback8 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj31);
+														DynValue value12 = Callback((Func<CallbackArguments, DynValue>)(object)callback8);
+														Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+														if ((nint)0 != 0)
+														{
+															Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5258]");
+															object key12 = 0;
+															Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51F8]");
+															object obj32 = 0;
+															Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+															((Table)0).set_Item(key12, (object)value12);
+															Func<System.__Canon, System.__Canon> callback9 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj32);
+															DynValue value13 = Callback((Func<CallbackArguments, DynValue>)(object)callback9);
+															Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+															if ((nint)0 != 0)
+															{
+																Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5218]");
+																object key13 = 0;
+																Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5288]");
+																object key14 = 0;
+																Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+20]");
+																((Table)0).set_Item(key13, (object)value13);
+																object obj33 = obj10;
+																Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v693 @ X8_v35+98]");
+																object obj34 = 0;
+																Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v694 @ X8_v36+20]");
+																Func<System.__Canon, System.__Canon> callback10 = (Func<System.__Canon, System.__Canon>)0;
+																Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v694 @ X8_v36+20]");
+																bool flag3 = (nint)0 == 0;
+																object obj35 = !flag3;
+																if (obj35 == null)
+																{
+																	object obj36 = default;
+																	Func<System.__Canon, System.__Canon> func3 = new Func<System.__Canon, System.__Canon>(obj34, (IntPtr)obj36);
+																	Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51A8]");
+																	obj36 = 0;
+																	object obj37 = obj10;
+																	Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v713 @ X8_v61+98]");
+																	object obj38 = 0;
+																	Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v713 @ X8_v61+98]");
+																	object obj39 = (nint)0 + (nint)32;
+																	Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																	callback10 = func3;
+																}
+																DynValue value14 = Callback((Func<CallbackArguments, DynValue>)(object)callback10);
+																if (obj7 != null)
+																{
+																	Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51B0]");
+																	object obj40 = 0;
+																	((Table)obj7).set_Item(key14, (object)value14);
+																	Func<System.__Canon, System.__Canon> callback11 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj40);
+																	DynValue value15 = Callback((Func<CallbackArguments, DynValue>)(object)callback11);
+																	if (table3 != null)
+																	{
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5240]");
+																		object key15 = 0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51B8]");
+																		object obj41 = 0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5280]");
+																		object key16 = 0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5228]");
+																		object key17 = 0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD51C0]");
+																		object obj42 = 0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5278]");
+																		object key18 = 0;
+																		table3.set_Item(key15, (object)value15);
+																		Func<System.__Canon, System.__Canon> callback12 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj41);
+																		DynValue value16 = Callback((Func<CallbackArguments, DynValue>)(object)callback12);
+																		table3.set_Item(key16, (object)value16);
+																		object obj43 = obj10;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v749 @ X8_v40+98]");
+																		object obj44 = 0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v751 @ X8_v41+28]");
+																		Func<System.__Canon, System.__Canon> callback13 = (Func<System.__Canon, System.__Canon>)0;
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v751 @ X8_v41+28]");
+																		bool flag4 = (nint)0 == 0;
+																		object obj45 = !flag4;
+																		if (obj45 == null)
+																		{
+																			object obj46 = default;
+																			Func<System.__Canon, System.__Canon> func4 = new Func<System.__Canon, System.__Canon>(obj44, (IntPtr)obj46);
+																			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5198]");
+																			obj46 = 0;
+																			object obj47 = obj10;
+																			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v778 @ X8_v57+98]");
+																			object obj48 = 0;
+																			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v778 @ X8_v57+98]");
+																			object obj49 = (nint)0 + (nint)40;
+																			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																			callback13 = func4;
+																		}
+																		DynValue value17 = Callback((Func<CallbackArguments, DynValue>)(object)callback13);
+																		table3.set_Item(key17, (object)value17);
+																		Func<System.__Canon, System.__Canon> callback14 = new Func<System.__Canon, System.__Canon>(obj2, (IntPtr)obj42);
+																		DynValue value18 = Callback((Func<CallbackArguments, DynValue>)(object)callback14);
+																		table3.set_Item(key18, (object)value18);
+																		Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+10]");
+																		if ((nint)0 != 0)
+																		{
+																			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v62 @ X0_v3 (System.Object)+10]");
+																			object obj50 = (nint)0 + (nint)24;
+																			obj50 = obj7;
+																			Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																			if (obj6 != null)
+																			{
+																				object obj51 = obj6 + 32;
+																				obj51 = table3;
+																				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																				Script script = vm;
+																				if (vm != null && script.m_GlobalTable != null)
+																				{
+																					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5270]");
+																					object key19 = 0;
+																					Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5108]");
+																					object obj52 = 0;
+																					DynValue function = script.m_GlobalTable.Get((string)key19);
+																					Cpp2ILHelpers.NoteDecompilerIssue("Unknown call target operand: \"SzArrayNew\"");
+																					DynValue dynValue = DynValue.NewTable((Table)obj7);
+																					DynValue[] array = default;
+																					if (array != null)
+																					{
+																						if (array.Length != 0)
+																						{
+																							object obj53 = array + 32;
+																							obj53 = dynValue;
+																							Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																							DynValue dynValue2 = DynValue.NewTable(table3);
+																							Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v258 @ X26_v16-8]");
+																							object obj54 = 0 & 0xFFFFFFFEL;
+																							if (obj54 != null)
+																							{
+																								object obj55 = array + 40;
+																								obj55 = dynValue2;
+																								Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																								DynValue dynValue3 = vm.Call(function, array);
+																								Script script2 = vm;
+																								if (vm != null && script2.m_GlobalTable != null)
+																								{
+																									Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5248]");
+																									object key20 = 0;
+																									DynValue function2 = script2.m_GlobalTable.Get((string)key20);
+																									Cpp2ILHelpers.NoteDecompilerIssue("Unknown call target operand: \"SzArrayNew\"");
+																									DynValue dynValue4 = DynValue.NewTable((Table)obj7);
+																									DynValue[] array2 = default;
+																									if (array2 != null)
+																									{
+																										if (array2.Length != 0)
+																										{
+																											object obj56 = array2 + 32;
+																											obj56 = dynValue4;
+																											Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																											DynValue dynValue5 = DynValue.NewTable(table3);
+																											Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [v358 @ X24_v22-8]");
+																											object obj57 = 0 & 0xFFFFFFFEL;
+																											if (obj57 != null)
+																											{
+																												object obj58 = array2 + 40;
+																												obj58 = dynValue5;
+																												Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+																												DynValue dynValue6 = vm.Call(function2, array2);
+																												return (Flags)obj6;
+																											}
+																										}
+																										goto IL_0eaa;
+																									}
+																								}
+																								goto IL_0e9c;
+																							}
+																						}
+																						goto IL_0eaa;
+																					}
+																				}
+																			}
+																		}
+																	}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		goto IL_0e9c;
+		IL_0eaa:
+		return (Flags)(object)new IndexOutOfRangeException();
+		IL_0e9c:
+		NullReferenceException ex = new NullReferenceException();
+		goto IL_0eaa;
+	}
+
+	public void End(Flags flags, bool stopped)
+	{
+		//IL_006d: Expected Obj, but got I
+		//IL_007d: Expected Obj, but got I
+		//IL_00df: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00e4: Expected Obj, but got Unknown
+		//IL_0116: Unknown result type (might be due to invalid IL or missing references)
+		//IL_011b: Expected Obj, but got Unknown
+		if (flags == null)
+		{
+			return;
+		}
+		flags.stopped = stopped;
+		Script script = vm;
+		if (vm != null && script.m_GlobalTable != null)
+		{
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD52A0]");
+			object key = 0;
+			Cpp2ILHelpers.NoteDecompilerIssue("Unmanaged memory load: [1DD5108]");
+			object obj = 0;
+			DynValue function = script.m_GlobalTable.Get((string)key);
+			Cpp2ILHelpers.NoteDecompilerIssue("Unknown call target operand: \"SzArrayNew\"");
+			DynValue dynValue = DynValue.NewTable(flags.actor);
+			DynValue[] array = default;
+			if (array != null)
+			{
+				object obj2 = array + 32;
+				obj2 = dynValue;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+				DynValue dynValue2 = DynValue.NewTable(flags.task);
+				object obj3 = array + 40;
+				obj3 = dynValue2;
+				Cpp2ILHelpers.NoteDecompilerIssue("Method not found @BA05C4");
+				DynValue dynValue3 = vm.Call(function, array);
+				flags.hidden = false;
+				flags.immune = false;
+				return;
+			}
+		}
+		NullReferenceException ex = new NullReferenceException();
+		throw new IndexOutOfRangeException();
+	}
+}

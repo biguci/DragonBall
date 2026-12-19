@@ -1,0 +1,14 @@
+{
+  "cpp2il-metadata.log": {
+    "sha256": "bad809cab35b66e95921969af492bc36673ba3cc334f21dab30db88648a5d79a",
+    "bytes": 2026
+  },
+  "cpp2il-signatures.log": {
+    "sha256": "a0c888b8270a808e932d514d6160b56d52f5ba4839e225a6065c949ec860ab4c",
+    "bytes": 2121
+  },
+  "cpp2il-recovery.log": {
+    "sha256": "17add1769ceaa2d25bd348f7ee7787476a923b7d59e98cf8163bd10e449be70a",
+    "bytes": 2295
+  }
+}

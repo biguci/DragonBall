@@ -1,0 +1,8 @@
+{
+  "package": "MoonSharp",
+  "version": "2.0.0.0",
+  "framework": "net40-client",
+  "bytes": 366592,
+  "sha256": "1db76110f21698639f55d28e21bddb536c0c497ceb741dee49fedcca9bcd1588",
+  "source": "https://api.nuget.org/v3-flatcontainer/moonsharp/2.0.0/moonsharp.2.0.0.nupkg"
+}

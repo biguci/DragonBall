@@ -1,0 +1,144 @@
+[
+  {
+    "class": "OriginalLayout",
+    "constructor": {
+      "owner": "OriginalLayout",
+      "method": ".ctor",
+      "RVA": 15212128,
+      "Offset": 15195744,
+      "Length": 8
+    },
+    "native_sha256": "7c058025d6f6ebeeb28797eba4988237023f92feb5abd8d9cf6fe0cde053cde4",
+    "instructions": [
+      [
+        "mov",
+        "x1, xzr"
+      ],
+      [
+        "b",
+        "#0x18c31cc"
+      ]
+    ]
+  },
+  {
+    "class": "OriginalNode",
+    "constructor": {
+      "owner": "OriginalNode",
+      "method": ".ctor",
+      "RVA": 15212136,
+      "Offset": 15195752,
+      "Length": 8
+    },
+    "native_sha256": "54595956fc5c49aca76d2177fd07192dd4262507288221b789e2a98bb42ac4cd",
+    "instructions": [
+      [
+        "mov",
+        "x1, xzr"
+      ],
+      [
+        "b",
+        "#0x18c31cc"
+      ]
+    ]
+  },
+  {
+    "class": "OriginalMailAttachment14",
+    "constructor": {
+      "owner": "OriginalMailAttachment14",
+      "method": ".ctor",
+      "RVA": 15096544,
+      "Offset": 15080160,
+      "Length": 8
+    },
+    "native_sha256": "9870301ca1de31ff1e68a9b9c6f57c23d4a75fbb4d5b175349c995f17ace2816",
+    "instructions": [
+      [
+        "mov",
+        "x1, xzr"
+      ],
+      [
+        "b",
+        "#0x18c31cc"
+      ]
+    ]
+  },
+  {
+    "class": "OriginalSummon141",
+    "constructor": {
+      "owner": "OriginalSummon141",
+      "method": ".ctor",
+      "RVA": 15129744,
+      "Offset": 15113360,
+      "Length": 8
+    },
+    "native_sha256": "83d10cc9fea3290c8f8b6b806234dace0ab982cd7d5d94492b5fe58ec467c6e5",
+    "instructions": [
+      [
+        "mov",
+        "x1, xzr"
+      ],
+      [
+        "b",
+        "#0x18c31cc"
+      ]
+    ]
+  },
+  {
+    "class": "PetOwn15",
+    "constructor": {
+      "owner": "PetOwn15",
+      "method": ".ctor",
+      "RVA": 15240408,
+      "Offset": 15224024,
+      "Length": 16
+    },
+    "native_sha256": "fc8280ac09f49db05d44e29aa3355ddcdb8551417c7d9de515a9c528f7efb665",
+    "instructions": [
+      [
+        "mov",
+        "w8, #1"
+      ],
+      [
+        "mov",
+        "x1, xzr"
+      ],
+      [
+        "str",
+        "w8, [x0, #0x14]"
+      ],
+      [
+        "b",
+        "#0x18c31cc"
+      ]
+    ]
+  },
+  {
+    "class": "RuneLv15",
+    "constructor": {
+      "owner": "RuneLv15",
+      "method": ".ctor",
+      "RVA": 15240592,
+      "Offset": 15224208,
+      "Length": 16
+    },
+    "native_sha256": "3648f693d43afb32ac7c0cd6273a0901477c7dbc25458abe89c064792a83fd82",
+    "instructions": [
+      [
+        "mov",
+        "w8, #1"
+      ],
+      [
+        "mov",
+        "x1, xzr"
+      ],
+      [
+        "str",
+        "w8, [x0, #0x14]"
+      ],
+      [
+        "b",
+        "#0x18c31cc"
+      ]
+    ]
+  }
+]

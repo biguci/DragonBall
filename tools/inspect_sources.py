@@ -29,9 +29,18 @@ def main():
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     pe = dnfile.dnPE(str(args.dll))
+    parents = {id(n.NestedClass.row): n.EnclosingClass.row for n in pe.net.mdtables.NestedClass}
+
+    def qualified_name(entry):
+        parent = parents.get(id(entry))
+        if parent is not None:
+            return qualified_name(parent) + "+" + str(entry.TypeName)
+        namespace = str(entry.TypeNamespace)
+        return (namespace + "." if namespace else "") + str(entry.TypeName)
+
     managed = {}
     for entry in pe.net.mdtables.TypeDef:
-        name = str(entry.TypeName)
+        name = qualified_name(entry)
         managed[name] = {
             "namespace": str(entry.TypeNamespace),
             "methods": [{"name": str(m.row.Name), "signature_hex": m.row.Signature.value.hex()}

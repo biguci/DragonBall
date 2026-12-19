@@ -1,0 +1,47 @@
+{
+  "scope": "Metadata container re-encoding only; not an engine or gameplay downgrade",
+  "files": [
+    {
+      "file": "globalgamemanagers",
+      "source_parts": [
+        "assets/bin/Data/globalgamemanagers"
+      ],
+      "source_sha256": "d5c825597f6834230d1afd8320985ac9aa32a3a677a81b7ca6a06cdf062ccfa6",
+      "converted_sha256": "b5979f889c0c80254f385889c25b7ec6e45c51bd67f9cd1d753df49870922808",
+      "object_count": 20,
+      "payloads_unchanged": true
+    },
+    {
+      "file": "globalgamemanagers.assets",
+      "source_parts": [
+        "assets/bin/Data/globalgamemanagers.assets.split0",
+        "assets/bin/Data/globalgamemanagers.assets.split1",
+        "assets/bin/Data/globalgamemanagers.assets.split2"
+      ],
+      "source_sha256": "7d43a557463216c7a5428b2d23051d0e733d610842550d357c2dacc9a91f7fd6",
+      "converted_sha256": "67fc1a7ba8c8c92841f227d46cb2e7bcc08550cf41a33c910e5d9832cd13e894",
+      "object_count": 196,
+      "payloads_unchanged": true
+    },
+    {
+      "file": "level0",
+      "source_parts": [
+        "assets/bin/Data/level0"
+      ],
+      "source_sha256": "87bcd32e65105139cc5128ee61f261eaf884bb75e13a311e724dc662bc9eafcc",
+      "converted_sha256": "467891db4bb141e549daaaffda6b46f7b640841ce485ddb8b0679414e88a1e05",
+      "object_count": 10,
+      "payloads_unchanged": true
+    },
+    {
+      "file": "sharedassets0.assets",
+      "source_parts": [
+        "assets/bin/Data/sharedassets0.assets"
+      ],
+      "source_sha256": "36a7678f519316d00e763b553f9a071ed1c1a4135153517dcb6955b95abc8f90",
+      "converted_sha256": "c37e0fbf88bbef99f25b9f5b7e64089e3aa469110fadf4a5b47049535d35ec07",
+      "object_count": 4,
+      "payloads_unchanged": true
+    }
+  ]
+}

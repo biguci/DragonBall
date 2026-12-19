@@ -1,0 +1,97 @@
+{
+  "restored_classes": [
+    "OriginalBattleLua15",
+    "OriginalCombatRules",
+    "OriginalLayout",
+    "OriginalNode",
+    "OriginalMailAttachment14",
+    "OriginalSummon141",
+    "PetOwn15",
+    "RuneLv15"
+  ],
+  "native_methods": [
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "Callback",
+      "RVA": 15020752,
+      "Offset": 15004368,
+      "Length": 232
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": ".ctor",
+      "RVA": 15020992,
+      "Offset": 15004608,
+      "Length": 696
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "get_CritMultiplier",
+      "RVA": 15021688,
+      "Offset": 15005304,
+      "Length": 124
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "get_AttackMp",
+      "RVA": 15021812,
+      "Offset": 15005428,
+      "Length": 156
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "get_KillMp",
+      "RVA": 15021968,
+      "Offset": 15005584,
+      "Length": 160
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "Formula",
+      "RVA": 15022128,
+      "Offset": 15005744,
+      "Length": 1560
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "Begin",
+      "RVA": 15023696,
+      "Offset": 15007312,
+      "Length": 2812
+    },
+    {
+      "owner": "OriginalBattleLua15",
+      "method": "End",
+      "RVA": 15026524,
+      "Offset": 15010140,
+      "Length": 328
+    },
+    {
+      "owner": "OriginalCombatRules",
+      "method": "StageSlots",
+      "RVA": 15039520,
+      "Offset": 15023136,
+      "Length": 176
+    },
+    {
+      "owner": "OriginalCombatRules",
+      "method": "PvpPlayerSlots",
+      "RVA": 15039696,
+      "Offset": 15023312,
+      "Length": 184
+    },
+    {
+      "owner": "OriginalCombatRules",
+      "method": "PvpEnemySlots",
+      "RVA": 15039880,
+      "Offset": 15023496,
+      "Length": 176
+    }
+  ],
+  "reviewed_behavior": "Bridge reconstructed against native field writes, callback literals and compiler-generated callbacks; formula and lifecycle checked with actual MoonSharp 2.0.0.0. Not a proof of whole-game equivalence.",
+  "csharp_checks": 21,
+  "vector_slots_checked": 15,
+  "unity_editor_compilation": false,
+  "ios_build": false,
+  "remaining_startup_class_methods": 1636
+}

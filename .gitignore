@@ -12,3 +12,7 @@ __pycache__/
 **/UserSettings/
 **/Builds/
 .publication/
+*.ulf
+*.alf
+*.p12
+*.mobileprovision

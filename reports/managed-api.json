@@ -12877,7 +12877,7 @@
       "FE51C427CB8FEA992FFBE27BFD6CD58376D9C627A1679F100F21E00941A66452"
     ]
   },
-  "AndroidSkill15Row": {
+  "OriginalOnlyNavigation+AndroidSkill15Row": {
     "namespace": "",
     "methods": [
       {
@@ -12893,7 +12893,7 @@
       "desc"
     ]
   },
-  "AndroidSkill15Table": {
+  "OriginalOnlyNavigation+AndroidSkill15Table": {
     "namespace": "",
     "methods": [
       {
@@ -12905,7 +12905,7 @@
       "skills"
     ]
   },
-  "PHero17": {
+  "OriginalOnlyNavigation+PHero17": {
     "namespace": "",
     "methods": [
       {
@@ -12926,7 +12926,7 @@
       "eqrf"
     ]
   },
-  "PTeam17": {
+  "OriginalOnlyNavigation+PTeam17": {
     "namespace": "",
     "methods": [
       {
@@ -12948,7 +12948,7 @@
       "heroes"
     ]
   },
-  "WbRow112": {
+  "OriginalOnlyNavigation+WbRow112": {
     "namespace": "",
     "methods": [
       {
@@ -12961,7 +12961,7 @@
       "dmg"
     ]
   },
-  "WbKill113": {
+  "OriginalOnlyNavigation+WbKill113": {
     "namespace": "",
     "methods": [
       {
@@ -12975,7 +12975,7 @@
       "level"
     ]
   },
-  "Wb112": {
+  "OriginalOnlyNavigation+Wb112": {
     "namespace": "",
     "methods": [
       {
@@ -13006,7 +13006,7 @@
       "kills"
     ]
   },
-  "Bonus113": {
+  "OriginalOnlyNavigation+Bonus113": {
     "namespace": "",
     "methods": [
       {
@@ -13026,7 +13026,7 @@
       "v"
     ]
   },
-  "UsRow113": {
+  "OriginalOnlyNavigation+UsRow113": {
     "namespace": "",
     "methods": [
       {
@@ -13044,7 +13044,7 @@
       "donor"
     ]
   },
-  "UsRes113": {
+  "OriginalOnlyNavigation+UsRes113": {
     "namespace": "",
     "methods": [
       {
@@ -13063,7 +13063,7 @@
       "list"
     ]
   },
-  "UsReq113": {
+  "OriginalOnlyNavigation+UsReq113": {
     "namespace": "",
     "methods": [
       {
@@ -13077,7 +13077,7 @@
       "star"
     ]
   },
-  "ReportReq113": {
+  "OriginalOnlyNavigation+ReportReq113": {
     "namespace": "",
     "methods": [
       {
@@ -13090,7 +13090,7 @@
       "text"
     ]
   },
-  "HolidayCell15": {
+  "OriginalOnlyNavigation+HolidayCell15": {
     "namespace": "",
     "methods": [
       {
@@ -13104,7 +13104,7 @@
       "max"
     ]
   },
-  "Holiday15": {
+  "OriginalOnlyNavigation+Holiday15": {
     "namespace": "",
     "methods": [
       {
@@ -13119,7 +13119,7 @@
       "cells"
     ]
   },
-  "Layer": {
+  "OriginalOnlyNavigation+Layer": {
     "namespace": "",
     "methods": [
       {
@@ -13128,17 +13128,13 @@
       }
     ],
     "fields": [
-      "n",
-      "img",
-      "r",
-      "frames",
-      "size",
-      "tint",
-      "parts",
-      "seed"
+      "name",
+      "root",
+      "view",
+      "popup"
     ]
   },
-  "Piece14": {
+  "OriginalOnlyNavigation+Piece14": {
     "namespace": "",
     "methods": [
       {
@@ -13152,7 +13148,7 @@
       "need"
     ]
   },
-  "PieceList14": {
+  "OriginalOnlyNavigation+PieceList14": {
     "namespace": "",
     "methods": [
       {
@@ -13164,7 +13160,7 @@
       "items"
     ]
   },
-  "RankRow14": {
+  "OriginalOnlyNavigation+RankRow14": {
     "namespace": "",
     "methods": [
       {
@@ -13185,7 +13181,7 @@
       "name"
     ]
   },
-  "RankRes14": {
+  "OriginalOnlyNavigation+RankRes14": {
     "namespace": "",
     "methods": [
       {
@@ -13198,7 +13194,7 @@
       "list"
     ]
   },
-  "Reward": {
+  "OriginalOnlyNavigation+Reward": {
     "namespace": "",
     "methods": [
       {
@@ -13208,12 +13204,13 @@
     ],
     "fields": [
       "id",
+      "photo",
+      "star",
       "count",
-      "weight",
-      "hero"
+      "name"
     ]
   },
-  "FInfo18": {
+  "OriginalOnlyNavigation+FInfo18": {
     "namespace": "",
     "methods": [
       {
@@ -13238,7 +13235,7 @@
       "msg"
     ]
   },
-  "FMine18": {
+  "OriginalOnlyNavigation+FMine18": {
     "namespace": "",
     "methods": [
       {
@@ -13264,7 +13261,7 @@
       "black"
     ]
   },
-  "FList18": {
+  "OriginalOnlyNavigation+FList18": {
     "namespace": "",
     "methods": [
       {
@@ -13278,7 +13275,7 @@
       "list"
     ]
   },
-  "PmRow18": {
+  "OriginalOnlyNavigation+PmRow18": {
     "namespace": "",
     "methods": [
       {
@@ -13295,7 +13292,7 @@
       "text"
     ]
   },
-  "PmList18": {
+  "OriginalOnlyNavigation+PmList18": {
     "namespace": "",
     "methods": [
       {
@@ -13311,7 +13308,7 @@
       "list"
     ]
   },
-  "ChatRow18": {
+  "OriginalOnlyNavigation+ChatRow18": {
     "namespace": "",
     "methods": [
       {
@@ -13331,7 +13328,7 @@
       "text"
     ]
   },
-  "ChatList18": {
+  "OriginalOnlyNavigation+ChatList18": {
     "namespace": "",
     "methods": [
       {
@@ -13349,7 +13346,7 @@
       "list"
     ]
   },
-  "FReq18": {
+  "OriginalOnlyNavigation+FReq18": {
     "namespace": "",
     "methods": [
       {
@@ -13364,7 +13361,7 @@
       "ch"
     ]
   },
-  "Goal12": {
+  "OriginalOnlyNavigation+Goal12": {
     "namespace": "",
     "methods": [
       {
@@ -13383,7 +13380,7 @@
       "closed"
     ]
   },
-  "Applicant15": {
+  "OriginalOnlyNavigation+Applicant15": {
     "namespace": "",
     "methods": [
       {
@@ -13398,7 +13395,7 @@
       "icon"
     ]
   },
-  "UMember17": {
+  "OriginalOnlyNavigation+UMember17": {
     "namespace": "",
     "methods": [
       {
@@ -13419,7 +13416,7 @@
       "name"
     ]
   },
-  "UInfo17": {
+  "OriginalOnlyNavigation+UInfo17": {
     "namespace": "",
     "methods": [
       {
@@ -13444,7 +13441,7 @@
       "leader"
     ]
   },
-  "UMine17": {
+  "OriginalOnlyNavigation+UMine17": {
     "namespace": "",
     "methods": [
       {
@@ -13466,7 +13463,7 @@
       "myReqs"
     ]
   },
-  "UTong17": {
+  "OriginalOnlyNavigation+UTong17": {
     "namespace": "",
     "methods": [
       {
@@ -13487,7 +13484,7 @@
       "purpose"
     ]
   },
-  "UList17": {
+  "OriginalOnlyNavigation+UList17": {
     "namespace": "",
     "methods": [
       {
@@ -13504,7 +13501,7 @@
       "tongs"
     ]
   },
-  "UReq17": {
+  "OriginalOnlyNavigation+UReq17": {
     "namespace": "",
     "methods": [
       {
@@ -13525,7 +13522,7 @@
       "text"
     ]
   },
-  "Doc10": {
+  "OriginalOnlyNavigation+Doc10": {
     "namespace": "",
     "methods": [
       {
@@ -13539,7 +13536,7 @@
       "partnerRebirthPct"
     ]
   },
-  "Stat11": {
+  "OriginalOnlyNavigation+Stat11": {
     "namespace": "",
     "methods": [
       {
@@ -13552,7 +13549,7 @@
       "v"
     ]
   },
-  "Hollow11": {
+  "OriginalOnlyNavigation+Hollow11": {
     "namespace": "",
     "methods": [
       {
@@ -13573,7 +13570,7 @@
       "road"
     ]
   },
-  "Doc11": {
+  "OriginalOnlyNavigation+Doc11": {
     "namespace": "",
     "methods": [
       {
@@ -13586,7 +13583,7 @@
       "hollow"
     ]
   },
-  "Grade13": {
+  "OriginalOnlyNavigation+Grade13": {
     "namespace": "",
     "methods": [
       {
@@ -13601,7 +13598,7 @@
       "gold"
     ]
   },
-  "Level13": {
+  "OriginalOnlyNavigation+Level13": {
     "namespace": "",
     "methods": [
       {
@@ -13615,7 +13612,7 @@
       "teamExp"
     ]
   },
-  "Doc13": {
+  "OriginalOnlyNavigation+Doc13": {
     "namespace": "",
     "methods": [
       {
@@ -13628,7 +13625,7 @@
       "levels"
     ]
   },
-  "Material141": {
+  "OriginalOnlyNavigation+Material141": {
     "namespace": "",
     "methods": [
       {
@@ -13642,7 +13639,7 @@
       "gold"
     ]
   },
-  "Data141": {
+  "OriginalOnlyNavigation+Data141": {
     "namespace": "",
     "methods": [
       {
@@ -13654,7 +13651,7 @@
       "materials"
     ]
   },
-  "StoryLine14": {
+  "OriginalOnlyNavigation+StoryLine14": {
     "namespace": "",
     "methods": [
       {
@@ -13670,7 +13667,7 @@
       "text"
     ]
   },
-  "StoryStage14": {
+  "OriginalOnlyNavigation+StoryStage14": {
     "namespace": "",
     "methods": [
       {
@@ -13683,7 +13680,7 @@
       "lines"
     ]
   },
-  "StoryDoc14": {
+  "OriginalOnlyNavigation+StoryDoc14": {
     "namespace": "",
     "methods": [
       {
@@ -13695,7 +13692,7 @@
       "stages"
     ]
   },
-  "PetMachine15": {
+  "OriginalOnlyNavigation+PetMachine15": {
     "namespace": "",
     "methods": [
       {
@@ -13713,7 +13710,7 @@
       "points"
     ]
   },
-  "RuneExpRow15": {
+  "OriginalOnlyNavigation+RuneExpRow15": {
     "namespace": "",
     "methods": [
       {
@@ -13727,7 +13724,7 @@
       "exp"
     ]
   },
-  "RuneFeed15": {
+  "OriginalOnlyNavigation+RuneFeed15": {
     "namespace": "",
     "methods": [
       {
@@ -13741,7 +13738,7 @@
       "cat"
     ]
   },
-  "RuneExpDoc15": {
+  "OriginalOnlyNavigation+RuneExpDoc15": {
     "namespace": "",
     "methods": [
       {
@@ -13754,7 +13751,7 @@
       "feed"
     ]
   },
-  "ZcCell15": {
+  "OriginalOnlyNavigation+ZcCell15": {
     "namespace": "",
     "methods": [
       {
@@ -13769,7 +13766,7 @@
       "star"
     ]
   },
-  "HeroStat": {
+  "OriginalOnlyNavigation+HeroStat": {
     "namespace": "",
     "methods": [
       {
@@ -13787,7 +13784,7 @@
       "power"
     ]
   },
-  "Pull": {
+  "OriginalOnlyNavigation+Pull": {
     "namespace": "",
     "methods": [
       {
@@ -13800,7 +13797,7 @@
       "item"
     ]
   },
-  "AdvReward": {
+  "OriginalOnlyNavigation+AdvReward": {
     "namespace": "",
     "methods": [
       {
@@ -13815,7 +13812,7 @@
       "crit"
     ]
   },
-  "Prize": {
+  "OriginalOnlyNavigation+Prize": {
     "namespace": "",
     "methods": [
       {
@@ -13833,7 +13830,7 @@
       "big"
     ]
   },
-  "Good7": {
+  "OriginalOnlyNavigation+Good7": {
     "namespace": "",
     "methods": [
       {
@@ -13849,7 +13846,7 @@
       "limit"
     ]
   },
-  "TrainTable7": {
+  "OriginalOnlyNavigation+TrainTable7": {
     "namespace": "",
     "methods": [
       {
@@ -13864,7 +13861,7 @@
       "hpExp"
     ]
   },
-  "Train2Table110": {
+  "OriginalOnlyNavigation+Train2Table110": {
     "namespace": "",
     "methods": [
       {
@@ -13878,7 +13875,7 @@
       "hp"
     ]
   },
-  "Member8": {
+  "OriginalOnlyNavigation+Member8": {
     "namespace": "",
     "methods": [
       {
@@ -13897,7 +13894,7 @@
       "job"
     ]
   },
-  "Foe8": {
+  "OriginalOnlyNavigation+Foe8": {
     "namespace": "",
     "methods": [
       {
@@ -13915,7 +13912,7 @@
       "stars"
     ]
   },
-  "PvpFoe91": {
+  "OriginalOnlyNavigation+PvpFoe91": {
     "namespace": "",
     "methods": [
       {
@@ -13945,7 +13942,7 @@
       "fresh112"
     ]
   },
-  "Nature93": {
+  "OriginalOnlyNavigation+Nature93": {
     "namespace": "",
     "methods": [
       {
@@ -13962,7 +13959,7 @@
       "descs"
     ]
   },
-  "Refine93": {
+  "OriginalOnlyNavigation+Refine93": {
     "namespace": "",
     "methods": [
       {
@@ -13975,7 +13972,7 @@
       "cost"
     ]
   },
-  "Doc93": {
+  "OriginalOnlyNavigation+Doc93": {
     "namespace": "",
     "methods": [
       {
@@ -13989,7 +13986,7 @@
       "natures"
     ]
   },
-  "Stat93": {
+  "OriginalOnlyNavigation+Stat93": {
     "namespace": "",
     "methods": [
       {
@@ -14004,7 +14001,7 @@
       "dealt"
     ]
   },
-  "<>c": {
+  "OriginalOnlyNavigation+<>c": {
     "namespace": "",
     "methods": [
       {
@@ -14016,16 +14013,226 @@
         "signature_hex": "200001"
       },
       {
-        "name": "<Heroes>b__7_2",
+        "name": "<SellMany113>b__181_0",
+        "signature_hex": "200208128a34128a34"
+      },
+      {
+        "name": "<SevenStart113>b__184_0",
+        "signature_hex": "20010208"
+      },
+      {
+        "name": "<SevenWeekPiece113>b__189_0",
+        "signature_hex": "200208128238128238"
+      },
+      {
+        "name": "<ChatZ113>b__195_0",
+        "signature_hex": "20020812211221"
+      },
+      {
+        "name": "<Spar113>b__219_1",
+        "signature_hex": "200115120d011282dc02"
+      },
+      {
+        "name": "<HaloDonate113>b__251_0",
+        "signature_hex": "200208128a34128a34"
+      },
+      {
+        "name": "<Shop18>b__328_1",
+        "signature_hex": "20000e"
+      },
+      {
+        "name": "<FameKey18>b__341_0",
+        "signature_hex": "20010208"
+      },
+      {
+        "name": "<WdhOnline19>b__437_4",
+        "signature_hex": "2002081282f41282f4"
+      },
+      {
+        "name": "<WdhOnline19>b__437_5",
+        "signature_hex": "2002081282f41282f4"
+      },
+      {
+        "name": "<LimitedDraw15>b__559_0",
+        "signature_hex": "20010808"
+      },
+      {
+        "name": "<SwitchBag>b__625_0",
+        "signature_hex": "200208128a34128a34"
+      },
+      {
+        "name": "<SweepResult16>b__818_1",
+        "signature_hex": "2001010e"
+      },
+      {
+        "name": "<RegisterUnion15>b__926_1",
+        "signature_hex": "2002021282340e"
+      },
+      {
+        "name": "<RegisterUnion15>b__926_2",
+        "signature_hex": "2002021282340e"
+      },
+      {
+        "name": "<BindUnionDamageRank15>b__989_0",
+        "signature_hex": "200208151139021282ec0a151139021282ec0a"
+      },
+      {
+        "name": "<BindUnionWarRank15>b__994_0",
+        "signature_hex": "2002081d081d08"
+      },
+      {
+        "name": "<FurnanceSlotEffects14>b__1307_0",
+        "signature_hex": "200102128a08"
+      },
+      {
+        "name": "<Furnace14>b__1308_0",
+        "signature_hex": "200102128a08"
+      },
+      {
+        "name": "<ChooseItem14>b__1310_0",
+        "signature_hex": "200208128a34128a34"
+      },
+      {
+        "name": "<Summon14>b__1344_0",
+        "signature_hex": "200102128a08"
+      },
+      {
+        "name": "<PetRoll15>b__1444_0",
+        "signature_hex": "20010208"
+      },
+      {
+        "name": "<RuneFood15>b__1459_0",
+        "signature_hex": "20020815113902128a340815113902128a3408"
+      },
+      {
+        "name": "<RegisterV5>b__1512_2",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterV5>b__1512_3",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterV5>b__1512_4",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterV5>b__1512_5",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterV5>b__1512_7",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterFeatures>b__1554_1",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterFeatures>b__1554_2",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterFeatures>b__1554_4",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<BindTujianV5>b__1590_1",
+        "signature_hex": "200208128a3c128a3c"
+      },
+      {
+        "name": "<RegisterScreens>b__1633_0",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<RegisterScreens>b__1633_3",
+        "signature_hex": "200101128234"
+      },
+      {
+        "name": "<BindShop7>b__1894_2",
+        "signature_hex": "20000e"
+      },
+      {
+        "name": "<BindShop7>b__1894_3",
+        "signature_hex": "20000e"
+      },
+      {
+        "name": "<BindShop7>b__1894_4",
+        "signature_hex": "20000e"
+      },
+      {
+        "name": "<WishList7>b__1924_0",
+        "signature_hex": "200208128a3c128a3c"
+      },
+      {
+        "name": "<PatrolKey7>b__2003_0",
         "signature_hex": "200102128a3c"
+      },
+      {
+        "name": "<ShowStats93>b__2254_0",
+        "signature_hex": "200102128304"
+      },
+      {
+        "name": "<ShowStats93>b__2254_1",
+        "signature_hex": "200102128304"
+      },
+      {
+        "name": "<ShowStats93>b__2254_2",
+        "signature_hex": "200208128304128304"
+      },
+      {
+        "name": "<ShowStats93>b__2254_3",
+        "signature_hex": "200208128304128304"
       }
     ],
     "fields": [
       "<>9",
-      "<>9__7_2"
+      "<>9__181_0",
+      "<>9__184_0",
+      "<>9__189_0",
+      "<>9__195_0",
+      "<>9__219_1",
+      "<>9__251_0",
+      "<>9__328_1",
+      "<>9__341_0",
+      "<>9__437_4",
+      "<>9__437_5",
+      "<>9__559_0",
+      "<>9__625_0",
+      "<>9__818_1",
+      "<>9__926_1",
+      "<>9__926_2",
+      "<>9__989_0",
+      "<>9__994_0",
+      "<>9__1307_0",
+      "<>9__1308_0",
+      "<>9__1310_0",
+      "<>9__1344_0",
+      "<>9__1444_0",
+      "<>9__1459_0",
+      "<>9__1512_2",
+      "<>9__1512_3",
+      "<>9__1512_4",
+      "<>9__1512_5",
+      "<>9__1512_7",
+      "<>9__1554_1",
+      "<>9__1554_2",
+      "<>9__1554_4",
+      "<>9__1590_1",
+      "<>9__1633_0",
+      "<>9__1633_3",
+      "<>9__1894_2",
+      "<>9__1894_3",
+      "<>9__1894_4",
+      "<>9__1924_0",
+      "<>9__2003_0",
+      "<>9__2254_0",
+      "<>9__2254_1",
+      "<>9__2254_2",
+      "<>9__2254_3"
     ]
   },
-  "<>c__DisplayClass101_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass101_0": {
     "namespace": "",
     "methods": [
       {
@@ -14043,7 +14250,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass1027_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1027_0": {
     "namespace": "",
     "methods": [
       {
@@ -14060,7 +14267,7 @@
       "prevD"
     ]
   },
-  "<>c__DisplayClass1028_0`1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1028_0`1": {
     "namespace": "",
     "methods": [
       {
@@ -14076,7 +14283,7 @@
       "done"
     ]
   },
-  "<>c__DisplayClass102_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass102_0": {
     "namespace": "",
     "methods": [
       {
@@ -14098,7 +14305,7 @@
       "rows"
     ]
   },
-  "<>c__DisplayClass1030_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1030_0": {
     "namespace": "",
     "methods": [
       {
@@ -14115,7 +14322,7 @@
       "done"
     ]
   },
-  "<>c__DisplayClass1031_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1031_0": {
     "namespace": "",
     "methods": [
       {
@@ -14132,7 +14339,7 @@
       "after"
     ]
   },
-  "<>c__DisplayClass1035_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1035_0": {
     "namespace": "",
     "methods": [
       {
@@ -14149,7 +14356,7 @@
       "layout"
     ]
   },
-  "<>c__DisplayClass1038_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1038_0": {
     "namespace": "",
     "methods": [
       {
@@ -14166,7 +14373,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1041_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1041_0": {
     "namespace": "",
     "methods": [
       {
@@ -14192,7 +14399,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1041_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1041_1": {
     "namespace": "",
     "methods": [
       {
@@ -14209,7 +14416,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1044_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1044_0": {
     "namespace": "",
     "methods": [
       {
@@ -14226,7 +14433,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1045_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1045_0": {
     "namespace": "",
     "methods": [
       {
@@ -14251,7 +14458,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1053_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1053_0": {
     "namespace": "",
     "methods": [
       {
@@ -14268,7 +14475,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1054_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1054_0": {
     "namespace": "",
     "methods": [
       {
@@ -14285,7 +14492,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1057_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1057_0": {
     "namespace": "",
     "methods": [
       {
@@ -14307,7 +14514,7 @@
       "myRole"
     ]
   },
-  "<>c__DisplayClass1059_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1059_0": {
     "namespace": "",
     "methods": [
       {
@@ -14328,7 +14535,7 @@
       "pid"
     ]
   },
-  "<>c__DisplayClass1060_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1060_0": {
     "namespace": "",
     "methods": [
       {
@@ -14349,7 +14556,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1061_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1061_0": {
     "namespace": "",
     "methods": [
       {
@@ -14365,7 +14572,7 @@
       "logs"
     ]
   },
-  "<>c__DisplayClass1067_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1067_0": {
     "namespace": "",
     "methods": [
       {
@@ -14382,7 +14589,7 @@
       "prev"
     ]
   },
-  "<>c__DisplayClass1068_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1068_0": {
     "namespace": "",
     "methods": [
       {
@@ -14401,7 +14608,7 @@
       "layout"
     ]
   },
-  "<>c__DisplayClass1078_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1078_0": {
     "namespace": "",
     "methods": [
       {
@@ -14417,7 +14624,7 @@
       "act"
     ]
   },
-  "<>c__DisplayClass1085_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1085_0": {
     "namespace": "",
     "methods": [
       {
@@ -14436,7 +14643,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1091_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1091_0": {
     "namespace": "",
     "methods": [
       {
@@ -14452,7 +14659,7 @@
       "hh"
     ]
   },
-  "<>c__DisplayClass1094_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1094_0": {
     "namespace": "",
     "methods": [
       {
@@ -14470,7 +14677,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1111_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1111_0": {
     "namespace": "",
     "methods": [
       {
@@ -14486,7 +14693,7 @@
       "pp"
     ]
   },
-  "<>c__DisplayClass1111_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1111_1": {
     "namespace": "",
     "methods": [
       {
@@ -14502,7 +14709,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass1126_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1126_0": {
     "namespace": "",
     "methods": [
       {
@@ -14515,7 +14722,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1126_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1126_1": {
     "namespace": "",
     "methods": [
       {
@@ -14532,7 +14739,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1128_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1128_0": {
     "namespace": "",
     "methods": [
       {
@@ -14554,7 +14761,7 @@
       "n"
     ]
   },
-  "<>c__DisplayClass1128_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1128_1": {
     "namespace": "",
     "methods": [
       {
@@ -14571,7 +14778,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1133_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1133_0": {
     "namespace": "",
     "methods": [
       {
@@ -14588,7 +14795,7 @@
       "f"
     ]
   },
-  "<>c__DisplayClass1135_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1135_0": {
     "namespace": "",
     "methods": [
       {
@@ -14606,7 +14813,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1152_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1152_0": {
     "namespace": "",
     "methods": [
       {
@@ -14624,7 +14831,7 @@
       "n"
     ]
   },
-  "<>c__DisplayClass1156_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1156_0": {
     "namespace": "",
     "methods": [
       {
@@ -14647,7 +14854,7 @@
       "name"
     ]
   },
-  "<>c__DisplayClass1157_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1157_0": {
     "namespace": "",
     "methods": [
       {
@@ -14664,7 +14871,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1175_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1175_0": {
     "namespace": "",
     "methods": [
       {
@@ -14682,7 +14889,7 @@
       "h"
     ]
   },
-  "<>c__DisplayClass1188_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1188_0": {
     "namespace": "",
     "methods": [
       {
@@ -14699,7 +14906,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass1188_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1188_1": {
     "namespace": "",
     "methods": [
       {
@@ -14717,7 +14924,7 @@
       "f0"
     ]
   },
-  "<>c__DisplayClass1189_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1189_0": {
     "namespace": "",
     "methods": [
       {
@@ -14737,7 +14944,7 @@
       "need"
     ]
   },
-  "<>c__DisplayClass1202_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1202_0": {
     "namespace": "",
     "methods": [
       {
@@ -14760,7 +14967,7 @@
       "fill"
     ]
   },
-  "<>c__DisplayClass1203_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1203_0": {
     "namespace": "",
     "methods": [
       {
@@ -14780,7 +14987,7 @@
       "karin"
     ]
   },
-  "<>c__DisplayClass1208_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1208_0": {
     "namespace": "",
     "methods": [
       {
@@ -14798,7 +15005,7 @@
       "cc"
     ]
   },
-  "<>c__DisplayClass1210_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1210_0": {
     "namespace": "",
     "methods": [
       {
@@ -14819,7 +15026,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1214_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1214_0": {
     "namespace": "",
     "methods": [
       {
@@ -14836,7 +15043,7 @@
       "current"
     ]
   },
-  "<>c__DisplayClass1222_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1222_0": {
     "namespace": "",
     "methods": [
       {
@@ -14854,7 +15061,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1231_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1231_0": {
     "namespace": "",
     "methods": [
       {
@@ -14872,7 +15079,7 @@
       "ten"
     ]
   },
-  "<>c__DisplayClass1257_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1257_0": {
     "namespace": "",
     "methods": [
       {
@@ -14893,7 +15100,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass125_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass125_0": {
     "namespace": "",
     "methods": [
       {
@@ -14906,7 +15113,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass125_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass125_1": {
     "namespace": "",
     "methods": [
       {
@@ -14923,7 +15130,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1261_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1261_0": {
     "namespace": "",
     "methods": [
       {
@@ -14939,7 +15146,7 @@
       "action"
     ]
   },
-  "<>c__DisplayClass1278_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1278_0": {
     "namespace": "",
     "methods": [
       {
@@ -14964,7 +15171,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1279_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1279_0": {
     "namespace": "",
     "methods": [
       {
@@ -14987,7 +15194,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1287_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1287_0": {
     "namespace": "",
     "methods": [
       {
@@ -15008,7 +15215,7 @@
       "f"
     ]
   },
-  "<>c__DisplayClass1288_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1288_0": {
     "namespace": "",
     "methods": [
       {
@@ -15025,7 +15232,7 @@
       "f"
     ]
   },
-  "<>c__DisplayClass1289_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1289_0": {
     "namespace": "",
     "methods": [
       {
@@ -15043,7 +15250,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1298_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1298_0": {
     "namespace": "",
     "methods": [
       {
@@ -15060,7 +15267,7 @@
       "hero"
     ]
   },
-  "<>c__DisplayClass1310_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1310_0": {
     "namespace": "",
     "methods": [
       {
@@ -15105,7 +15312,7 @@
       "remove"
     ]
   },
-  "<>c__DisplayClass1311_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1311_0": {
     "namespace": "",
     "methods": [
       {
@@ -15131,7 +15338,7 @@
       "p"
     ]
   },
-  "<>c__DisplayClass1325_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1325_0": {
     "namespace": "",
     "methods": [
       {
@@ -15148,7 +15355,7 @@
       "p"
     ]
   },
-  "<>c__DisplayClass1329_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1329_0": {
     "namespace": "",
     "methods": [
       {
@@ -15164,7 +15371,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass1330_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1330_0": {
     "namespace": "",
     "methods": [
       {
@@ -15181,7 +15388,7 @@
       "p"
     ]
   },
-  "<>c__DisplayClass1331_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1331_0": {
     "namespace": "",
     "methods": [
       {
@@ -15200,7 +15407,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1340_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1340_0": {
     "namespace": "",
     "methods": [
       {
@@ -15229,7 +15436,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1342_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1342_0": {
     "namespace": "",
     "methods": [
       {
@@ -15252,7 +15459,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1343_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1343_0": {
     "namespace": "",
     "methods": [
       {
@@ -15277,7 +15484,7 @@
       "<>9__3"
     ]
   },
-  "<>c__DisplayClass1343_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1343_1": {
     "namespace": "",
     "methods": [
       {
@@ -15294,7 +15501,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1343_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1343_2": {
     "namespace": "",
     "methods": [
       {
@@ -15311,7 +15518,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass1344_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1344_0": {
     "namespace": "",
     "methods": [
       {
@@ -15328,7 +15535,7 @@
       "b"
     ]
   },
-  "<>c__DisplayClass1345_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1345_0": {
     "namespace": "",
     "methods": [
       {
@@ -15348,7 +15555,7 @@
       "count"
     ]
   },
-  "<>c__DisplayClass1359_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1359_0": {
     "namespace": "",
     "methods": [
       {
@@ -15384,7 +15591,7 @@
       "display"
     ]
   },
-  "<>c__DisplayClass1364_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1364_0": {
     "namespace": "",
     "methods": [
       {
@@ -15403,7 +15610,7 @@
       "what"
     ]
   },
-  "<>c__DisplayClass1368_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1368_0": {
     "namespace": "",
     "methods": [
       {
@@ -15421,7 +15628,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1370_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1370_0": {
     "namespace": "",
     "methods": [
       {
@@ -15439,7 +15646,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1374_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1374_0": {
     "namespace": "",
     "methods": [
       {
@@ -15457,7 +15664,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1376_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1376_0": {
     "namespace": "",
     "methods": [
       {
@@ -15473,7 +15680,7 @@
       "i"
     ]
   },
-  "<>c__DisplayClass1380_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1380_0": {
     "namespace": "",
     "methods": [
       {
@@ -15490,7 +15697,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1380_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1380_1": {
     "namespace": "",
     "methods": [
       {
@@ -15507,7 +15714,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1381_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1381_0": {
     "namespace": "",
     "methods": [
       {
@@ -15520,7 +15727,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1381_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1381_1": {
     "namespace": "",
     "methods": [
       {
@@ -15539,7 +15746,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1404_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1404_0": {
     "namespace": "",
     "methods": [
       {
@@ -15556,7 +15763,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1408_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1408_0": {
     "namespace": "",
     "methods": [
       {
@@ -15569,7 +15776,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1408_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1408_1": {
     "namespace": "",
     "methods": [
       {
@@ -15591,7 +15798,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1433_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1433_0": {
     "namespace": "",
     "methods": [
       {
@@ -15608,7 +15815,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1435_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1435_0": {
     "namespace": "",
     "methods": [
       {
@@ -15624,7 +15831,7 @@
       "act"
     ]
   },
-  "<>c__DisplayClass1441_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1441_0": {
     "namespace": "",
     "methods": [
       {
@@ -15641,7 +15848,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1442_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1442_0": {
     "namespace": "",
     "methods": [
       {
@@ -15665,7 +15872,7 @@
       "active"
     ]
   },
-  "<>c__DisplayClass1443_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1443_0": {
     "namespace": "",
     "methods": [
       {
@@ -15686,7 +15893,7 @@
       "m"
     ]
   },
-  "<>c__DisplayClass1443_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1443_1": {
     "namespace": "",
     "methods": [
       {
@@ -15703,7 +15910,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1446_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1446_0": {
     "namespace": "",
     "methods": [
       {
@@ -15719,7 +15926,7 @@
       "root"
     ]
   },
-  "<>c__DisplayClass1447_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1447_0": {
     "namespace": "",
     "methods": [
       {
@@ -15737,7 +15944,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1461_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1461_0": {
     "namespace": "",
     "methods": [
       {
@@ -15761,7 +15968,7 @@
       "itemId"
     ]
   },
-  "<>c__DisplayClass1478_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1478_0": {
     "namespace": "",
     "methods": [
       {
@@ -15782,7 +15989,7 @@
       "all"
     ]
   },
-  "<>c__DisplayClass1478_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1478_1": {
     "namespace": "",
     "methods": [
       {
@@ -15798,7 +16005,7 @@
       "lv"
     ]
   },
-  "<>c__DisplayClass1485_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1485_0": {
     "namespace": "",
     "methods": [
       {
@@ -15826,7 +16033,7 @@
       "hits"
     ]
   },
-  "<>c__DisplayClass1488_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1488_0": {
     "namespace": "",
     "methods": [
       {
@@ -15839,7 +16046,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1488_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1488_1": {
     "namespace": "",
     "methods": [
       {
@@ -15858,7 +16065,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1492_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1492_0": {
     "namespace": "",
     "methods": [
       {
@@ -15884,7 +16091,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1497_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1497_0": {
     "namespace": "",
     "methods": [
       {
@@ -15914,7 +16121,7 @@
       "second"
     ]
   },
-  "<>c__DisplayClass1506_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1506_0": {
     "namespace": "",
     "methods": [
       {
@@ -15931,7 +16138,7 @@
       "chest"
     ]
   },
-  "<>c__DisplayClass1506_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1506_1": {
     "namespace": "",
     "methods": [
       {
@@ -15947,7 +16154,7 @@
       "it"
     ]
   },
-  "<>c__DisplayClass1525_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1525_0": {
     "namespace": "",
     "methods": [
       {
@@ -15963,7 +16170,7 @@
       "click"
     ]
   },
-  "<>c__DisplayClass1532_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1532_0": {
     "namespace": "",
     "methods": [
       {
@@ -15986,7 +16193,7 @@
       "idx"
     ]
   },
-  "<>c__DisplayClass1541_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1541_0": {
     "namespace": "",
     "methods": [
       {
@@ -16002,7 +16209,7 @@
       "props"
     ]
   },
-  "<>c__DisplayClass1543_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1543_0": {
     "namespace": "",
     "methods": [
       {
@@ -16039,7 +16246,7 @@
       "build"
     ]
   },
-  "<>c__DisplayClass1548_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1548_0": {
     "namespace": "",
     "methods": [
       {
@@ -16069,7 +16276,7 @@
       "<>9__6"
     ]
   },
-  "<>c__DisplayClass1548_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1548_1": {
     "namespace": "",
     "methods": [
       {
@@ -16092,7 +16299,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1548_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1548_2": {
     "namespace": "",
     "methods": [
       {
@@ -16109,7 +16316,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass1548_3": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1548_3": {
     "namespace": "",
     "methods": [
       {
@@ -16126,7 +16333,7 @@
       "CS$<>8__locals3"
     ]
   },
-  "<>c__DisplayClass154_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass154_0": {
     "namespace": "",
     "methods": [
       {
@@ -16144,7 +16351,7 @@
       "kind"
     ]
   },
-  "<>c__DisplayClass1552_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1552_0": {
     "namespace": "",
     "methods": [
       {
@@ -16166,7 +16373,7 @@
       "h"
     ]
   },
-  "<>c__DisplayClass155_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass155_0": {
     "namespace": "",
     "methods": [
       {
@@ -16183,7 +16390,7 @@
       "spend"
     ]
   },
-  "<>c__DisplayClass156_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass156_0": {
     "namespace": "",
     "methods": [
       {
@@ -16200,7 +16407,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass156_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass156_1": {
     "namespace": "",
     "methods": [
       {
@@ -16216,7 +16423,7 @@
       "rows"
     ]
   },
-  "<>c__DisplayClass1570_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1570_0": {
     "namespace": "",
     "methods": [
       {
@@ -16237,7 +16444,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1589_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1589_0": {
     "namespace": "",
     "methods": [
       {
@@ -16254,7 +16461,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1589_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1589_1": {
     "namespace": "",
     "methods": [
       {
@@ -16271,7 +16478,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1611_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1611_0": {
     "namespace": "",
     "methods": [
       {
@@ -16288,7 +16495,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1614_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1614_0": {
     "namespace": "",
     "methods": [
       {
@@ -16304,7 +16511,7 @@
       "rows"
     ]
   },
-  "<>c__DisplayClass1616_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1616_0": {
     "namespace": "",
     "methods": [
       {
@@ -16323,7 +16530,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1616_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1616_1": {
     "namespace": "",
     "methods": [
       {
@@ -16344,7 +16551,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1616_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1616_2": {
     "namespace": "",
     "methods": [
       {
@@ -16363,7 +16570,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass1626_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1626_0": {
     "namespace": "",
     "methods": [
       {
@@ -16379,7 +16586,7 @@
       "spare"
     ]
   },
-  "<>c__DisplayClass1628_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1628_0": {
     "namespace": "",
     "methods": [
       {
@@ -16411,7 +16618,7 @@
       "rows"
     ]
   },
-  "<>c__DisplayClass1629_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1629_0": {
     "namespace": "",
     "methods": [
       {
@@ -16424,7 +16631,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1629_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1629_1": {
     "namespace": "",
     "methods": [
       {
@@ -16446,7 +16653,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass162_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass162_0": {
     "namespace": "",
     "methods": [
       {
@@ -16463,7 +16670,7 @@
       "done"
     ]
   },
-  "<>c__DisplayClass1631_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1631_0": {
     "namespace": "",
     "methods": [
       {
@@ -16490,7 +16697,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1631_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1631_1": {
     "namespace": "",
     "methods": [
       {
@@ -16507,7 +16714,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1644_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1644_0": {
     "namespace": "",
     "methods": [
       {
@@ -16529,7 +16736,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1653_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1653_0": {
     "namespace": "",
     "methods": [
       {
@@ -16546,7 +16753,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass165_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass165_0": {
     "namespace": "",
     "methods": [
       {
@@ -16563,7 +16770,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1663_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1663_0": {
     "namespace": "",
     "methods": [
       {
@@ -16596,7 +16803,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass166_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass166_0": {
     "namespace": "",
     "methods": [
       {
@@ -16619,7 +16826,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass166_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass166_1": {
     "namespace": "",
     "methods": [
       {
@@ -16640,7 +16847,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1679_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1679_0": {
     "namespace": "",
     "methods": [
       {
@@ -16657,7 +16864,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass167_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass167_0": {
     "namespace": "",
     "methods": [
       {
@@ -16665,15 +16872,20 @@
         "signature_hex": "200001"
       },
       {
-        "name": "<BeastFury92>b__0",
-        "signature_hex": "200001"
+        "name": "<StoreKey113>b__0",
+        "signature_hex": "200102128a3c"
+      },
+      {
+        "name": "<StoreKey113>b__1",
+        "signature_hex": "200101128a3c"
       }
     ],
     "fields": [
-      "aa"
+      "<>4__this",
+      "L"
     ]
   },
-  "<>c__DisplayClass167_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass167_1": {
     "namespace": "",
     "methods": [
       {
@@ -16695,7 +16907,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1684_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1684_0": {
     "namespace": "",
     "methods": [
       {
@@ -16708,7 +16920,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1684_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1684_1": {
     "namespace": "",
     "methods": [
       {
@@ -16725,7 +16937,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1684_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1684_2": {
     "namespace": "",
     "methods": [
       {
@@ -16741,7 +16953,7 @@
       "busy"
     ]
   },
-  "<>c__DisplayClass1685_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1685_0": {
     "namespace": "",
     "methods": [
       {
@@ -16769,7 +16981,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1699_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1699_0": {
     "namespace": "",
     "methods": [
       {
@@ -16792,7 +17004,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1699_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1699_1": {
     "namespace": "",
     "methods": [
       {
@@ -16813,7 +17025,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass169_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass169_0": {
     "namespace": "",
     "methods": [
       {
@@ -16831,7 +17043,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1701_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1701_0": {
     "namespace": "",
     "methods": [
       {
@@ -16847,7 +17059,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass1706_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1706_0": {
     "namespace": "",
     "methods": [
       {
@@ -16864,7 +17076,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1711_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1711_0": {
     "namespace": "",
     "methods": [
       {
@@ -16894,7 +17106,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1711_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1711_1": {
     "namespace": "",
     "methods": [
       {
@@ -16911,7 +17123,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1716_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1716_0": {
     "namespace": "",
     "methods": [
       {
@@ -16930,7 +17142,7 @@
       "av"
     ]
   },
-  "<>c__DisplayClass1720_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1720_0": {
     "namespace": "",
     "methods": [
       {
@@ -16951,7 +17163,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1721_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1721_0": {
     "namespace": "",
     "methods": [
       {
@@ -16968,7 +17180,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1725_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1725_0": {
     "namespace": "",
     "methods": [
       {
@@ -16994,7 +17206,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1732_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1732_0": {
     "namespace": "",
     "methods": [
       {
@@ -17020,7 +17232,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1737_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1737_0": {
     "namespace": "",
     "methods": [
       {
@@ -17045,7 +17257,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1747_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1747_0": {
     "namespace": "",
     "methods": [
       {
@@ -17063,7 +17275,7 @@
       "tick"
     ]
   },
-  "<>c__DisplayClass1748_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1748_0": {
     "namespace": "",
     "methods": [
       {
@@ -17080,7 +17292,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1748_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1748_1": {
     "namespace": "",
     "methods": [
       {
@@ -17097,7 +17309,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1748_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1748_2": {
     "namespace": "",
     "methods": [
       {
@@ -17113,7 +17325,7 @@
       "tip"
     ]
   },
-  "<>c__DisplayClass1749_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1749_0": {
     "namespace": "",
     "methods": [
       {
@@ -17134,7 +17346,7 @@
       "mainPrev"
     ]
   },
-  "<>c__DisplayClass1759_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1759_0": {
     "namespace": "",
     "methods": [
       {
@@ -17150,7 +17362,7 @@
       "click"
     ]
   },
-  "<>c__DisplayClass175_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass175_0": {
     "namespace": "",
     "methods": [
       {
@@ -17167,7 +17379,7 @@
       "logs"
     ]
   },
-  "<>c__DisplayClass175_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass175_1": {
     "namespace": "",
     "methods": [
       {
@@ -17183,7 +17395,7 @@
       "tip"
     ]
   },
-  "<>c__DisplayClass1790_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1790_0": {
     "namespace": "",
     "methods": [
       {
@@ -17199,7 +17411,7 @@
       "click"
     ]
   },
-  "<>c__DisplayClass1791_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1791_0": {
     "namespace": "",
     "methods": [
       {
@@ -17212,7 +17424,7 @@
       "itemKey"
     ]
   },
-  "<>c__DisplayClass1791_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1791_1": {
     "namespace": "",
     "methods": [
       {
@@ -17230,7 +17442,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1791_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1791_2": {
     "namespace": "",
     "methods": [
       {
@@ -17247,7 +17459,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass180_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass180_0": {
     "namespace": "",
     "methods": [
       {
@@ -17264,7 +17476,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass181_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass181_0": {
     "namespace": "",
     "methods": [
       {
@@ -17272,28 +17484,16 @@
         "signature_hex": "200001"
       },
       {
-        "name": "<ActorInput14>b__0",
-        "signature_hex": "2001011235"
-      },
-      {
-        "name": "<ActorInput14>b__1",
-        "signature_hex": "2001011235"
-      },
-      {
-        "name": "<ActorInput14>b__2",
-        "signature_hex": "2001011235"
-      },
-      {
-        "name": "<ActorInput14>b__3",
-        "signature_hex": "2001011235"
+        "name": "<SellMany113>b__2",
+        "signature_hex": "200001"
       }
     ],
     "fields": [
-      "<>4__this",
-      "u"
+      "it",
+      "<>4__this"
     ]
   },
-  "<>c__DisplayClass1848_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1848_0": {
     "namespace": "",
     "methods": [
       {
@@ -17317,7 +17517,7 @@
       "bag"
     ]
   },
-  "<>c__DisplayClass1850_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1850_0": {
     "namespace": "",
     "methods": [
       {
@@ -17334,7 +17534,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1850_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1850_1": {
     "namespace": "",
     "methods": [
       {
@@ -17351,7 +17551,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1855_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1855_0": {
     "namespace": "",
     "methods": [
       {
@@ -17382,7 +17582,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1857_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1857_0": {
     "namespace": "",
     "methods": [
       {
@@ -17397,7 +17597,7 @@
       "first"
     ]
   },
-  "<>c__DisplayClass1857_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1857_1": {
     "namespace": "",
     "methods": [
       {
@@ -17414,7 +17614,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1857_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1857_2": {
     "namespace": "",
     "methods": [
       {
@@ -17431,7 +17631,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass1860_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1860_0": {
     "namespace": "",
     "methods": [
       {
@@ -17454,7 +17654,7 @@
       "below"
     ]
   },
-  "<>c__DisplayClass1866_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1866_0": {
     "namespace": "",
     "methods": [
       {
@@ -17471,7 +17671,7 @@
       "msgs"
     ]
   },
-  "<>c__DisplayClass1875_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1875_0": {
     "namespace": "",
     "methods": [
       {
@@ -17487,7 +17687,7 @@
       "log"
     ]
   },
-  "<>c__DisplayClass1882_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1882_0": {
     "namespace": "",
     "methods": [
       {
@@ -17513,7 +17713,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1887_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1887_0": {
     "namespace": "",
     "methods": [
       {
@@ -17539,7 +17739,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1887_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1887_1": {
     "namespace": "",
     "methods": [
       {
@@ -17560,7 +17760,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1894_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1894_0": {
     "namespace": "",
     "methods": [
       {
@@ -17583,7 +17783,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1894_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1894_1": {
     "namespace": "",
     "methods": [
       {
@@ -17606,7 +17806,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1904_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1904_0": {
     "namespace": "",
     "methods": [
       {
@@ -17627,7 +17827,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1906_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1906_0": {
     "namespace": "",
     "methods": [
       {
@@ -17640,7 +17840,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1906_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1906_1": {
     "namespace": "",
     "methods": [
       {
@@ -17657,7 +17857,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1908_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1908_0": {
     "namespace": "",
     "methods": [
       {
@@ -17685,7 +17885,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1910_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1910_0": {
     "namespace": "",
     "methods": [
       {
@@ -17702,7 +17902,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1913_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1913_0": {
     "namespace": "",
     "methods": [
       {
@@ -17720,7 +17920,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass1918_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1918_0": {
     "namespace": "",
     "methods": [
       {
@@ -17742,7 +17942,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1921_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1921_0": {
     "namespace": "",
     "methods": [
       {
@@ -17755,7 +17955,7 @@
       "heroId"
     ]
   },
-  "<>c__DisplayClass1921_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1921_1": {
     "namespace": "",
     "methods": [
       {
@@ -17773,7 +17973,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1922_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1922_0": {
     "namespace": "",
     "methods": [
       {
@@ -17794,7 +17994,7 @@
       "props"
     ]
   },
-  "<>c__DisplayClass1925_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1925_0": {
     "namespace": "",
     "methods": [
       {
@@ -17823,7 +18023,7 @@
       "left"
     ]
   },
-  "<>c__DisplayClass1925_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1925_1": {
     "namespace": "",
     "methods": [
       {
@@ -17839,7 +18039,7 @@
       "props"
     ]
   },
-  "<>c__DisplayClass1925_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1925_2": {
     "namespace": "",
     "methods": [
       {
@@ -17856,7 +18056,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass1929_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1929_0": {
     "namespace": "",
     "methods": [
       {
@@ -17873,7 +18073,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1933_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1933_0": {
     "namespace": "",
     "methods": [
       {
@@ -17894,7 +18094,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass1936_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1936_0": {
     "namespace": "",
     "methods": [
       {
@@ -17911,7 +18111,7 @@
       "slot"
     ]
   },
-  "<>c__DisplayClass1950_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1950_0": {
     "namespace": "",
     "methods": [
       {
@@ -17927,7 +18127,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass1993_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1993_0": {
     "namespace": "",
     "methods": [
       {
@@ -17944,7 +18144,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass1997_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass1997_0": {
     "namespace": "",
     "methods": [
       {
@@ -17967,7 +18167,7 @@
       "slot"
     ]
   },
-  "<>c__DisplayClass199_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass199_0": {
     "namespace": "",
     "methods": [
       {
@@ -17995,7 +18195,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2000_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2000_0": {
     "namespace": "",
     "methods": [
       {
@@ -18012,7 +18212,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass2003_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2003_0": {
     "namespace": "",
     "methods": [
       {
@@ -18031,7 +18231,7 @@
       "<>9__1"
     ]
   },
-  "<>c__DisplayClass2007_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2007_0": {
     "namespace": "",
     "methods": [
       {
@@ -18049,7 +18249,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2016_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2016_0": {
     "namespace": "",
     "methods": [
       {
@@ -18075,7 +18275,7 @@
       "delta"
     ]
   },
-  "<>c__DisplayClass2024_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2024_0": {
     "namespace": "",
     "methods": [
       {
@@ -18088,7 +18288,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass2024_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2024_1": {
     "namespace": "",
     "methods": [
       {
@@ -18105,7 +18305,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass2026_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2026_0": {
     "namespace": "",
     "methods": [
       {
@@ -18132,7 +18332,7 @@
       "<>9__1"
     ]
   },
-  "<>c__DisplayClass2030_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2030_0": {
     "namespace": "",
     "methods": [
       {
@@ -18148,7 +18348,7 @@
       "pp"
     ]
   },
-  "<>c__DisplayClass2042_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2042_0": {
     "namespace": "",
     "methods": [
       {
@@ -18165,7 +18365,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2067_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2067_0": {
     "namespace": "",
     "methods": [
       {
@@ -18184,7 +18384,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass206_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass206_0": {
     "namespace": "",
     "methods": [
       {
@@ -18200,7 +18400,7 @@
       "click"
     ]
   },
-  "<>c__DisplayClass2078_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2078_0": {
     "namespace": "",
     "methods": [
       {
@@ -18233,7 +18433,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass207_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass207_0": {
     "namespace": "",
     "methods": [
       {
@@ -18250,7 +18450,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass2080_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2080_0": {
     "namespace": "",
     "methods": [
       {
@@ -18272,7 +18472,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass2088_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2088_0": {
     "namespace": "",
     "methods": [
       {
@@ -18290,7 +18490,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2088_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2088_1": {
     "namespace": "",
     "methods": [
       {
@@ -18307,7 +18507,7 @@
       "ff"
     ]
   },
-  "<>c__DisplayClass2095_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2095_0": {
     "namespace": "",
     "methods": [
       {
@@ -18328,7 +18528,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass209_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass209_0": {
     "namespace": "",
     "methods": [
       {
@@ -18341,7 +18541,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass209_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass209_1": {
     "namespace": "",
     "methods": [
       {
@@ -18358,7 +18558,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass2104_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2104_0": {
     "namespace": "",
     "methods": [
       {
@@ -18386,7 +18586,7 @@
       "TL"
     ]
   },
-  "<>c__DisplayClass212_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass212_0": {
     "namespace": "",
     "methods": [
       {
@@ -18403,7 +18603,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass2137_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2137_0": {
     "namespace": "",
     "methods": [
       {
@@ -18420,7 +18620,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2140_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2140_0": {
     "namespace": "",
     "methods": [
       {
@@ -18437,7 +18637,7 @@
       "ff"
     ]
   },
-  "<>c__DisplayClass2147_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2147_0": {
     "namespace": "",
     "methods": [
       {
@@ -18454,7 +18654,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2148_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2148_0": {
     "namespace": "",
     "methods": [
       {
@@ -18471,7 +18671,7 @@
       "p"
     ]
   },
-  "<>c__DisplayClass214_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass214_0": {
     "namespace": "",
     "methods": [
       {
@@ -18484,7 +18684,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass214_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass214_1": {
     "namespace": "",
     "methods": [
       {
@@ -18501,7 +18701,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass2155_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2155_0": {
     "namespace": "",
     "methods": [
       {
@@ -18518,7 +18718,7 @@
       "go"
     ]
   },
-  "<>c__DisplayClass2176_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2176_0": {
     "namespace": "",
     "methods": [
       {
@@ -18534,7 +18734,7 @@
       "n"
     ]
   },
-  "<>c__DisplayClass2177_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2177_0": {
     "namespace": "",
     "methods": [
       {
@@ -18551,7 +18751,7 @@
       "lab"
     ]
   },
-  "<>c__DisplayClass2177_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2177_1": {
     "namespace": "",
     "methods": [
       {
@@ -18568,7 +18768,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass217_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass217_0": {
     "namespace": "",
     "methods": [
       {
@@ -18585,7 +18785,7 @@
       "row"
     ]
   },
-  "<>c__DisplayClass218_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass218_0": {
     "namespace": "",
     "methods": [
       {
@@ -18621,7 +18821,7 @@
       "m"
     ]
   },
-  "<>c__DisplayClass2192_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2192_0": {
     "namespace": "",
     "methods": [
       {
@@ -18638,7 +18838,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass2195_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2195_0": {
     "namespace": "",
     "methods": [
       {
@@ -18655,7 +18855,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass219_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass219_0": {
     "namespace": "",
     "methods": [
       {
@@ -18672,7 +18872,7 @@
       "name"
     ]
   },
-  "<>c__DisplayClass2201_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2201_0": {
     "namespace": "",
     "methods": [
       {
@@ -18699,7 +18899,7 @@
       "slot"
     ]
   },
-  "<>c__DisplayClass2202_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2202_0": {
     "namespace": "",
     "methods": [
       {
@@ -18716,7 +18916,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2207_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2207_0": {
     "namespace": "",
     "methods": [
       {
@@ -18733,7 +18933,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass2207_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2207_1": {
     "namespace": "",
     "methods": [
       {
@@ -18755,7 +18955,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass2218_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2218_0": {
     "namespace": "",
     "methods": [
       {
@@ -18786,7 +18986,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass2218_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2218_1": {
     "namespace": "",
     "methods": [
       {
@@ -18804,7 +19004,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass2220_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2220_0": {
     "namespace": "",
     "methods": [
       {
@@ -18830,7 +19030,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass2221_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2221_0": {
     "namespace": "",
     "methods": [
       {
@@ -18848,7 +19048,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2225_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2225_0": {
     "namespace": "",
     "methods": [
       {
@@ -18865,7 +19065,7 @@
       "st"
     ]
   },
-  "<>c__DisplayClass2228_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2228_0": {
     "namespace": "",
     "methods": [
       {
@@ -18882,7 +19082,7 @@
       "cl"
     ]
   },
-  "<>c__DisplayClass2228_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2228_1": {
     "namespace": "",
     "methods": [
       {
@@ -18904,7 +19104,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass2234_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2234_0": {
     "namespace": "",
     "methods": [
       {
@@ -18921,7 +19121,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass2240_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2240_0": {
     "namespace": "",
     "methods": [
       {
@@ -18938,7 +19138,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass2241_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2241_0": {
     "namespace": "",
     "methods": [
       {
@@ -18955,7 +19155,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2247_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2247_0": {
     "namespace": "",
     "methods": [
       {
@@ -18971,7 +19171,7 @@
       "pz"
     ]
   },
-  "<>c__DisplayClass2247_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2247_1": {
     "namespace": "",
     "methods": [
       {
@@ -18988,7 +19188,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass2253_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2253_0": {
     "namespace": "",
     "methods": [
       {
@@ -19004,7 +19204,7 @@
       "id"
     ]
   },
-  "<>c__DisplayClass2254_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2254_0": {
     "namespace": "",
     "methods": [
       {
@@ -19020,7 +19220,7 @@
       "ss"
     ]
   },
-  "<>c__DisplayClass2256_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2256_0": {
     "namespace": "",
     "methods": [
       {
@@ -19036,7 +19236,7 @@
       "r"
     ]
   },
-  "<>c__DisplayClass2257_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2257_0": {
     "namespace": "",
     "methods": [
       {
@@ -19053,7 +19253,7 @@
       "list"
     ]
   },
-  "<>c__DisplayClass2257_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass2257_1": {
     "namespace": "",
     "methods": [
       {
@@ -19070,7 +19270,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass22_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass22_0": {
     "namespace": "",
     "methods": [
       {
@@ -19086,7 +19286,7 @@
       "tip"
     ]
   },
-  "<>c__DisplayClass243_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass243_0": {
     "namespace": "",
     "methods": [
       {
@@ -19107,7 +19307,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass249_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass249_0": {
     "namespace": "",
     "methods": [
       {
@@ -19124,7 +19324,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass251_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass251_0": {
     "namespace": "",
     "methods": [
       {
@@ -19142,7 +19342,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass253_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass253_0": {
     "namespace": "",
     "methods": [
       {
@@ -19159,7 +19359,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass268_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass268_0": {
     "namespace": "",
     "methods": [
       {
@@ -19176,7 +19376,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass269_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass269_0": {
     "namespace": "",
     "methods": [
       {
@@ -19199,7 +19399,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass26_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass26_0": {
     "namespace": "",
     "methods": [
       {
@@ -19215,7 +19415,7 @@
       "p2"
     ]
   },
-  "<>c__DisplayClass270_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass270_0": {
     "namespace": "",
     "methods": [
       {
@@ -19243,7 +19443,7 @@
       "place"
     ]
   },
-  "<>c__DisplayClass278_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass278_0": {
     "namespace": "",
     "methods": [
       {
@@ -19263,7 +19463,7 @@
       "icon"
     ]
   },
-  "<>c__DisplayClass280_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass280_0": {
     "namespace": "",
     "methods": [
       {
@@ -19300,7 +19500,7 @@
       "vip"
     ]
   },
-  "<>c__DisplayClass281_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass281_0": {
     "namespace": "",
     "methods": [
       {
@@ -19316,7 +19516,7 @@
       "act"
     ]
   },
-  "<>c__DisplayClass282_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass282_0": {
     "namespace": "",
     "methods": [
       {
@@ -19332,7 +19532,7 @@
       "act"
     ]
   },
-  "<>c__DisplayClass283_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass283_0": {
     "namespace": "",
     "methods": [
       {
@@ -19359,7 +19559,7 @@
       "cnt"
     ]
   },
-  "<>c__DisplayClass305_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass305_0": {
     "namespace": "",
     "methods": [
       {
@@ -19376,7 +19576,7 @@
       "p"
     ]
   },
-  "<>c__DisplayClass306_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass306_0": {
     "namespace": "",
     "methods": [
       {
@@ -19393,7 +19593,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass306_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass306_1": {
     "namespace": "",
     "methods": [
       {
@@ -19411,7 +19611,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass306_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass306_2": {
     "namespace": "",
     "methods": [
       {
@@ -19428,7 +19628,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass309_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass309_0": {
     "namespace": "",
     "methods": [
       {
@@ -19445,7 +19645,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass310_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass310_0": {
     "namespace": "",
     "methods": [
       {
@@ -19466,7 +19666,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass328_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass328_0": {
     "namespace": "",
     "methods": [
       {
@@ -19485,7 +19685,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass340_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass340_0": {
     "namespace": "",
     "methods": [
       {
@@ -19503,7 +19703,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass340_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass340_1": {
     "namespace": "",
     "methods": [
       {
@@ -19524,7 +19724,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass348_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass348_0": {
     "namespace": "",
     "methods": [
       {
@@ -19546,7 +19746,7 @@
       "diff"
     ]
   },
-  "<>c__DisplayClass354_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass354_0": {
     "namespace": "",
     "methods": [
       {
@@ -19568,7 +19768,7 @@
       "diff"
     ]
   },
-  "<>c__DisplayClass373_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass373_0": {
     "namespace": "",
     "methods": [
       {
@@ -19585,7 +19785,7 @@
       "paint"
     ]
   },
-  "<>c__DisplayClass374_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass374_0": {
     "namespace": "",
     "methods": [
       {
@@ -19602,7 +19802,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass375_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass375_0": {
     "namespace": "",
     "methods": [
       {
@@ -19619,7 +19819,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass382_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass382_0": {
     "namespace": "",
     "methods": [
       {
@@ -19636,7 +19836,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass406_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass406_0": {
     "namespace": "",
     "methods": [
       {
@@ -19657,7 +19857,7 @@
       "log"
     ]
   },
-  "<>c__DisplayClass419_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass419_0": {
     "namespace": "",
     "methods": [
       {
@@ -19678,7 +19878,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass432_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass432_0": {
     "namespace": "",
     "methods": [
       {
@@ -19694,7 +19894,7 @@
       "props"
     ]
   },
-  "<>c__DisplayClass437_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass437_0": {
     "namespace": "",
     "methods": [
       {
@@ -19712,7 +19912,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass437_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass437_1": {
     "namespace": "",
     "methods": [
       {
@@ -19735,7 +19935,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass437_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass437_2": {
     "namespace": "",
     "methods": [
       {
@@ -19753,7 +19953,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass446_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass446_0": {
     "namespace": "",
     "methods": [
       {
@@ -19771,7 +19971,7 @@
       "d"
     ]
   },
-  "<>c__DisplayClass522_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass522_0": {
     "namespace": "",
     "methods": [
       {
@@ -19787,7 +19987,7 @@
       "id"
     ]
   },
-  "<>c__DisplayClass526_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass526_0": {
     "namespace": "",
     "methods": [
       {
@@ -19804,7 +20004,7 @@
       "guided"
     ]
   },
-  "<>c__DisplayClass53_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass53_0": {
     "namespace": "",
     "methods": [
       {
@@ -19827,7 +20027,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass53_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass53_1": {
     "namespace": "",
     "methods": [
       {
@@ -19844,7 +20044,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass53_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass53_2": {
     "namespace": "",
     "methods": [
       {
@@ -19861,7 +20061,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass547_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass547_0": {
     "namespace": "",
     "methods": [
       {
@@ -19889,7 +20089,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass548_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass548_0": {
     "namespace": "",
     "methods": [
       {
@@ -19911,7 +20111,7 @@
       "dp"
     ]
   },
-  "<>c__DisplayClass54_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass54_0": {
     "namespace": "",
     "methods": [
       {
@@ -19928,7 +20128,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass555_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass555_0": {
     "namespace": "",
     "methods": [
       {
@@ -19956,7 +20156,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass555_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass555_1": {
     "namespace": "",
     "methods": [
       {
@@ -19973,7 +20173,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass557_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass557_0": {
     "namespace": "",
     "methods": [
       {
@@ -19990,7 +20190,7 @@
       "rewards"
     ]
   },
-  "<>c__DisplayClass561_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass561_0": {
     "namespace": "",
     "methods": [
       {
@@ -20007,7 +20207,7 @@
       "list"
     ]
   },
-  "<>c__DisplayClass599_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass599_0": {
     "namespace": "",
     "methods": [
       {
@@ -20024,7 +20224,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass614_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass614_0": {
     "namespace": "",
     "methods": [
       {
@@ -20041,7 +20241,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass617_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass617_0": {
     "namespace": "",
     "methods": [
       {
@@ -20057,7 +20257,7 @@
       "t"
     ]
   },
-  "<>c__DisplayClass621_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass621_0": {
     "namespace": "",
     "methods": [
       {
@@ -20079,7 +20279,7 @@
       "cells"
     ]
   },
-  "<>c__DisplayClass625_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass625_0": {
     "namespace": "",
     "methods": [
       {
@@ -20104,7 +20304,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass633_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass633_0": {
     "namespace": "",
     "methods": [
       {
@@ -20127,7 +20327,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass639_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass639_0": {
     "namespace": "",
     "methods": [
       {
@@ -20159,7 +20359,7 @@
       "ensure"
     ]
   },
-  "<>c__DisplayClass639_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass639_1": {
     "namespace": "",
     "methods": [
       {
@@ -20177,7 +20377,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass640_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass640_0": {
     "namespace": "",
     "methods": [
       {
@@ -20200,7 +20400,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass641_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass641_0": {
     "namespace": "",
     "methods": [
       {
@@ -20239,7 +20439,7 @@
       "refresh"
     ]
   },
-  "<>c__DisplayClass641_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass641_1": {
     "namespace": "",
     "methods": [
       {
@@ -20261,7 +20461,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass677_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass677_0": {
     "namespace": "",
     "methods": [
       {
@@ -20282,7 +20482,7 @@
       "p"
     ]
   },
-  "<>c__DisplayClass679_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass679_0": {
     "namespace": "",
     "methods": [
       {
@@ -20298,7 +20498,7 @@
       "list"
     ]
   },
-  "<>c__DisplayClass690_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass690_0": {
     "namespace": "",
     "methods": [
       {
@@ -20324,7 +20524,7 @@
       "tab"
     ]
   },
-  "<>c__DisplayClass692_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass692_0": {
     "namespace": "",
     "methods": [
       {
@@ -20345,7 +20545,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass69_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass69_0": {
     "namespace": "",
     "methods": [
       {
@@ -20362,7 +20562,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass700_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass700_0": {
     "namespace": "",
     "methods": [
       {
@@ -20384,7 +20584,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass709_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass709_0": {
     "namespace": "",
     "methods": [
       {
@@ -20402,7 +20602,7 @@
       "pages"
     ]
   },
-  "<>c__DisplayClass709_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass709_1": {
     "namespace": "",
     "methods": [
       {
@@ -20420,7 +20620,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass710_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass710_0": {
     "namespace": "",
     "methods": [
       {
@@ -20443,7 +20643,7 @@
       "hero"
     ]
   },
-  "<>c__DisplayClass712_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass712_0": {
     "namespace": "",
     "methods": [
       {
@@ -20465,7 +20665,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass715_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass715_0": {
     "namespace": "",
     "methods": [
       {
@@ -20493,7 +20693,7 @@
       "left"
     ]
   },
-  "<>c__DisplayClass718_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass718_0": {
     "namespace": "",
     "methods": [
       {
@@ -20516,7 +20716,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass721_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass721_0": {
     "namespace": "",
     "methods": [
       {
@@ -20542,7 +20742,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass722_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass722_0": {
     "namespace": "",
     "methods": [
       {
@@ -20560,7 +20760,7 @@
       "i"
     ]
   },
-  "<>c__DisplayClass725_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass725_0": {
     "namespace": "",
     "methods": [
       {
@@ -20577,7 +20777,7 @@
       "drops"
     ]
   },
-  "<>c__DisplayClass725_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass725_1": {
     "namespace": "",
     "methods": [
       {
@@ -20593,7 +20793,7 @@
       "it"
     ]
   },
-  "<>c__DisplayClass745_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass745_0": {
     "namespace": "",
     "methods": [
       {
@@ -20620,7 +20820,7 @@
       "shop"
     ]
   },
-  "<>c__DisplayClass745_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass745_1": {
     "namespace": "",
     "methods": [
       {
@@ -20637,7 +20837,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass74_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass74_0": {
     "namespace": "",
     "methods": [
       {
@@ -20654,7 +20854,7 @@
       "lr"
     ]
   },
-  "<>c__DisplayClass75_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass75_0": {
     "namespace": "",
     "methods": [
       {
@@ -20688,7 +20888,7 @@
       "<>9__3"
     ]
   },
-  "<>c__DisplayClass761_0`1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass761_0`1": {
     "namespace": "",
     "methods": [
       {
@@ -20704,7 +20904,7 @@
       "done"
     ]
   },
-  "<>c__DisplayClass768_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass768_0": {
     "namespace": "",
     "methods": [
       {
@@ -20721,7 +20921,7 @@
       "done"
     ]
   },
-  "<>c__DisplayClass76_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass76_0": {
     "namespace": "",
     "methods": [
       {
@@ -20738,7 +20938,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass770_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass770_0": {
     "namespace": "",
     "methods": [
       {
@@ -20759,7 +20959,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass770_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass770_1": {
     "namespace": "",
     "methods": [
       {
@@ -20776,7 +20976,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass771_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass771_0": {
     "namespace": "",
     "methods": [
       {
@@ -20793,7 +20993,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass772_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass772_0": {
     "namespace": "",
     "methods": [
       {
@@ -20811,7 +21011,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass784_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass784_0": {
     "namespace": "",
     "methods": [
       {
@@ -20828,7 +21028,7 @@
       "done"
     ]
   },
-  "<>c__DisplayClass785_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass785_0": {
     "namespace": "",
     "methods": [
       {
@@ -20846,7 +21046,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass786_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass786_0": {
     "namespace": "",
     "methods": [
       {
@@ -20867,7 +21067,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass788_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass788_0": {
     "namespace": "",
     "methods": [
       {
@@ -20889,7 +21089,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass788_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass788_1": {
     "namespace": "",
     "methods": [
       {
@@ -20910,7 +21110,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass789_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass789_0": {
     "namespace": "",
     "methods": [
       {
@@ -20936,7 +21136,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass790_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass790_0": {
     "namespace": "",
     "methods": [
       {
@@ -20954,7 +21154,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass791_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass791_0": {
     "namespace": "",
     "methods": [
       {
@@ -20983,7 +21183,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass792_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass792_0": {
     "namespace": "",
     "methods": [
       {
@@ -21010,7 +21210,7 @@
       "rows"
     ]
   },
-  "<>c__DisplayClass792_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass792_1": {
     "namespace": "",
     "methods": [
       {
@@ -21027,7 +21227,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass793_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass793_0": {
     "namespace": "",
     "methods": [
       {
@@ -21045,7 +21245,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass794_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass794_0": {
     "namespace": "",
     "methods": [
       {
@@ -21067,7 +21267,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass795_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass795_0": {
     "namespace": "",
     "methods": [
       {
@@ -21089,7 +21289,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass796_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass796_0": {
     "namespace": "",
     "methods": [
       {
@@ -21106,7 +21306,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass796_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass796_1": {
     "namespace": "",
     "methods": [
       {
@@ -21123,7 +21323,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass796_2": {
+  "OriginalOnlyNavigation+<>c__DisplayClass796_2": {
     "namespace": "",
     "methods": [
       {
@@ -21140,7 +21340,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass813_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass813_0": {
     "namespace": "",
     "methods": [
       {
@@ -21162,7 +21362,7 @@
       "st"
     ]
   },
-  "<>c__DisplayClass815_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass815_0": {
     "namespace": "",
     "methods": [
       {
@@ -21180,7 +21380,7 @@
       "ok"
     ]
   },
-  "<>c__DisplayClass816_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass816_0": {
     "namespace": "",
     "methods": [
       {
@@ -21199,7 +21399,7 @@
       "n"
     ]
   },
-  "<>c__DisplayClass817_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass817_0": {
     "namespace": "",
     "methods": [
       {
@@ -21215,7 +21415,7 @@
       "id"
     ]
   },
-  "<>c__DisplayClass818_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass818_0": {
     "namespace": "",
     "methods": [
       {
@@ -21233,7 +21433,7 @@
       "sc"
     ]
   },
-  "<>c__DisplayClass85_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass85_0": {
     "namespace": "",
     "methods": [
       {
@@ -21275,7 +21475,7 @@
       "<>9__5"
     ]
   },
-  "<>c__DisplayClass870_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass870_0": {
     "namespace": "",
     "methods": [
       {
@@ -21293,7 +21493,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass871_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass871_0": {
     "namespace": "",
     "methods": [
       {
@@ -21310,7 +21510,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass872_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass872_0": {
     "namespace": "",
     "methods": [
       {
@@ -21326,7 +21526,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass898_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass898_0": {
     "namespace": "",
     "methods": [
       {
@@ -21343,7 +21543,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass89_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass89_0": {
     "namespace": "",
     "methods": [
       {
@@ -21360,7 +21560,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass89_1": {
+  "OriginalOnlyNavigation+<>c__DisplayClass89_1": {
     "namespace": "",
     "methods": [
       {
@@ -21378,7 +21578,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass912_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass912_0": {
     "namespace": "",
     "methods": [
       {
@@ -21398,7 +21598,7 @@
       "v"
     ]
   },
-  "<>c__DisplayClass914_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass914_0": {
     "namespace": "",
     "methods": [
       {
@@ -21416,7 +21616,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass924_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass924_0": {
     "namespace": "",
     "methods": [
       {
@@ -21434,7 +21634,7 @@
       "ok"
     ]
   },
-  "<>c__DisplayClass935_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass935_0": {
     "namespace": "",
     "methods": [
       {
@@ -21455,7 +21655,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass938_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass938_0": {
     "namespace": "",
     "methods": [
       {
@@ -21476,7 +21676,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass940_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass940_0": {
     "namespace": "",
     "methods": [
       {
@@ -21493,7 +21693,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass944_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass944_0": {
     "namespace": "",
     "methods": [
       {
@@ -21515,7 +21715,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass947_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass947_0": {
     "namespace": "",
     "methods": [
       {
@@ -21531,7 +21731,7 @@
       "logs"
     ]
   },
-  "<>c__DisplayClass95_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass95_0": {
     "namespace": "",
     "methods": [
       {
@@ -21556,7 +21756,7 @@
       "lay"
     ]
   },
-  "<>c__DisplayClass978_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass978_0": {
     "namespace": "",
     "methods": [
       {
@@ -21574,7 +21774,7 @@
       "cost"
     ]
   },
-  "<>c__DisplayClass980_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass980_0": {
     "namespace": "",
     "methods": [
       {
@@ -21596,7 +21796,7 @@
       "L"
     ]
   },
-  "<>c__DisplayClass983_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass983_0": {
     "namespace": "",
     "methods": [
       {
@@ -21619,7 +21819,7 @@
       "bossName"
     ]
   },
-  "<>c__DisplayClass989_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass989_0": {
     "namespace": "",
     "methods": [
       {
@@ -21636,7 +21836,7 @@
       "members"
     ]
   },
-  "<>c__DisplayClass990_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass990_0": {
     "namespace": "",
     "methods": [
       {
@@ -21653,7 +21853,7 @@
       "signed"
     ]
   },
-  "<>c__DisplayClass994_0": {
+  "OriginalOnlyNavigation+<>c__DisplayClass994_0": {
     "namespace": "",
     "methods": [
       {
@@ -21672,7 +21872,7 @@
       "<>4__this"
     ]
   },
-  "<AutoRebirth113>d__1610": {
+  "OriginalOnlyNavigation+<AutoRebirth113>d__1610": {
     "namespace": "",
     "methods": [
       {
@@ -21709,7 +21909,7 @@
       "<hid>5__3"
     ]
   },
-  "<BattleLoadRun15>d__299": {
+  "OriginalOnlyNavigation+<BattleLoadRun15>d__299": {
     "namespace": "",
     "methods": [
       {
@@ -21748,7 +21948,7 @@
       "<dur>5__4"
     ]
   },
-  "<BattleLoadRun16>d__819": {
+  "OriginalOnlyNavigation+<BattleLoadRun16>d__819": {
     "namespace": "",
     "methods": [
       {
@@ -21789,7 +21989,7 @@
       "<dur>5__6"
     ]
   },
-  "<GetRank14>d__691": {
+  "OriginalOnlyNavigation+<GetRank14>d__691": {
     "namespace": "",
     "methods": [
       {
@@ -21831,7 +22031,7 @@
       "<r>5__3"
     ]
   },
-  "<Later112>d__94": {
+  "OriginalOnlyNavigation+<Later112>d__94": {
     "namespace": "",
     "methods": [
       {
@@ -21866,7 +22066,7 @@
       "a"
     ]
   },
-  "<Welcome19>d__414": {
+  "OriginalOnlyNavigation+<Welcome19>d__414": {
     "namespace": "",
     "methods": [
       {
@@ -21900,7 +22100,7 @@
       "<>4__this"
     ]
   },
-  "<WheelSpin19>d__412": {
+  "OriginalOnlyNavigation+<WheelSpin19>d__412": {
     "namespace": "",
     "methods": [
       {
@@ -21944,7 +22144,7 @@
       "<lastTick>5__7"
     ]
   },
-  "Ink": {
+  "OriginalAvatarInk15+Ink": {
     "namespace": "",
     "methods": [
       {
@@ -21962,7 +22162,7 @@
       "height"
     ]
   },
-  "Doc": {
+  "OriginalAvatarInk15+Doc": {
     "namespace": "",
     "methods": [
       {
@@ -21971,14 +22171,10 @@
       }
     ],
     "fields": [
-      "items",
-      "fxSkills",
-      "ultimate",
-      "passive",
-      "grant"
+      "items"
     ]
   },
-  "Unit": {
+  "OriginalBattle+Unit": {
     "namespace": "",
     "methods": [
       {
@@ -22065,7 +22261,7 @@
       "halfW"
     ]
   },
-  "Phase": {
+  "OriginalBattle+Phase": {
     "namespace": "",
     "methods": [],
     "fields": [
@@ -22078,7 +22274,7 @@
       "Invalid"
     ]
   },
-  "Ev": {
+  "OriginalBattle+Ev": {
     "namespace": "",
     "methods": [
       {
@@ -22091,7 +22287,7 @@
       "a"
     ]
   },
-  "MonStat12": {
+  "OriginalBattle+MonStat12": {
     "namespace": "",
     "methods": [
       {
@@ -22113,7 +22309,7 @@
       "effects"
     ]
   },
-  "Doc12": {
+  "OriginalBattle+Doc12": {
     "namespace": "",
     "methods": [
       {
@@ -22125,7 +22321,7 @@
       "monStats"
     ]
   },
-  "Shot13": {
+  "OriginalBattle+Shot13": {
     "namespace": "",
     "methods": [
       {
@@ -22144,7 +22340,7 @@
       "effect"
     ]
   },
-  "Binding141": {
+  "OriginalBattle+Binding141": {
     "namespace": "",
     "methods": [
       {
@@ -22161,7 +22357,7 @@
       "baseRotation"
     ]
   },
-  "Buff141": {
+  "OriginalBattle+Buff141": {
     "namespace": "",
     "methods": [
       {
@@ -22181,7 +22377,7 @@
       "properties"
     ]
   },
-  "BuffSpDoc15": {
+  "OriginalBattle+BuffSpDoc15": {
     "namespace": "",
     "methods": [
       {
@@ -22193,7 +22389,7 @@
       "items"
     ]
   },
-  "BuffSp15Item": {
+  "OriginalBattle+BuffSp15Item": {
     "namespace": "",
     "methods": [
       {
@@ -22206,7 +22402,7 @@
       "ski"
     ]
   },
-  "HeldDoc15": {
+  "OriginalBattle+HeldDoc15": {
     "namespace": "",
     "methods": [
       {
@@ -22218,7 +22414,7 @@
       "items"
     ]
   },
-  "HeldDef15": {
+  "OriginalBattle+HeldDef15": {
     "namespace": "",
     "methods": [
       {
@@ -22236,7 +22432,7 @@
       "rot"
     ]
   },
-  "Held15": {
+  "OriginalBattle+Held15": {
     "namespace": "",
     "methods": [
       {
@@ -22249,7 +22445,28 @@
       "effect"
     ]
   },
-  "<>c__DisplayClass118_0": {
+  "OriginalBattle+<>c": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".cctor",
+        "signature_hex": "000001"
+      },
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<Update>b__106_0",
+        "signature_hex": "200208128944128944"
+      }
+    ],
+    "fields": [
+      "<>9",
+      "<>9__106_0"
+    ]
+  },
+  "OriginalBattle+<>c__DisplayClass118_0": {
     "namespace": "",
     "methods": [
       {
@@ -22264,7 +22481,7 @@
       "face"
     ]
   },
-  "<>c__DisplayClass118_1": {
+  "OriginalBattle+<>c__DisplayClass118_1": {
     "namespace": "",
     "methods": [
       {
@@ -22281,7 +22498,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass118_2": {
+  "OriginalBattle+<>c__DisplayClass118_2": {
     "namespace": "",
     "methods": [
       {
@@ -22299,7 +22516,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass119_0": {
+  "OriginalBattle+<>c__DisplayClass119_0": {
     "namespace": "",
     "methods": [
       {
@@ -22313,7 +22530,7 @@
       "cast"
     ]
   },
-  "<>c__DisplayClass119_1": {
+  "OriginalBattle+<>c__DisplayClass119_1": {
     "namespace": "",
     "methods": [
       {
@@ -22333,7 +22550,7 @@
       "<>9__0"
     ]
   },
-  "<>c__DisplayClass119_2": {
+  "OriginalBattle+<>c__DisplayClass119_2": {
     "namespace": "",
     "methods": [
       {
@@ -22350,7 +22567,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass137_0": {
+  "OriginalBattle+<>c__DisplayClass137_0": {
     "namespace": "",
     "methods": [
       {
@@ -22365,7 +22582,7 @@
       "face"
     ]
   },
-  "<>c__DisplayClass137_1": {
+  "OriginalBattle+<>c__DisplayClass137_1": {
     "namespace": "",
     "methods": [
       {
@@ -22379,7 +22596,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass137_2": {
+  "OriginalBattle+<>c__DisplayClass137_2": {
     "namespace": "",
     "methods": [
       {
@@ -22397,7 +22614,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass140_0": {
+  "OriginalBattle+<>c__DisplayClass140_0": {
     "namespace": "",
     "methods": [
       {
@@ -22414,7 +22631,7 @@
       "atk"
     ]
   },
-  "<>c__DisplayClass163_0": {
+  "OriginalBattle+<>c__DisplayClass163_0": {
     "namespace": "",
     "methods": [
       {
@@ -22447,7 +22664,7 @@
       "t0"
     ]
   },
-  "<>c__DisplayClass163_1": {
+  "OriginalBattle+<>c__DisplayClass163_1": {
     "namespace": "",
     "methods": [
       {
@@ -22463,7 +22680,7 @@
       "aa"
     ]
   },
-  "<>c__DisplayClass163_2": {
+  "OriginalBattle+<>c__DisplayClass163_2": {
     "namespace": "",
     "methods": [
       {
@@ -22481,7 +22698,23 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass177_0": {
+  "OriginalBattle+<>c__DisplayClass167_0": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<BeastFury92>b__0",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "aa"
+    ]
+  },
+  "OriginalBattle+<>c__DisplayClass177_0": {
     "namespace": "",
     "methods": [
       {
@@ -22498,7 +22731,36 @@
       "bag"
     ]
   },
-  "<>c__DisplayClass183_0": {
+  "OriginalBattle+<>c__DisplayClass181_0": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<ActorInput14>b__0",
+        "signature_hex": "2001011235"
+      },
+      {
+        "name": "<ActorInput14>b__1",
+        "signature_hex": "2001011235"
+      },
+      {
+        "name": "<ActorInput14>b__2",
+        "signature_hex": "2001011235"
+      },
+      {
+        "name": "<ActorInput14>b__3",
+        "signature_hex": "2001011235"
+      }
+    ],
+    "fields": [
+      "<>4__this",
+      "u"
+    ]
+  },
+  "OriginalBattle+<>c__DisplayClass183_0": {
     "namespace": "",
     "methods": [
       {
@@ -22523,7 +22785,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass200_0": {
+  "OriginalBattle+<>c__DisplayClass200_0": {
     "namespace": "",
     "methods": [
       {
@@ -22547,7 +22809,7 @@
       "<>9__0"
     ]
   },
-  "<>c__DisplayClass200_1": {
+  "OriginalBattle+<>c__DisplayClass200_1": {
     "namespace": "",
     "methods": [
       {
@@ -22564,7 +22826,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass256_0": {
+  "OriginalBattle+<>c__DisplayClass256_0": {
     "namespace": "",
     "methods": [
       {
@@ -22576,7 +22838,7 @@
       "u"
     ]
   },
-  "<>c__DisplayClass256_1": {
+  "OriginalBattle+<>c__DisplayClass256_1": {
     "namespace": "",
     "methods": [
       {
@@ -22645,7 +22907,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<Zone113Run>d__294": {
+  "OriginalBattle+<Zone113Run>d__294": {
     "namespace": "",
     "methods": [
       {
@@ -22684,7 +22946,7 @@
       "<t>5__2"
     ]
   },
-  "Flags": {
+  "OriginalBattleLua15+Flags": {
     "namespace": "",
     "methods": [
       {
@@ -22705,7 +22967,48 @@
       "stopped"
     ]
   },
-  "<>c__DisplayClass10_0": {
+  "OriginalBattleLua15+<>c": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".cctor",
+        "signature_hex": "000001"
+      },
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<.ctor>b__3_0",
+        "signature_hex": "2001127d128081"
+      },
+      {
+        "name": "<Begin>b__11_0",
+        "signature_hex": "2001127d128081"
+      },
+      {
+        "name": "<Begin>b__11_1",
+        "signature_hex": "2001127d128081"
+      },
+      {
+        "name": "<Begin>b__11_9",
+        "signature_hex": "2001127d128081"
+      },
+      {
+        "name": "<Begin>b__11_12",
+        "signature_hex": "2001127d128081"
+      }
+    ],
+    "fields": [
+      "<>9",
+      "<>9__3_0",
+      "<>9__11_0",
+      "<>9__11_1",
+      "<>9__11_9",
+      "<>9__11_12"
+    ]
+  },
+  "OriginalBattleLua15+<>c__DisplayClass10_0": {
     "namespace": "",
     "methods": [
       {
@@ -22741,7 +23044,7 @@
       "attack"
     ]
   },
-  "<>c__DisplayClass11_0": {
+  "OriginalBattleLua15+<>c__DisplayClass11_0": {
     "namespace": "",
     "methods": [
       {
@@ -22798,7 +23101,7 @@
       "id"
     ]
   },
-  "<>c__DisplayClass2_0": {
+  "OriginalBattleLua15+<>c__DisplayClass2_0": {
     "namespace": "",
     "methods": [
       {
@@ -22814,7 +23117,7 @@
       "callback"
     ]
   },
-  "Glyph": {
+  "OriginalBmText+Glyph": {
     "namespace": "",
     "methods": [
       {
@@ -22833,7 +23136,7 @@
       "xa"
     ]
   },
-  "FontData": {
+  "OriginalBmText+FontData": {
     "namespace": "",
     "methods": [
       {
@@ -22849,7 +23152,7 @@
       "chars"
     ]
   },
-  "Loaded": {
+  "OriginalBmText+Loaded": {
     "namespace": "",
     "methods": [
       {
@@ -22864,7 +23167,7 @@
       "sprites"
     ]
   },
-  "Settings": {
+  "OriginalBuildProfile14+Settings": {
     "namespace": "",
     "methods": [
       {
@@ -22881,7 +23184,7 @@
       "startHero"
     ]
   },
-  "Skill": {
+  "OriginalCombatData+Skill": {
     "namespace": "",
     "methods": [
       {
@@ -22893,11 +23196,34 @@
       "id",
       "hero",
       "sys",
+      "lv",
+      "learn",
+      "logicType",
       "ski",
-      "snd"
+      "range",
+      "isStop",
+      "isHideEffect",
+      "isAim",
+      "limit",
+      "side",
+      "name",
+      "filter",
+      "geometry",
+      "sound",
+      "before",
+      "casting",
+      "impact",
+      "after",
+      "passiveBuffs",
+      "mult",
+      "extent",
+      "angleOrHeight",
+      "flatAttack",
+      "teleport",
+      "passive"
     ]
   },
-  "Buff": {
+  "OriginalCombatData+Buff": {
     "namespace": "",
     "methods": [
       {
@@ -22924,7 +23250,7 @@
       "conflicts"
     ]
   },
-  "Monster": {
+  "OriginalCombatData+Monster": {
     "namespace": "",
     "methods": [
       {
@@ -22934,18 +23260,10 @@
     ],
     "fields": [
       "id",
-      "photo",
-      "hp",
-      "atk",
-      "def",
-      "move",
-      "boss",
-      "lv",
-      "name",
-      "anim"
+      "skills"
     ]
   },
-  "Node": {
+  "OriginalCombatData+Doc": {
     "namespace": "",
     "methods": [
       {
@@ -22954,17 +23272,61 @@
       }
     ],
     "fields": [
-      "data",
-      "rect",
-      "quad",
-      "spine",
-      "ribbon",
-      "sequences",
-      "inherited",
-      "emitters"
+      "skills",
+      "buffs",
+      "monsters"
     ]
   },
-  "Particle141": {
+  "OriginalFxLib+Node": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "t0",
+      "t1",
+      "x",
+      "y",
+      "tex",
+      "grid",
+      "size",
+      "tint",
+      "scale",
+      "rot",
+      "alpha",
+      "rects",
+      "meshes15",
+      "frames15",
+      "kind",
+      "blendSrc",
+      "blendDst",
+      "parent",
+      "trailCount",
+      "loopMode",
+      "loopStart",
+      "loopEnd",
+      "baseScale",
+      "baseRot",
+      "scaleX",
+      "scaleY",
+      "rotX",
+      "rotY",
+      "rotZ",
+      "posX",
+      "posY",
+      "rgba",
+      "frameUVs",
+      "trail",
+      "frameTextures",
+      "spine",
+      "action",
+      "particles"
+    ]
+  },
+  "OriginalFxLib+Particle141": {
     "namespace": "",
     "methods": [
       {
@@ -23001,7 +23363,7 @@
       "ringCurve"
     ]
   },
-  "Eff": {
+  "OriginalFxLib+Eff": {
     "namespace": "",
     "methods": [
       {
@@ -23016,7 +23378,7 @@
       "nodes"
     ]
   },
-  "Ref": {
+  "OriginalFxLib+Ref": {
     "namespace": "",
     "methods": [
       {
@@ -23034,7 +23396,7 @@
       "bone"
     ]
   },
-  "Bullet": {
+  "OriginalFxLib+Bullet": {
     "namespace": "",
     "methods": [
       {
@@ -23050,7 +23412,7 @@
       "effects"
     ]
   },
-  "Ski": {
+  "OriginalFxLib+Ski": {
     "namespace": "",
     "methods": [
       {
@@ -23067,7 +23429,23 @@
       "bullets"
     ]
   },
-  "Mon": {
+  "OriginalFxLib+Skill": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "id",
+      "hero",
+      "sys",
+      "ski",
+      "snd"
+    ]
+  },
+  "OriginalFxLib+Mon": {
     "namespace": "",
     "methods": [
       {
@@ -23080,7 +23458,7 @@
       "ski"
     ]
   },
-  "Data": {
+  "OriginalFxLib+Data": {
     "namespace": "",
     "methods": [
       {
@@ -23096,7 +23474,26 @@
       "normalTex"
     ]
   },
-  "P": {
+  "OriginalEffect+Layer": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "n",
+      "img",
+      "r",
+      "frames",
+      "size",
+      "tint",
+      "parts",
+      "seed"
+    ]
+  },
+  "OriginalSparkles+P": {
     "namespace": "",
     "methods": [
       {
@@ -23114,7 +23511,7 @@
       "drift"
     ]
   },
-  "Item": {
+  "OriginalGameData+Item": {
     "namespace": "",
     "methods": [
       {
@@ -23138,7 +23535,7 @@
       "attrs"
     ]
   },
-  "ItemList": {
+  "OriginalGameData+ItemList": {
     "namespace": "",
     "methods": [
       {
@@ -23150,7 +23547,7 @@
       "items"
     ]
   },
-  "Hero": {
+  "OriginalGameData+Hero": {
     "namespace": "",
     "methods": [
       {
@@ -23190,7 +23587,7 @@
       "skillInfo"
     ]
   },
-  "SkillInfo": {
+  "OriginalGameData+SkillInfo": {
     "namespace": "",
     "methods": [
       {
@@ -23210,7 +23607,28 @@
       "snd"
     ]
   },
-  "MonsterList": {
+  "OriginalGameData+Monster": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "id",
+      "photo",
+      "hp",
+      "atk",
+      "def",
+      "move",
+      "boss",
+      "lv",
+      "name",
+      "anim"
+    ]
+  },
+  "OriginalGameData+MonsterList": {
     "namespace": "",
     "methods": [
       {
@@ -23222,7 +23640,7 @@
       "items"
     ]
   },
-  "Suit": {
+  "OriginalGameData+Suit": {
     "namespace": "",
     "methods": [
       {
@@ -23236,7 +23654,7 @@
       "desc"
     ]
   },
-  "SuitList": {
+  "OriginalGameData+SuitList": {
     "namespace": "",
     "methods": [
       {
@@ -23248,7 +23666,7 @@
       "items"
     ]
   },
-  "ServantLevel": {
+  "OriginalGameData+ServantLevel": {
     "namespace": "",
     "methods": [
       {
@@ -23262,7 +23680,7 @@
       "stuffs"
     ]
   },
-  "Servant": {
+  "OriginalGameData+Servant": {
     "namespace": "",
     "methods": [
       {
@@ -23281,7 +23699,7 @@
       "levels"
     ]
   },
-  "Vip": {
+  "OriginalGameData+Vip": {
     "namespace": "",
     "methods": [
       {
@@ -23297,7 +23715,7 @@
       "gift"
     ]
   },
-  "VipList": {
+  "OriginalGameData+VipList": {
     "namespace": "",
     "methods": [
       {
@@ -23309,7 +23727,7 @@
       "items"
     ]
   },
-  "CrystalLevel": {
+  "OriginalGameData+CrystalLevel": {
     "namespace": "",
     "methods": [
       {
@@ -23324,7 +23742,7 @@
       "attrs"
     ]
   },
-  "CrystalLevelList": {
+  "OriginalGameData+CrystalLevelList": {
     "namespace": "",
     "methods": [
       {
@@ -23336,7 +23754,7 @@
       "items"
     ]
   },
-  "Rebirth": {
+  "OriginalGameData+Rebirth": {
     "namespace": "",
     "methods": [
       {
@@ -23354,7 +23772,7 @@
       "stuffs"
     ]
   },
-  "RebirthList": {
+  "OriginalGameData+RebirthList": {
     "namespace": "",
     "methods": [
       {
@@ -23366,7 +23784,7 @@
       "items"
     ]
   },
-  "OpenLevel": {
+  "OriginalGameData+OpenLevel": {
     "namespace": "",
     "methods": [
       {
@@ -23381,7 +23799,7 @@
       "lv"
     ]
   },
-  "OpenLevelList": {
+  "OriginalGameData+OpenLevelList": {
     "namespace": "",
     "methods": [
       {
@@ -23393,7 +23811,7 @@
       "items"
     ]
   },
-  "Partner": {
+  "OriginalGameData+Partner": {
     "namespace": "",
     "methods": [
       {
@@ -23408,7 +23826,7 @@
       "desc"
     ]
   },
-  "HeroList": {
+  "OriginalGameData+HeroList": {
     "namespace": "",
     "methods": [
       {
@@ -23420,7 +23838,7 @@
       "items"
     ]
   },
-  "Chapter": {
+  "OriginalGameData+Chapter": {
     "namespace": "",
     "methods": [
       {
@@ -23438,7 +23856,7 @@
       "num"
     ]
   },
-  "ChapterList": {
+  "OriginalGameData+ChapterList": {
     "namespace": "",
     "methods": [
       {
@@ -23450,7 +23868,7 @@
       "items"
     ]
   },
-  "Stage": {
+  "OriginalGameData+Stage": {
     "namespace": "",
     "methods": [
       {
@@ -23478,7 +23896,7 @@
       "monsters"
     ]
   },
-  "StageList": {
+  "OriginalGameData+StageList": {
     "namespace": "",
     "methods": [
       {
@@ -23490,7 +23908,7 @@
       "items"
     ]
   },
-  "IdList": {
+  "OriginalGameData+IdList": {
     "namespace": "",
     "methods": [
       {
@@ -23502,7 +23920,7 @@
       "ids"
     ]
   },
-  "IndexItem": {
+  "OriginalGameData+IndexItem": {
     "namespace": "",
     "methods": [
       {
@@ -23517,7 +23935,7 @@
       "name"
     ]
   },
-  "IndexList": {
+  "OriginalGameData+IndexList": {
     "namespace": "",
     "methods": [
       {
@@ -23529,7 +23947,7 @@
       "items"
     ]
   },
-  "Task": {
+  "OriginalGameData+Task": {
     "namespace": "",
     "methods": [
       {
@@ -23546,7 +23964,7 @@
       "reward"
     ]
   },
-  "TaskList": {
+  "OriginalGameData+TaskList": {
     "namespace": "",
     "methods": [
       {
@@ -23558,7 +23976,7 @@
       "items"
     ]
   },
-  "HallLevel": {
+  "OriginalGameData+HallLevel": {
     "namespace": "",
     "methods": [
       {
@@ -23574,7 +23992,7 @@
       "awards"
     ]
   },
-  "Hall": {
+  "OriginalGameData+Hall": {
     "namespace": "",
     "methods": [
       {
@@ -23587,7 +24005,7 @@
       "levels"
     ]
   },
-  "HallList": {
+  "OriginalGameData+HallList": {
     "namespace": "",
     "methods": [
       {
@@ -23599,7 +24017,7 @@
       "items"
     ]
   },
-  "Card": {
+  "OriginalGameData+Card": {
     "namespace": "",
     "methods": [
       {
@@ -23615,7 +24033,7 @@
       "oy"
     ]
   },
-  "CardList": {
+  "OriginalGameData+CardList": {
     "namespace": "",
     "methods": [
       {
@@ -23627,7 +24045,7 @@
       "items"
     ]
   },
-  "Pair": {
+  "OriginalGameData+Pair": {
     "namespace": "",
     "methods": [
       {
@@ -23640,7 +24058,7 @@
       "v"
     ]
   },
-  "PairList": {
+  "OriginalGameData+PairList": {
     "namespace": "",
     "methods": [
       {
@@ -23652,7 +24070,43 @@
       "items"
     ]
   },
-  "Chest": {
+  "OriginalGameData+<>c": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".cctor",
+        "signature_hex": "000001"
+      },
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<LoadAll>b__70_0",
+        "signature_hex": "200102128a3c"
+      }
+    ],
+    "fields": [
+      "<>9",
+      "<>9__70_0"
+    ]
+  },
+  "OriginalLimitedPartnerConfig15+Reward": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "id",
+      "count",
+      "weight",
+      "hero"
+    ]
+  },
+  "OriginalLimitedPartnerConfig15+Chest": {
     "namespace": "",
     "methods": [
       {
@@ -23665,7 +24119,7 @@
       "rewards"
     ]
   },
-  "<>c__DisplayClass8_0": {
+  "OriginalMailLogic14+<>c__DisplayClass8_0": {
     "namespace": "",
     "methods": [
       {
@@ -23681,7 +24135,7 @@
       "ids"
     ]
   },
-  "<Read>d__0": {
+  "OriginalNativeCommands141+<Read>d__0": {
     "namespace": "",
     "methods": [
       {
@@ -23727,7 +24181,26 @@
       "<>7__wrap2"
     ]
   },
-  "Emitter": {
+  "OriginalNativeEffect141+Node": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "data",
+      "rect",
+      "quad",
+      "spine",
+      "ribbon",
+      "sequences",
+      "inherited",
+      "emitters"
+    ]
+  },
+  "OriginalNativeEffect141+Emitter": {
     "namespace": "",
     "methods": [
       {
@@ -23746,7 +24219,7 @@
       "burstFired"
     ]
   },
-  "P152": {
+  "OriginalNativeEffect141+P152": {
     "namespace": "",
     "methods": [
       {
@@ -23779,7 +24252,7 @@
       "colE"
     ]
   },
-  "Segment": {
+  "OriginalRibbon141+Segment": {
     "namespace": "",
     "methods": [],
     "fields": [
@@ -23788,7 +24261,7 @@
       "time"
     ]
   },
-  "GuideRow": {
+  "OriginalRules16+GuideRow": {
     "namespace": "",
     "methods": [
       {
@@ -23816,7 +24289,7 @@
       "noticeStr"
     ]
   },
-  "DialogRow": {
+  "OriginalRules16+DialogRow": {
     "namespace": "",
     "methods": [
       {
@@ -23834,7 +24307,26 @@
       "text"
     ]
   },
-  "Mesh": {
+  "OriginalRules16+Doc": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "rewardPower",
+      "staminaCap",
+      "energyCap",
+      "staminaBuys",
+      "babidiTries",
+      "flipRounds",
+      "guide",
+      "dialog"
+    ]
+  },
+  "OriginalSkillMesh15+Mesh": {
     "namespace": "",
     "methods": [
       {
@@ -23848,7 +24340,7 @@
       "vertices"
     ]
   },
-  "Part": {
+  "OriginalSkillMesh15+Part": {
     "namespace": "",
     "methods": [
       {
@@ -23868,7 +24360,7 @@
       "speedV"
     ]
   },
-  "Frame": {
+  "OriginalSkillMesh15+Frame": {
     "namespace": "",
     "methods": [
       {
@@ -23880,7 +24372,7 @@
       "parts"
     ]
   },
-  "Region": {
+  "OriginalSpineCore+Region": {
     "namespace": "",
     "methods": [
       {
@@ -23901,7 +24393,7 @@
       "oy"
     ]
   },
-  "BoneData": {
+  "OriginalSpineCore+BoneData": {
     "namespace": "",
     "methods": [
       {
@@ -23919,7 +24411,7 @@
       "sy"
     ]
   },
-  "SlotData": {
+  "OriginalSpineCore+SlotData": {
     "namespace": "",
     "methods": [
       {
@@ -23937,7 +24429,7 @@
       "a"
     ]
   },
-  "Att": {
+  "OriginalSpineCore+Att": {
     "namespace": "",
     "methods": [
       {
@@ -23966,7 +24458,7 @@
       "vertexCount"
     ]
   },
-  "Curve": {
+  "OriginalSpineCore+Curve": {
     "namespace": "",
     "methods": [
       {
@@ -23982,7 +24474,7 @@
       "cy2"
     ]
   },
-  "KeyF": {
+  "OriginalSpineCore+KeyF": {
     "namespace": "",
     "methods": [
       {
@@ -23997,7 +24489,7 @@
       "s"
     ]
   },
-  "BoneTl": {
+  "OriginalSpineCore+BoneTl": {
     "namespace": "",
     "methods": [
       {
@@ -24011,7 +24503,7 @@
       "keys"
     ]
   },
-  "SlotTl": {
+  "OriginalSpineCore+SlotTl": {
     "namespace": "",
     "methods": [
       {
@@ -24025,7 +24517,7 @@
       "keys"
     ]
   },
-  "DeformTl": {
+  "OriginalSpineCore+DeformTl": {
     "namespace": "",
     "methods": [
       {
@@ -24039,7 +24531,7 @@
       "keys"
     ]
   },
-  "OrderKey": {
+  "OriginalSpineCore+OrderKey": {
     "namespace": "",
     "methods": [
       {
@@ -24052,7 +24544,7 @@
       "order"
     ]
   },
-  "SpineEvent": {
+  "OriginalSpineCore+SpineEvent": {
     "namespace": "",
     "methods": [
       {
@@ -24065,7 +24557,7 @@
       "name"
     ]
   },
-  "Anim": {
+  "OriginalSpineCore+Anim": {
     "namespace": "",
     "methods": [
       {
@@ -24074,12 +24566,15 @@
       }
     ],
     "fields": [
-      "name",
-      "start",
-      "end"
+      "events",
+      "duration",
+      "bones",
+      "slots",
+      "deforms",
+      "order"
     ]
   },
-  "Clip": {
+  "OriginalFrameSet+Clip": {
     "namespace": "",
     "methods": [
       {
@@ -24097,7 +24592,7 @@
       "loop"
     ]
   },
-  "Meta": {
+  "OriginalFrameSet+Meta": {
     "namespace": "",
     "methods": [
       {
@@ -24116,7 +24611,7 @@
       "map"
     ]
   },
-  "Count": {
+  "OriginalState+Count": {
     "namespace": "",
     "methods": [
       {
@@ -24129,7 +24624,7 @@
       "n"
     ]
   },
-  "HeroState": {
+  "OriginalState+HeroState": {
     "namespace": "",
     "methods": [
       {
@@ -24150,7 +24645,21 @@
       "crystals"
     ]
   },
-  "Track": {
+  "OriginalTimeline+Anim": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "name",
+      "start",
+      "end"
+    ]
+  },
+  "OriginalTimeline+Track": {
     "namespace": "",
     "methods": [
       {
@@ -24167,7 +24676,20 @@
       "v"
     ]
   },
-  "KeyList": {
+  "OriginalTimeline+Doc": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "anims",
+      "tracks"
+    ]
+  },
+  "OriginalUiRenderer+KeyList": {
     "namespace": "",
     "methods": [
       {
@@ -24179,7 +24701,7 @@
       "keys"
     ]
   },
-  "BaseTint": {
+  "OriginalUiRenderer+BaseTint": {
     "namespace": "",
     "methods": [
       {
@@ -24191,24 +24713,19 @@
       "color"
     ]
   },
-  "<>c__DisplayClass25_0": {
+  "OriginalUiRenderer+<>c__DisplayClass25_0": {
     "namespace": "",
     "methods": [
       {
         "name": ".ctor",
         "signature_hex": "200001"
-      },
-      {
-        "name": "<Retry>b__0",
-        "signature_hex": "200001"
       }
     ],
     "fields": [
-      "host",
-      "done"
+      "click"
     ]
   },
-  "<>c__DisplayClass25_1": {
+  "OriginalUiRenderer+<>c__DisplayClass25_1": {
     "namespace": "",
     "methods": [
       {
@@ -24226,7 +24743,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass25_2": {
+  "OriginalUiRenderer+<>c__DisplayClass25_2": {
     "namespace": "",
     "methods": [
       {
@@ -24243,7 +24760,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "<>c__DisplayClass25_3": {
+  "OriginalUiRenderer+<>c__DisplayClass25_3": {
     "namespace": "",
     "methods": [
       {
@@ -24260,7 +24777,7 @@
       "CS$<>8__locals3"
     ]
   },
-  "Entry": {
+  "OriginalRebirth91+Entry": {
     "namespace": "",
     "methods": [
       {
@@ -24269,11 +24786,28 @@
       }
     ],
     "fields": [
-      "bundle",
-      "asset"
+      "id",
+      "icons",
+      "halos",
+      "names",
+      "descs",
+      "attrs",
+      "auras"
     ]
   },
-  "Ult": {
+  "OriginalRebirth91+Doc": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "items"
+    ]
+  },
+  "OriginalCustom92+Ult": {
     "namespace": "",
     "methods": [
       {
@@ -24305,7 +24839,7 @@
       "hitEff"
     ]
   },
-  "Passive": {
+  "OriginalCustom92+Passive": {
     "namespace": "",
     "methods": [
       {
@@ -24321,7 +24855,7 @@
       "time"
     ]
   },
-  "Grant": {
+  "OriginalCustom92+Grant": {
     "namespace": "",
     "methods": [
       {
@@ -24335,7 +24869,44 @@
       "star"
     ]
   },
-  "<>c__DisplayClass7_0": {
+  "OriginalCustom92+Doc": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "items",
+      "fxSkills",
+      "ultimate",
+      "passive",
+      "grant"
+    ]
+  },
+  "OriginalCustom92+<>c": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".cctor",
+        "signature_hex": "000001"
+      },
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<Heroes>b__7_2",
+        "signature_hex": "200102128a3c"
+      }
+    ],
+    "fields": [
+      "<>9",
+      "<>9__7_2"
+    ]
+  },
+  "OriginalCustom92+<>c__DisplayClass7_0": {
     "namespace": "",
     "methods": [
       {
@@ -24351,7 +24922,7 @@
       "h"
     ]
   },
-  "<>c__DisplayClass7_1": {
+  "OriginalCustom92+<>c__DisplayClass7_1": {
     "namespace": "",
     "methods": [
       {
@@ -24367,7 +24938,7 @@
       "pick"
     ]
   },
-  "Row": {
+  "TTRTEvents+Row": {
     "namespace": "",
     "methods": [
       {
@@ -24382,7 +24953,7 @@
       "reward"
     ]
   },
-  "Event": {
+  "TTRTEvents+Event": {
     "namespace": "",
     "methods": [
       {
@@ -24398,7 +24969,7 @@
       "rows"
     ]
   },
-  "Mail": {
+  "TTRTGifts+Mail": {
     "namespace": "",
     "methods": [
       {
@@ -24413,7 +24984,7 @@
       "reward"
     ]
   },
-  "Code": {
+  "TTRTGifts+Code": {
     "namespace": "",
     "methods": [
       {
@@ -24428,7 +24999,7 @@
       "until"
     ]
   },
-  "Zone": {
+  "TTRTConfig+Zone": {
     "namespace": "",
     "methods": [
       {
@@ -24442,7 +25013,7 @@
       "url"
     ]
   },
-  "AuthReq": {
+  "TTRTNet+AuthReq": {
     "namespace": "",
     "methods": [
       {
@@ -24455,7 +25026,7 @@
       "password"
     ]
   },
-  "AuthRes": {
+  "TTRTNet+AuthRes": {
     "namespace": "",
     "methods": [
       {
@@ -24471,7 +25042,7 @@
       "id"
     ]
   },
-  "SaveRes": {
+  "TTRTNet+SaveRes": {
     "namespace": "",
     "methods": [
       {
@@ -24486,7 +25057,7 @@
       "rev"
     ]
   },
-  "SaveReq": {
+  "TTRTNet+SaveReq": {
     "namespace": "",
     "methods": [
       {
@@ -24499,7 +25070,7 @@
       "rev"
     ]
   },
-  "RedeemRes": {
+  "TTRTNet+RedeemRes": {
     "namespace": "",
     "methods": [
       {
@@ -24514,7 +25085,7 @@
       "error"
     ]
   },
-  "RedeemReq": {
+  "TTRTNet+RedeemReq": {
     "namespace": "",
     "methods": [
       {
@@ -24526,7 +25097,7 @@
       "code"
     ]
   },
-  "MailItem": {
+  "TTRTNet+MailItem": {
     "namespace": "",
     "methods": [
       {
@@ -24543,7 +25114,7 @@
       "date"
     ]
   },
-  "MailRes": {
+  "TTRTNet+MailRes": {
     "namespace": "",
     "methods": [
       {
@@ -24557,7 +25128,7 @@
       "error"
     ]
   },
-  "RoleItem": {
+  "TTRTNet+RoleItem": {
     "namespace": "",
     "methods": [
       {
@@ -24577,7 +25148,7 @@
       "pid"
     ]
   },
-  "RolesRes": {
+  "TTRTNet+RolesRes": {
     "namespace": "",
     "methods": [
       {
@@ -24591,7 +25162,7 @@
       "error"
     ]
   },
-  "<Auth>d__23": {
+  "TTRTNet+<Auth>d__23": {
     "namespace": "",
     "methods": [
       {
@@ -24634,7 +25205,7 @@
       "<r>5__2"
     ]
   },
-  "<Call>d__28": {
+  "TTRTNet+<Call>d__28": {
     "namespace": "",
     "methods": [
       {
@@ -24677,7 +25248,7 @@
       "<r>5__2"
     ]
   },
-  "<FlushCo>d__33": {
+  "TTRTNet+<FlushCo>d__33": {
     "namespace": "",
     "methods": [
       {
@@ -24722,7 +25293,7 @@
       "<r>5__4"
     ]
   },
-  "<Load>d__24": {
+  "TTRTNet+<Load>d__24": {
     "namespace": "",
     "methods": [
       {
@@ -24763,7 +25334,7 @@
       "<r>5__3"
     ]
   },
-  "<Mail>d__27": {
+  "TTRTNet+<Mail>d__27": {
     "namespace": "",
     "methods": [
       {
@@ -24803,7 +25374,7 @@
       "<r>5__2"
     ]
   },
-  "<Push>d__35": {
+  "TTRTNet+<Push>d__35": {
     "namespace": "",
     "methods": [
       {
@@ -24844,7 +25415,7 @@
       "<r>5__3"
     ]
   },
-  "<Redeem>d__26": {
+  "TTRTNet+<Redeem>d__26": {
     "namespace": "",
     "methods": [
       {
@@ -24885,7 +25456,7 @@
       "<r>5__2"
     ]
   },
-  "<Roles>d__25": {
+  "TTRTNet+<Roles>d__25": {
     "namespace": "",
     "methods": [
       {
@@ -24925,7 +25496,7 @@
       "<r>5__2"
     ]
   },
-  "<>c__DisplayClass29_0": {
+  "TTRTLogin+<>c__DisplayClass29_0": {
     "namespace": "",
     "methods": [
       {
@@ -24943,7 +25514,7 @@
       "net"
     ]
   },
-  "<>c__DisplayClass30_0": {
+  "TTRTLogin+<>c__DisplayClass30_0": {
     "namespace": "",
     "methods": [
       {
@@ -24960,7 +25531,7 @@
       "a"
     ]
   },
-  "<>c__DisplayClass31_0": {
+  "TTRTLogin+<>c__DisplayClass31_0": {
     "namespace": "",
     "methods": [
       {
@@ -24989,7 +25560,7 @@
       "net"
     ]
   },
-  "<>c__DisplayClass32_0": {
+  "TTRTLogin+<>c__DisplayClass32_0": {
     "namespace": "",
     "methods": [
       {
@@ -25006,7 +25577,7 @@
       "cfg"
     ]
   },
-  "<>c__DisplayClass37_0": {
+  "TTRTLogin+<>c__DisplayClass37_0": {
     "namespace": "",
     "methods": [
       {
@@ -25028,7 +25599,7 @@
       "<>4__this"
     ]
   },
-  "<>c__DisplayClass45_0": {
+  "TTRTLogin+<>c__DisplayClass45_0": {
     "namespace": "",
     "methods": [
       {
@@ -25041,7 +25612,7 @@
       "zs"
     ]
   },
-  "<>c__DisplayClass45_1": {
+  "TTRTLogin+<>c__DisplayClass45_1": {
     "namespace": "",
     "methods": [
       {
@@ -25072,7 +25643,7 @@
       "CS$<>8__locals1"
     ]
   },
-  "<>c__DisplayClass45_2": {
+  "TTRTLogin+<>c__DisplayClass45_2": {
     "namespace": "",
     "methods": [
       {
@@ -25098,7 +25669,7 @@
       "CS$<>8__locals2"
     ]
   },
-  "PBundle": {
+  "TTRTRes+PBundle": {
     "namespace": "",
     "methods": [
       {
@@ -25112,7 +25683,7 @@
       "size"
     ]
   },
-  "PManifest": {
+  "TTRTRes+PManifest": {
     "namespace": "",
     "methods": [
       {
@@ -25128,7 +25699,37 @@
       "bundles"
     ]
   },
-  "<Run>d__27": {
+  "TTRTRes+Entry": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "bundle",
+      "asset"
+    ]
+  },
+  "TTRTRes+<>c__DisplayClass25_0": {
+    "namespace": "",
+    "methods": [
+      {
+        "name": ".ctor",
+        "signature_hex": "200001"
+      },
+      {
+        "name": "<Retry>b__0",
+        "signature_hex": "200001"
+      }
+    ],
+    "fields": [
+      "host",
+      "done"
+    ]
+  },
+  "TTRTRes+<Run>d__27": {
     "namespace": "",
     "methods": [
       {
@@ -25185,102 +25786,102 @@
       "<t>5__15"
     ]
   },
-  "__StaticArrayInitTypeSize=6": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=6": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=12": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=12": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=16": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=16": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=20": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=20": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=24": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=24": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=28": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=28": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=32": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=32": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=36": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=36": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=40": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=40": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=48": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=48": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=60": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=60": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=64": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=64": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=68": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=68": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=80": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=80": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=96": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=96": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=104": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=104": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=120": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=120": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=192": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=192": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=512": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=512": {
     "namespace": "",
     "methods": [],
     "fields": []
   },
-  "__StaticArrayInitTypeSize=640": {
+  "<PrivateImplementationDetails>+__StaticArrayInitTypeSize=640": {
     "namespace": "",
     "methods": [],
     "fields": []

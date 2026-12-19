@@ -1,0 +1,41 @@
+{
+  "scene_normalization": {
+    "exit_code": 0,
+    "payload_verification": "All objects and external paths compared after re-encoding four files"
+  },
+  "scene_export": {
+    "exit_code": 0,
+    "scenes": 1,
+    "scene_documents": 10
+  },
+  "csharp_isolated": {
+    "command": "./Verification/run_checks.ps1",
+    "exit_code": 0,
+    "moonsharp_checks_passed": 21,
+    "native_vector_slots_checked": 15,
+    "fresh_arrays_passed": true
+  },
+  "lua_syntax": {
+    "exit_code": 0,
+    "files": 263,
+    "errors": 0
+  },
+  "lua_formula_fixtures": {
+    "exit_code": 0,
+    "checks_passed": 9
+  },
+  "workflow_actionlint": {
+    "exit_code": 0,
+    "version": "1.7.12"
+  },
+  "ios_preflight": {
+    "exit_code": 2,
+    "ready": false,
+    "missing_script_classes": 46,
+    "missing_resource_paths": 8723
+  },
+  "unity_editor_compilation": false,
+  "github_workflow_executed": false,
+  "ios_ipa_built": false,
+  "gameplay_observed": false
+}

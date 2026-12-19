@@ -24,8 +24,8 @@ def main():
                         format="%(levelname)s %(message)s")
     apk, executable, output = (p.resolve() for p in
                                 (args.apk, args.assetripper, args.output))
-    if not apk.is_file() or not executable.is_file():
-        parser.error("APK and AssetRipper executable must exist")
+    if not (apk.is_file() or apk.is_dir()) or not executable.is_file():
+        parser.error("APK/input directory and AssetRipper executable must exist")
     if output.exists() and any(output.iterdir()):
         parser.error("output must be absent or empty; refusing to replace files")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -53,10 +53,11 @@ def main():
                     time.sleep(0.3)
             else:
                 raise TimeoutError("AssetRipper did not start within 30 seconds")
-            for route in ("/LoadFile", "/Export/UnityProject"):
+            load_route = "/LoadFolder" if apk.is_dir() else "/LoadFile"
+            for route in (load_route, "/Export/UnityProject"):
                 if "post" not in schema.get("paths", {}).get(route, {}):
                     raise RuntimeError(f"AssetRipper does not expose expected route {route}")
-            for route, path in (("/LoadFile", apk), ("/Export/UnityProject", output)):
+            for route, path in ((load_route, apk), ("/Export/UnityProject", output)):
                 logging.info("%s %s", route, path)
                 request = urllib.request.Request(
                     base + route, urllib.parse.urlencode({"Path": str(path)}).encode(),

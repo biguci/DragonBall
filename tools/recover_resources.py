@@ -68,8 +68,8 @@ def main():
     if version_file.exists() and version_file.read_text(encoding="utf-8") != version:
         raise FileExistsError(f"Refusing to change {version_file}")
     version_file.write_text(version, encoding="utf-8")
-    report = {"status": "Resources recovered; gameplay C# and executable scene are not restored.",
-              "ready_for_ios": False, "all_text_requested": args.all_text,
+    report = {"status": "TextAsset recovery only; scene and gameplay readiness are checked separately.",
+              "all_text_requested": args.all_text,
               "resource_count": len(manifest), "bytes": sum(x["bytes"] for x in manifest),
               "resources": manifest}
     (ROOT / "reports/recovered-resources.json").write_text(

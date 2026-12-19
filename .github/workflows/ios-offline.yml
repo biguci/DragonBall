@@ -1,0 +1,93 @@
+name: Restore checks and iOS offline build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-managed:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run restored C# with MoonSharp
+        shell: pwsh
+        run: ./Verification/run_checks.ps1
+
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify source and asset restoration
+        run: python tools/preflight_ios.py
+      - name: Publish restoration status
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-restoration-status
+          path: reports/ios-preflight.json
+          if-no-files-found: error
+
+  build-ios:
+    needs: [verify-managed, preflight]
+    runs-on: macos-15
+    timeout-minutes: 120
+    env:
+      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+      IOS_XCODE_OUTPUT: ${{ github.workspace }}/build/ios
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Require Unity build license
+        shell: bash
+        run: |
+          if [[ -z "${UNITY_LICENSE}" ]]; then
+            echo 'UNITY_LICENSE must contain a valid Unity license for this build host.' >&2
+            exit 1
+          fi
+      - name: Install official Unity Editor and iOS module
+        run: python ci/install_unity_macos.py
+      - name: Activate build license
+        shell: bash
+        run: |
+          set -euo pipefail
+          license_path="${RUNNER_TEMP}/DragonBall.ulf"
+          printf '%s' "${UNITY_LICENSE}" > "${license_path}"
+          chmod 600 "${license_path}"
+          "${UNITY_EDITOR}" -batchmode -nographics -quit -manualLicenseFile "${license_path}" -logFile "${RUNNER_TEMP}/unity-activation.log"
+      - name: Export original scene for iOS
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          "${UNITY_EDITOR}" -batchmode -nographics -quit -projectPath "${GITHUB_WORKSPACE}/RecoveredUnity" -buildTarget iOS -executeMethod BuildIos.Perform -logFile "${GITHUB_WORKSPACE}/build/unity-build.log"
+          test -d build/ios/Unity-iPhone.xcodeproj
+      - name: Compile physical iPhone application
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -project build/ios/Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build/xcode CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+      - name: Package unsigned IPA
+        run: python ci/package_ipa.py build/xcode/Build/Products/Release-iphoneos --output artifacts/DragonBall-offline-unsigned.ipa
+      - name: Publish IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: DragonBall-offline-unsigned-IPA
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish Unity build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-ios-build-log
+          path: build/unity-build.log
+          if-no-files-found: ignore

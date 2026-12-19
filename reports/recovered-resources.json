@@ -1,6 +1,5 @@
 {
-  "status": "Resources recovered; gameplay C# and executable scene are not restored.",
-  "ready_for_ios": false,
+  "status": "TextAsset recovery only; scene and gameplay readiness are checked separately.",
   "all_text_requested": false,
   "resource_count": 48,
   "bytes": 16854213,

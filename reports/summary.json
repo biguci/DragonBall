@@ -6,8 +6,8 @@
     "errors": 0,
     "gameplay_executed": false
   },
-  "managed_type_records": 774,
-  "managed_method_records": 3883,
+  "managed_type_records": 793,
+  "managed_method_records": 3959,
   "singleton_bindings": 62,
   "singleton_classes_found": [],
   "singleton_classes_not_found": [

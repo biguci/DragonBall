@@ -1,0 +1,27 @@
+# PowerShell 7+, run_checks.ps1, Windows / .NET Framework 4.x; isolated restored C# checks.
+$ErrorActionPreference = 'Stop'
+$project_root = Split-Path -Parent $PSScriptRoot
+Push-Location -LiteralPath $project_root
+try {
+    $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+    if (-not (Test-Path -LiteralPath $compiler)) { throw 'The .NET Framework C# compiler is unavailable' }
+    New-Item -ItemType Directory -Path '.local' -Force | Out-Null
+    $source_root = 'RecoveredUnity\Assets\Scripts\Assembly-CSharp'
+    $managed_sources = Get-ChildItem -LiteralPath $source_root -Filter '*.cs' |
+        Where-Object Name -ne 'OriginalCombatRules.cs' |
+        ForEach-Object { Join-Path $source_root $_.Name }
+    $bridge_arguments = @('/nologo', '/target:exe', '/out:.local\CombatBridgeChecks.exe',
+        '/reference:RecoveredUnity\Assets\Plugins\MoonSharp.Interpreter.dll') +
+        @($managed_sources) + @('Verification\CombatBridgeChecks.cs')
+    & $compiler @bridge_arguments
+    if ($LASTEXITCODE -ne 0) { throw "Combat bridge compilation failed: $LASTEXITCODE" }
+    Copy-Item -LiteralPath 'RecoveredUnity/Assets/Plugins/MoonSharp.Interpreter.dll' -Destination '.local/MoonSharp.Interpreter.dll'
+    & '.\.local\CombatBridgeChecks.exe' 'RecoveredUnity\Assets\Resources\originalcombatlua\battle_skill.txt'
+    if ($LASTEXITCODE -ne 0) { throw "Combat bridge checks failed: $LASTEXITCODE" }
+    & $compiler /nologo /target:exe '/out:.local\CombatSlotsChecks.exe' (Join-Path $source_root 'OriginalCombatRules.cs') 'Verification\CombatSlotsChecks.cs'
+    if ($LASTEXITCODE -ne 0) { throw "Slot compilation failed: $LASTEXITCODE" }
+    & '.\.local\CombatSlotsChecks.exe'
+    if ($LASTEXITCODE -ne 0) { throw "Native-derived slot checks failed: $LASTEXITCODE" }
+} finally {
+    Pop-Location
+}

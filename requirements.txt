@@ -2,3 +2,4 @@ UnityPy==1.25.4
 dnfile==0.18.0
 lupa==2.8
 pyelftools==0.33
+capstone==5.0.9

@@ -1,0 +1,14 @@
+{
+  "all_gameplay_bodies_reviewed": false,
+  "restored_classes": [
+    "OriginalBattleLua15",
+    "OriginalCombatRules",
+    "OriginalLayout",
+    "OriginalNode",
+    "OriginalMailAttachment14",
+    "OriginalSummon141",
+    "PetOwn15",
+    "RuneLv15"
+  ],
+  "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored"
+}

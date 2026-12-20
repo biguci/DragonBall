@@ -21,6 +21,7 @@ def main():
     parser.add_argument("command", choices=["runs", "dispatch", "artifacts", "download", "jobs"])
     parser.add_argument("--workflow", default="build-recovery-tool.yml")
     parser.add_argument("--ref", default="main")
+    parser.add_argument("--input", action="append", default=[], help="Workflow input NAME=VALUE, repeatable")
     parser.add_argument("--run-id", type=int)
     parser.add_argument("--artifact-id", type=int)
     parser.add_argument("--output", type=Path, default=Path(".tools/patched-cpp2il"))
@@ -41,7 +42,18 @@ def main():
             return json.loads(raw) if raw else {"http_status": response.status}
 
     if args.command == "dispatch":
-        print(json.dumps(request("/actions/workflows/" + urllib.parse.quote(args.workflow, safe="") + "/dispatches", {"ref": args.ref})))
+        inputs = {}
+        for item in args.input:
+            if '=' not in item:
+                parser.error('--input requires NAME=VALUE')
+            key, value = item.split('=', 1)
+            if not key:
+                parser.error('Workflow input name must not be empty')
+            inputs[key] = value
+        payload = {"ref": args.ref}
+        if inputs:
+            payload['inputs'] = inputs
+        print(json.dumps(request("/actions/workflows/" + urllib.parse.quote(args.workflow, safe="") + "/dispatches", payload)))
     elif args.command == "runs":
         runs = request("/actions/workflows/" + urllib.parse.quote(args.workflow, safe="") + "/runs?per_page=5")["workflow_runs"]
         print(json.dumps([{k: r.get(k) for k in ("id", "status", "conclusion", "html_url", "head_sha")} for r in runs], indent=2))

@@ -9,7 +9,7 @@ try {
     $source_root = 'RecoveredUnity\Assets\Scripts\Assembly-CSharp'
     $managed_sources = Get-ChildItem -LiteralPath $source_root -Filter '*.cs' |
         # Unity-backed providers are compiled and exercised by RecoveredProjectAudit in the real Editor.
-        Where-Object Name -notin @('OriginalCombatRules.cs', 'TTRTRes.cs', 'OriginalBuildProfile14.cs') |
+        Where-Object Name -notin @('OriginalCombatRules.cs', 'TTRTRes.cs', 'OriginalBuildProfile14.cs', 'OriginalGameData.cs', 'OriginalCustom92.cs', 'OriginalFxLib.Catalog.cs', 'TTRTConfig.cs', 'TTRTSession.cs') |
         ForEach-Object { Join-Path $source_root $_.Name }
     $bridge_arguments = @('/nologo', '/target:exe', '/out:.local\CombatBridgeChecks.exe',
         '/reference:RecoveredUnity\Assets\Plugins\MoonSharp.Interpreter.dll') +
@@ -35,6 +35,11 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Battle settlement compilation failed: $LASTEXITCODE" }
     & '.\.local\SettlementChecks.exe'
     if ($LASTEXITCODE -ne 0) { throw "Battle settlement checks failed: $LASTEXITCODE" }
+    & $compiler /nologo /target:exe '/out:.local\LimitedPartnerChecks.exe' (Join-Path $source_root 'OriginalLimitedPartner15.cs') (Join-Path $source_root 'OriginalLimitedPartnerConfig15.cs') 'Verification\LimitedPartnerChecks.cs'
+    if ($LASTEXITCODE -ne 0) { throw "Limited partner compilation failed: $LASTEXITCODE" }
+    & '.\.local\LimitedPartnerChecks.exe'
+    if ($LASTEXITCODE -ne 0) { throw "Limited partner lifecycle checks failed: $LASTEXITCODE" }
+
 } finally {
     Pop-Location
 }

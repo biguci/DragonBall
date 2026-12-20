@@ -6,13 +6,13 @@ try {
     $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
     New-Item -ItemType Directory -Path '.local/state-core-check' -Force | Out-Null
     & $compiler /nologo /target:exe '/out:.local\state-core-check\StateCoreChecks.exe' `
-        'RecoverySources\OriginalState\OriginalState.Counters.cs' `
-        'RecoverySources\OriginalState\OriginalState.Schema.cs' `
-        'RecoverySources\OriginalState\OriginalState.Constructor.cs' `
-        'RecoverySources\OriginalState\OriginalState.Migrations.cs' `
-        'RecoverySources\OriginalState\OriginalState.Equipment.cs' `
-        'RecoverySources\OriginalState\OriginalState.Partners.cs' `
-        'RecoverySources\OriginalState\OriginalState.Tracking.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Counters.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Schema.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Constructor.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Migrations.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Equipment.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Partners.cs' `
+        'RecoveredUnity\Assets\Scripts\Assembly-CSharp\StateRecovery\OriginalState.Tracking.cs' `
         'RecoveredUnity\Assets\Scripts\Assembly-CSharp\OriginalSummon141.cs' `
         'RecoveredUnity\Assets\Scripts\Assembly-CSharp\OriginalMail14.cs' `
         'RecoveredUnity\Assets\Scripts\Assembly-CSharp\OriginalMailAttachment14.cs' `

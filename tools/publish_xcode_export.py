@@ -18,13 +18,28 @@ def main():
     parser.add_argument('xcode', type=Path)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--capability-report', type=Path, help='Only for the isolated Verification probe; never labeled as the game')
+    parser.add_argument('--preview-report', type=Path, help='Successful real offline preview export and runtime checks; incomplete gameplay is explicit')
     args = parser.parse_args()
+    if args.capability_report and args.preview_report:
+        parser.error('Choose one export kind')
     xcode = args.xcode.resolve(strict=True)
     if not (xcode / 'Unity-iPhone.xcodeproj/project.pbxproj').is_file():
         parser.error('Unity Xcode project is absent')
     if args.output.exists():
         parser.error('Output ZIP must not exist')
-    if args.capability_report:
+    preview = None
+    if args.preview_report:
+        preview = json.loads(args.preview_report.read_text(encoding='utf-8'))
+        if (preview.get('kind') != 'offline-preview' or preview.get('buildResult') != 'Succeeded'
+                or preview.get('error') or preview.get('errors') != 0 or preview.get('target') != 'iOS'
+                or preview.get('integrationChecks', 0) < 137 or preview.get('playModeChecks', 0) < 9
+                or preview.get('heroes') != 86 or preview.get('stages') != 4069
+                or preview.get('all_gameplay_bodies_reviewed') is not False
+                or xcode != args.preview_report.resolve().parent / 'OfflinePreviewXcode'):
+            parser.error('Preview must match the real successful export and actual State/Play Mode checks')
+        kind = 'offline-preview'
+        ready = True
+    elif args.capability_report:
         probe = json.loads(args.capability_report.read_text(encoding='utf-8'))
         if (probe.get('buildResult') != 'Succeeded' or probe.get('editor_exit') != 0 or probe.get('game_build') is not False
                 or xcode != args.capability_report.resolve().parent / 'XcodeCapabilityOnly'):
@@ -41,7 +56,8 @@ def main():
             parser.error('Gameplay bodies are not reviewed')
         kind = 'restored-game'
     manifest = {'kind': kind, 'unity_version': '6000.6.7f1', 'ready_for_ios_build': ready,
-                'all_gameplay_bodies_reviewed': ready,
+                'all_gameplay_bodies_reviewed': kind == 'restored-game',
+                'preview_validation': preview,
                 'source_commit': subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, check=True, capture_output=True, text=True).stdout.strip(),
                 'license_transfer_to_mac': False}
     args.output.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,895 @@
+{
+  "native_sha256": "2d2919ac46e667606eeb53570892151eef15b40e714bb5bd7559bd5c99d01e17",
+  "methods": [
+    {
+      "owner": "OriginalGameData",
+      "method": "ItemById",
+      "RVA": 15080760,
+      "Offset": 15064376,
+      "Length": 120,
+      "sha256": "195ad855be1fe153ef4cdafe92c85c61b20d0c029d9462bcdc09221575e27c61"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "StageById",
+      "RVA": 15080880,
+      "Offset": 15064496,
+      "Length": 96,
+      "sha256": "4be495f1ebd9b851842b4a6b17cffd563e3fd609e9892b772ff39d307c0761b8"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "MonsterById",
+      "RVA": 15080976,
+      "Offset": 15064592,
+      "Length": 464,
+      "sha256": "6eb84483d0e86b4db47b279e15e7f893f8f641f94c73bb4f094df9bea63c20b0"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "SuitById",
+      "RVA": 15081440,
+      "Offset": 15065056,
+      "Length": 96,
+      "sha256": "843210a38906bfbe58d04072210587ad67312b71b0ef15fab8773debac14aadd"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "EquipById",
+      "RVA": 15081536,
+      "Offset": 15065152,
+      "Length": 96,
+      "sha256": "49d5fa9c34e23bf1fff6fdb564712842bbd594acfc23d5c5d7fd2841b9562ef2"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "AnyItemById",
+      "RVA": 15081632,
+      "Offset": 15065248,
+      "Length": 316,
+      "sha256": "e851e955894039acfccb9fb55f8b7d8e18f186b1b2da70a9014e5b924508bb1e"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "SkillOf",
+      "RVA": 15081948,
+      "Offset": 15065564,
+      "Length": 80,
+      "sha256": "17a41c6f2bcd0ab9a76d8713b606b2b962dd929fe21722f0158891e1269c0af9"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "SkillByIcon",
+      "RVA": 15082028,
+      "Offset": 15065644,
+      "Length": 80,
+      "sha256": "7f98cfdcd6357c941ed817a45f4e9d3ce146b1d1d4a3ad7ff982c2e7bf862ec2"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "CardOf",
+      "RVA": 15082108,
+      "Offset": 15065724,
+      "Length": 132,
+      "sha256": "2e05b670f84b40391d35ad8912d541576d125cfa6d11a22ebc87a0d3d4081e2e"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "Load",
+      "RVA": 16272448,
+      "Offset": 16256064,
+      "Length": 604,
+      "sha256": "b8f017f2564d6eed65c1310b4d89d27f7e2e3c09085e9199bb9534b9cce3c52c"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "LoadAll",
+      "RVA": 15082240,
+      "Offset": 15065856,
+      "Length": 2904,
+      "sha256": "b4cf812a6f2f1bbdcf3c132b27684c2e3d2bc724cc1676b03011f56aef290298"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "Text",
+      "RVA": 15086276,
+      "Offset": 15069892,
+      "Length": 144,
+      "sha256": "bd5c272146e4cf8207cf6b480cc2e4a393c23358dbab1fdcbb2d35443b05c2c2"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "HeroById",
+      "RVA": 15086420,
+      "Offset": 15070036,
+      "Length": 120,
+      "sha256": "0638530ffb65085e90e9fdc9f98f06e301fa0ab57f540e890588e4b1e71583ae"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "ChaptersOf",
+      "RVA": 15086540,
+      "Offset": 15070156,
+      "Length": 328,
+      "sha256": "f841183d5f8477c0d58a65e5f6e874b43b7879f0e1a27ea3e6104a78863faa06"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "StagesOf",
+      "RVA": 15086868,
+      "Offset": 15070484,
+      "Length": 316,
+      "sha256": "6e4f22300c7d8e5ae2344391e22a27824cb9b1943cd2ef7f6d26605627308be8"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "Removed10",
+      "RVA": 15087184,
+      "Offset": 15070800,
+      "Length": 128,
+      "sha256": "bb1659f7183a8cda55b0dcd118f9e1ee79c2077ae0311b62264a408647e15833"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "AtkK",
+      "RVA": 15087312,
+      "Offset": 15070928,
+      "Length": 8,
+      "sha256": "4be95efdfa62b814a282a0fbcc71ff61edddf338b2a4363ec4681091a6761699"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "RoundFrame",
+      "RVA": 15087320,
+      "Offset": 15070936,
+      "Length": 168,
+      "sha256": "cf7320818262f28e75e227f84ced0619f31d5da9602eabb83c44746fd47d3a9d"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "FrameIcon",
+      "RVA": 15087488,
+      "Offset": 15071104,
+      "Length": 168,
+      "sha256": "2f2d4f79c15e776d9fa3684a8c98f6bb64c8399a8f6908082abc97f5f5f2ed17"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": "BackIcon",
+      "RVA": 15087656,
+      "Offset": 15071272,
+      "Length": 168,
+      "sha256": "c6526be688d89c986065f0f0582165ee659adad2a93fbe407cd013457534645a"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": ".ctor",
+      "RVA": 15085144,
+      "Offset": 15068760,
+      "Length": 1132,
+      "sha256": "4f86e6dd5a7e075228de6be2f679fb291bdb9e6fce115287cc2b58026c340389"
+    },
+    {
+      "owner": "OriginalGameData",
+      "method": ".cctor",
+      "RVA": 15087824,
+      "Offset": 15071440,
+      "Length": 592,
+      "sha256": "d7c07b5bbf83bbe90ecbff2b57ef3db6f04498a9018186d6497a8e676ce2a4ce"
+    },
+    {
+      "owner": "OriginalLimitedPartnerConfig15",
+      "method": ".ctor",
+      "RVA": 15094340,
+      "Offset": 15077956,
+      "Length": 40,
+      "sha256": "acfaee95ba8e5c4f615d9a2357312b877d66f9a869a2eae2f57e0f2d308024f4"
+    },
+    {
+      "owner": "OriginalLimitedPartner15",
+      "method": "Open",
+      "RVA": 15094404,
+      "Offset": 15078020,
+      "Length": 48,
+      "sha256": "9ff07659da18be497019b8c287b58bb83fbe4ebdbbb1efca6a68a48f96a1e6d2"
+    },
+    {
+      "owner": "OriginalLimitedPartner15",
+      "method": "Active",
+      "RVA": 15094452,
+      "Offset": 15078068,
+      "Length": 36,
+      "sha256": "641bc451a93c697785636b649fb6380fc4826f2278400509e0ff1e55ac719096"
+    },
+    {
+      "owner": "OriginalLimitedPartner15",
+      "method": "TryDraw",
+      "RVA": 15094488,
+      "Offset": 15078104,
+      "Length": 1284,
+      "sha256": "60ad278a9ff63f814ee371227aaf058e6ed094c2b1c1880ea25942c73c410b2d"
+    },
+    {
+      "owner": "OriginalLimitedPartner15",
+      "method": "ClaimRank",
+      "RVA": 15095772,
+      "Offset": 15079388,
+      "Length": 92,
+      "sha256": "f486572a7f9f4c9df7ff7ca544b8eacaa4576dd5b7c1fefbf04eae377b8b1764"
+    },
+    {
+      "owner": "OriginalLimitedPartner15",
+      "method": "Claim",
+      "RVA": 15095864,
+      "Offset": 15079480,
+      "Length": 444,
+      "sha256": "3d2ada137879fcdfc9bed4a557b634368dfc06c69766cf6f033c8b9e4e8c44cb"
+    },
+    {
+      "owner": "OriginalLimitedPartner15",
+      "method": ".ctor",
+      "RVA": 15096308,
+      "Offset": 15079924,
+      "Length": 136,
+      "sha256": "d831b01d4d5b491bc12875467a0d86c95517fb5553863010286c24ac420cd71a"
+    },
+    {
+      "owner": "OriginalCustom92",
+      "method": "D",
+      "RVA": 15261672,
+      "Offset": 15245288,
+      "Length": 540,
+      "sha256": "1fbe3130417528102d5bca3200e9e0d604bd43a7f9018dbc8925db0d0ce66928"
+    },
+    {
+      "owner": "OriginalCustom92",
+      "method": "Heroes",
+      "RVA": 15262212,
+      "Offset": 15245828,
+      "Length": 1484,
+      "sha256": "101570523e7b998356d69e20f15722f1ac370efc5d8d913bf240118a7813b933"
+    },
+    {
+      "owner": "OriginalCustom92",
+      "method": "Ultimate",
+      "RVA": 15263712,
+      "Offset": 15247328,
+      "Length": 52,
+      "sha256": "1fcbf9d99b75576fdc08b07fbe0503bef161d496845201fbbbeaaf8f20adb109"
+    },
+    {
+      "owner": "OriginalCustom92",
+      "method": "PassiveOf",
+      "RVA": 15263764,
+      "Offset": 15247380,
+      "Length": 52,
+      "sha256": "482dc6e48bbe32c7b4f145e2ab7fd15172a572515f1cc056e47b787f0f143758"
+    },
+    {
+      "owner": "OriginalCustom92",
+      "method": "GrantInfo",
+      "RVA": 15263816,
+      "Offset": 15247432,
+      "Length": 24,
+      "sha256": "39d4537ac0a019e1045f1d09b8f3a133bd2bfb92572658a1c543e48fc9592166"
+    },
+    {
+      "owner": "OriginalCustom92",
+      "method": "C",
+      "RVA": 15263840,
+      "Offset": 15247456,
+      "Length": 32,
+      "sha256": "9b3c28d91c5881e32c697f6efb303cbb317d5bd2affe8151f81f405b9934668c"
+    },
+    {
+      "owner": "TTRTConfig",
+      "method": "ApplyZone",
+      "RVA": 15282220,
+      "Offset": 15265836,
+      "Length": 272,
+      "sha256": "0b5a817c4e58c38e9bf0d1a36528a5978fccc2454197941afd9bdb7c62c55ce1"
+    },
+    {
+      "owner": "TTRTConfig",
+      "method": "get_ZoneLabel",
+      "RVA": 15282492,
+      "Offset": 15266108,
+      "Length": 144,
+      "sha256": "d9e6632b7e75e31ccd1e7e5d4922cdbda2ab6b12561d6f5cda2517802bd947df"
+    },
+    {
+      "owner": "TTRTConfig",
+      "method": "get_Current",
+      "RVA": 15282636,
+      "Offset": 15266252,
+      "Length": 488,
+      "sha256": "a0d65613f6de197265d5d18384b6c321af6692af9f6851742d719c823f77f6a5"
+    },
+    {
+      "owner": "TTRTConfig",
+      "method": "get_Online",
+      "RVA": 15283388,
+      "Offset": 15267004,
+      "Length": 32,
+      "sha256": "97a455c991da228aa0ce5f2f9b81d6ced537a568cbbb30554b2255b79ae2ac73"
+    },
+    {
+      "owner": "TTRTConfig",
+      "method": ".ctor",
+      "RVA": 15283124,
+      "Offset": 15266740,
+      "Length": 264,
+      "sha256": "d0996f8ad377e34fe00a0049bea4682a05277bc588db63a4a39b57d355907d3b"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "get_LoggedIn",
+      "RVA": 15283568,
+      "Offset": 15267184,
+      "Length": 88,
+      "sha256": "744a2284ac7f3aeee8e84d6bda7bc3eb7c9a0f86496ed77cd85c66868b75d9df"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "OnSaved",
+      "RVA": 15283656,
+      "Offset": 15267272,
+      "Length": 204,
+      "sha256": "41b90525164c1786e63e626b751cd485575f2f2a4cf30e2d95bf1ffd869237ca"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "SaveName",
+      "RVA": 15283972,
+      "Offset": 15267588,
+      "Length": 212,
+      "sha256": "54f36418a991dccb18bf82da001900478e18f8fca2ffcca640cb9d06a4db415a"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "get_ZoneKey",
+      "RVA": 15284184,
+      "Offset": 15267800,
+      "Length": 132,
+      "sha256": "ca5cb2fd134c7d8058ffd97287010ed464a40a18f5e05279f89d53ccd6dbdfeb"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "PlayerId",
+      "RVA": 15284316,
+      "Offset": 15267932,
+      "Length": 264,
+      "sha256": "ef2bc23af9e039a33d7bb870bf5b496dc97a5692436885424029c199444f2a8d"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "Logout",
+      "RVA": 15284580,
+      "Offset": 15268196,
+      "Length": 164,
+      "sha256": "60d1872bd75a273d9732e8bcfcdfead8e74da9f0c1e7f9fcc046093ac20572d4"
+    },
+    {
+      "owner": "TTRTSession",
+      "method": "SaveLook",
+      "RVA": 15284744,
+      "Offset": 15268360,
+      "Length": 256,
+      "sha256": "c8bb4298c96ce740b1e11599cc4258c55e830533f36e8bd066be7e6c02e242fa"
+    },
+    {
+      "owner": "OriginalGameData+Item",
+      "method": ".ctor",
+      "RVA": 15088416,
+      "Offset": 15072032,
+      "Length": 8,
+      "sha256": "87b712a76846a34ed288c64b7d7e0e782dccce1bc2882059500a78d707e0eb77"
+    },
+    {
+      "owner": "OriginalGameData+ItemList",
+      "method": ".ctor",
+      "RVA": 15088424,
+      "Offset": 15072040,
+      "Length": 8,
+      "sha256": "b5aa9f211600fb7ef9f0e9d784febfe288043edd5f4788f5f0af236792c7604c"
+    },
+    {
+      "owner": "OriginalGameData+Hero",
+      "method": ".ctor",
+      "RVA": 15088432,
+      "Offset": 15072048,
+      "Length": 8,
+      "sha256": "468ff7d8cabda026f3f9cce4769aad8ea6d540ecb4a34c958132e81a89e7aba9"
+    },
+    {
+      "owner": "OriginalGameData+SkillInfo",
+      "method": ".ctor",
+      "RVA": 15088440,
+      "Offset": 15072056,
+      "Length": 8,
+      "sha256": "f444d1cf3a30e5996327cb419ac0a3c4e97de0ec1ef522a5da5fceb177c1f193"
+    },
+    {
+      "owner": "OriginalGameData+Monster",
+      "method": ".ctor",
+      "RVA": 15088448,
+      "Offset": 15072064,
+      "Length": 8,
+      "sha256": "fff737fcfe2e0de522873cac013225a4ccdc7d3e253e35e38a4d0c105485783f"
+    },
+    {
+      "owner": "OriginalGameData+MonsterList",
+      "method": ".ctor",
+      "RVA": 15088456,
+      "Offset": 15072072,
+      "Length": 8,
+      "sha256": "54cabebf76ec5ed5216553f60f82500065962a6caa48cadcdaac0a1d398703a3"
+    },
+    {
+      "owner": "OriginalGameData+Suit",
+      "method": ".ctor",
+      "RVA": 15088464,
+      "Offset": 15072080,
+      "Length": 8,
+      "sha256": "a2997e8107163aaaab20923f4e4746898f6f815a3c95230e0b3dea22390d056a"
+    },
+    {
+      "owner": "OriginalGameData+SuitList",
+      "method": ".ctor",
+      "RVA": 15088472,
+      "Offset": 15072088,
+      "Length": 8,
+      "sha256": "0e9d5bad2fa44aa24627f619fe644df852dbf803601b9053f3aa8fd940658a59"
+    },
+    {
+      "owner": "OriginalGameData+ServantLevel",
+      "method": ".ctor",
+      "RVA": 15088480,
+      "Offset": 15072096,
+      "Length": 8,
+      "sha256": "fa3220aa7f0d43b6b9e714438b0fd550520f79496f924a0eb63fbb7e5971e8b8"
+    },
+    {
+      "owner": "OriginalGameData+Servant",
+      "method": ".ctor",
+      "RVA": 15088488,
+      "Offset": 15072104,
+      "Length": 8,
+      "sha256": "b9f88a42c8be278824f406e7b8cef35138cbade190370f501f5dc829472b29c4"
+    },
+    {
+      "owner": "OriginalGameData+Vip",
+      "method": ".ctor",
+      "RVA": 15088496,
+      "Offset": 15072112,
+      "Length": 8,
+      "sha256": "8d43a3234fcd06a568840d7b3da33484bf899a5066641e5ef89f6abd8a1c2357"
+    },
+    {
+      "owner": "OriginalGameData+VipList",
+      "method": ".ctor",
+      "RVA": 15088504,
+      "Offset": 15072120,
+      "Length": 8,
+      "sha256": "fdab2caea25db3fce89c4c8e50fe76e29da1a0aff63016ea91e4e1133e5a33f6"
+    },
+    {
+      "owner": "OriginalGameData+CrystalLevel",
+      "method": ".ctor",
+      "RVA": 15088512,
+      "Offset": 15072128,
+      "Length": 8,
+      "sha256": "3bda0c51519756a6543c64f0305715f88e2ea2bae4ac46d3dfae3af28fc9b7ca"
+    },
+    {
+      "owner": "OriginalGameData+CrystalLevelList",
+      "method": ".ctor",
+      "RVA": 15088520,
+      "Offset": 15072136,
+      "Length": 8,
+      "sha256": "8bcca169d1ebf0cff4eea2763870478c8d6c02a428b505523d40c39fe983f647"
+    },
+    {
+      "owner": "OriginalGameData+Rebirth",
+      "method": ".ctor",
+      "RVA": 15088528,
+      "Offset": 15072144,
+      "Length": 8,
+      "sha256": "45631675ba9c107627b583769ad5f249654300e9bc9e78c352db852b6f6cc9ad"
+    },
+    {
+      "owner": "OriginalGameData+RebirthList",
+      "method": ".ctor",
+      "RVA": 15088536,
+      "Offset": 15072152,
+      "Length": 8,
+      "sha256": "e306c4445b31bbc8128e25a70b73f89f9c3fa7b677b8cf10266e1945cc594dfd"
+    },
+    {
+      "owner": "OriginalGameData+OpenLevel",
+      "method": ".ctor",
+      "RVA": 15088544,
+      "Offset": 15072160,
+      "Length": 8,
+      "sha256": "b164727d7770c725f8183aad4169c4268529143f14abff3c302da3b98b7af02e"
+    },
+    {
+      "owner": "OriginalGameData+OpenLevelList",
+      "method": ".ctor",
+      "RVA": 15088552,
+      "Offset": 15072168,
+      "Length": 8,
+      "sha256": "d201d74f9441b89205490c61442ca72de00084c1c7f5392b957a1363ad366f12"
+    },
+    {
+      "owner": "OriginalGameData+Partner",
+      "method": ".ctor",
+      "RVA": 15088560,
+      "Offset": 15072176,
+      "Length": 8,
+      "sha256": "b53f0dbe83fdf7b32fa8906a126b5b53f931987f20206bacaca3af90cc4aa4b0"
+    },
+    {
+      "owner": "OriginalGameData+HeroList",
+      "method": ".ctor",
+      "RVA": 15088568,
+      "Offset": 15072184,
+      "Length": 8,
+      "sha256": "6f0ec81a7b30c1302ac0ca1300f2408f1b73e22edcb40ccaeced665aaf9ff7b0"
+    },
+    {
+      "owner": "OriginalGameData+Chapter",
+      "method": ".ctor",
+      "RVA": 15088576,
+      "Offset": 15072192,
+      "Length": 8,
+      "sha256": "d8ebaaafc055c7389fe74a92b02de5e44199e7109eed28161758b755c6313720"
+    },
+    {
+      "owner": "OriginalGameData+ChapterList",
+      "method": ".ctor",
+      "RVA": 15088584,
+      "Offset": 15072200,
+      "Length": 8,
+      "sha256": "7be68a13ed31d5810428091177d75fdeba37905b79993ee9278d69f03ee526e2"
+    },
+    {
+      "owner": "OriginalGameData+Stage",
+      "method": ".ctor",
+      "RVA": 15088592,
+      "Offset": 15072208,
+      "Length": 8,
+      "sha256": "ee2c460682637640a75422d404a5cead67cfbf114fd2930b28e6dfa27cca0faa"
+    },
+    {
+      "owner": "OriginalGameData+StageList",
+      "method": ".ctor",
+      "RVA": 15088600,
+      "Offset": 15072216,
+      "Length": 8,
+      "sha256": "973c7168e0baff55b1ff594b4cf408fbb9d675b4fd1b763898c80d9324bfd26f"
+    },
+    {
+      "owner": "OriginalGameData+IdList",
+      "method": ".ctor",
+      "RVA": 15088608,
+      "Offset": 15072224,
+      "Length": 8,
+      "sha256": "3c91ed0730553e28eed1863ae4f6daa6586bc24c0e7fb7bf5b25112cc6f00fef"
+    },
+    {
+      "owner": "OriginalGameData+IndexItem",
+      "method": ".ctor",
+      "RVA": 15088616,
+      "Offset": 15072232,
+      "Length": 8,
+      "sha256": "e9ac59511d098e7c870405fe8192a587d12b808f29a2b59e2d6173f3ad9897fe"
+    },
+    {
+      "owner": "OriginalGameData+IndexList",
+      "method": ".ctor",
+      "RVA": 15088624,
+      "Offset": 15072240,
+      "Length": 8,
+      "sha256": "c1e7270cd707b5dd04931e79e9013391d87157c7aed649ae156e07204046aff4"
+    },
+    {
+      "owner": "OriginalGameData+Task",
+      "method": ".ctor",
+      "RVA": 15088632,
+      "Offset": 15072248,
+      "Length": 8,
+      "sha256": "a3cead003df4842fe6658340dd3aa78a53e88a041d4ae32e5a36236dd5860356"
+    },
+    {
+      "owner": "OriginalGameData+TaskList",
+      "method": ".ctor",
+      "RVA": 15088640,
+      "Offset": 15072256,
+      "Length": 8,
+      "sha256": "2e8f720c1335af88cc71aa91e952b9c2b8f86fff33634c0853bedd3efc53965f"
+    },
+    {
+      "owner": "OriginalGameData+HallLevel",
+      "method": ".ctor",
+      "RVA": 15088648,
+      "Offset": 15072264,
+      "Length": 8,
+      "sha256": "c3557a5fc8d4007e71f60c291899c9f5b327bbbf00d799d2118ce150bce0b99b"
+    },
+    {
+      "owner": "OriginalGameData+Hall",
+      "method": ".ctor",
+      "RVA": 15088656,
+      "Offset": 15072272,
+      "Length": 8,
+      "sha256": "eb46f977e0fe5a0c4db2c326719704cedb3f98b2c036ef367fe1dbb86cbc56a3"
+    },
+    {
+      "owner": "OriginalGameData+HallList",
+      "method": ".ctor",
+      "RVA": 15088664,
+      "Offset": 15072280,
+      "Length": 8,
+      "sha256": "96f43ad9018decd3bd0fc9997a1841efef4a50a540aa8483dc655b24287d284b"
+    },
+    {
+      "owner": "OriginalGameData+Card",
+      "method": ".ctor",
+      "RVA": 15088672,
+      "Offset": 15072288,
+      "Length": 8,
+      "sha256": "0bac62c0af87826805373a7f22d7e912457b15e9ac2a8d0eb05acccfac8992c2"
+    },
+    {
+      "owner": "OriginalGameData+CardList",
+      "method": ".ctor",
+      "RVA": 15088680,
+      "Offset": 15072296,
+      "Length": 8,
+      "sha256": "f8f90f57e4acbc344bc73a370b48a565d3e8af2edb465c8f5b323021b354162c"
+    },
+    {
+      "owner": "OriginalGameData+Pair",
+      "method": ".ctor",
+      "RVA": 15088688,
+      "Offset": 15072304,
+      "Length": 8,
+      "sha256": "fbfda4045d927070ec1f1fea060a01103169df22d6b8ca43e602f471f91a5c7b"
+    },
+    {
+      "owner": "OriginalGameData+PairList",
+      "method": ".ctor",
+      "RVA": 15088696,
+      "Offset": 15072312,
+      "Length": 8,
+      "sha256": "674338e80bcf2331a83709e0c3d580d8a07ba98828db7521ee8b851cff966386"
+    },
+    {
+      "owner": "OriginalGameData+<>c",
+      "method": ".cctor",
+      "RVA": 15088704,
+      "Offset": 15072320,
+      "Length": 104,
+      "sha256": "43ef169be6a89677ea80b6ad8a0b5decc7ea0c52bef22f933c2d9ebfbc65cca7"
+    },
+    {
+      "owner": "OriginalGameData+<>c",
+      "method": ".ctor",
+      "RVA": 15088808,
+      "Offset": 15072424,
+      "Length": 8,
+      "sha256": "e20650509bc707fe1e8d0a315445b1ca2d4cd000c90422c7fb8a92b797261423"
+    },
+    {
+      "owner": "OriginalGameData+<>c",
+      "method": "<LoadAll>b__70_0",
+      "RVA": 15088816,
+      "Offset": 15072432,
+      "Length": 124,
+      "sha256": "ca56ae56041f5bb2df2db68424db31cf9a7ebb7021397a11223f3370948c3710"
+    },
+    {
+      "owner": "OriginalLimitedPartnerConfig15+Reward",
+      "method": ".ctor",
+      "RVA": 15094380,
+      "Offset": 15077996,
+      "Length": 16,
+      "sha256": "10591107fe470e963871b83792aa0e2f62dc813aa37b47802e88e380c3b912a2"
+    },
+    {
+      "owner": "OriginalLimitedPartnerConfig15+Chest",
+      "method": ".ctor",
+      "RVA": 15094396,
+      "Offset": 15078012,
+      "Length": 8,
+      "sha256": "45901810425af93e881402ec2f95ea9766e3e9642423f2ff02a195923296e661"
+    },
+    {
+      "owner": "OriginalCustom92+Ult",
+      "method": ".ctor",
+      "RVA": 15263872,
+      "Offset": 15247488,
+      "Length": 32,
+      "sha256": "a56f59c2cfd8e5926f44577ec3402387e7d719da560996f5d3fa246d4c77a87b"
+    },
+    {
+      "owner": "OriginalCustom92+Passive",
+      "method": ".ctor",
+      "RVA": 15263904,
+      "Offset": 15247520,
+      "Length": 20,
+      "sha256": "804be010cda1ca340ed849cbd1924cf803361d7d0f8b3ed59a84b818e66c5eb8"
+    },
+    {
+      "owner": "OriginalCustom92+Grant",
+      "method": ".ctor",
+      "RVA": 15263924,
+      "Offset": 15247540,
+      "Length": 20,
+      "sha256": "97d48b28ec48f896798656006b94904878bf1d619379429381e85bbc0e0cbadf"
+    },
+    {
+      "owner": "OriginalCustom92+Doc",
+      "method": ".ctor",
+      "RVA": 15263944,
+      "Offset": 15247560,
+      "Length": 8,
+      "sha256": "8aff5337ca1e8997c0e1aa496a1be84e74a10428040ae88235fb1cda021e2f69"
+    },
+    {
+      "owner": "OriginalCustom92+<>c",
+      "method": ".cctor",
+      "RVA": 15263952,
+      "Offset": 15247568,
+      "Length": 104,
+      "sha256": "90642a96dcca67e21a01be7741b0da9de56607b5a22e1a4ac28c8ddd7c5ea3d9"
+    },
+    {
+      "owner": "OriginalCustom92+<>c",
+      "method": ".ctor",
+      "RVA": 15264056,
+      "Offset": 15247672,
+      "Length": 8,
+      "sha256": "4a8548de483d698d701fceea3815973e6f40afad931cc9cbb4e2ef2f138b269c"
+    },
+    {
+      "owner": "OriginalCustom92+<>c",
+      "method": "<Heroes>b__7_2",
+      "RVA": 15264064,
+      "Offset": 15247680,
+      "Length": 56,
+      "sha256": "24ccdcaa13d930793cb3c7179349e6f86e67b6ee24884f6926b4c06e2c9f1c03"
+    },
+    {
+      "owner": "OriginalCustom92+<>c__DisplayClass7_0",
+      "method": ".ctor",
+      "RVA": 15263696,
+      "Offset": 15247312,
+      "Length": 8,
+      "sha256": "a2018063e12bbeb70d0d4bac9150173335d6c53f519f462d17b1e6000a57670c"
+    },
+    {
+      "owner": "OriginalCustom92+<>c__DisplayClass7_0",
+      "method": "<Heroes>b__0",
+      "RVA": 15264120,
+      "Offset": 15247736,
+      "Length": 44,
+      "sha256": "e18d6d2b64d4b9ec20b42fdec8c761d6ab35b998a53dd7b81d7eb66fc143554e"
+    },
+    {
+      "owner": "OriginalCustom92+<>c__DisplayClass7_1",
+      "method": ".ctor",
+      "RVA": 15263704,
+      "Offset": 15247320,
+      "Length": 8,
+      "sha256": "efa6d51eb542a6dc8d6d47d5cd102b2578cc4a966bd3ecf035835ef7390b0f8a"
+    },
+    {
+      "owner": "OriginalCustom92+<>c__DisplayClass7_1",
+      "method": "<Heroes>b__1",
+      "RVA": 15264164,
+      "Offset": 15247780,
+      "Length": 32,
+      "sha256": "7fd2ce4030b0ee7a0eafd4d1658e7745463782d8709c0b055a227c0323337f2e"
+    },
+    {
+      "owner": "TTRTConfig+Zone",
+      "method": ".ctor",
+      "RVA": 15283420,
+      "Offset": 15267036,
+      "Length": 148,
+      "sha256": "665bfaed9d0e557d21e182bb46f445ffae57d43004f25b24e81d53fcedbc7d8b"
+    }
+  ],
+  "runtime_integration_report": "reports/unity-offline-state-audit.json",
+  "runtime_unity_exit": 0,
+  "integration_checks": 137,
+  "limited_partner_pure_checks": 27,
+  "native_frame_tables": {
+    "0x1dd5960": [
+      5016,
+      5016,
+      5017,
+      5018,
+      5019,
+      5029,
+      5108,
+      5129,
+      5129,
+      5129
+    ],
+    "0x1dd5968": [
+      5256,
+      5256,
+      5257,
+      5258,
+      5259,
+      5260,
+      5261,
+      5262,
+      5262,
+      5262
+    ],
+    "0x1dd5970": [
+      5249,
+      5249,
+      5250,
+      5251,
+      5252,
+      5253,
+      5254,
+      5255,
+      5255,
+      5255
+    ]
+  },
+  "custom_constructor_float_groups": {
+    "0x4f02c0": [
+      1.0,
+      1.2000000476837158,
+      1.5,
+      2.4000000953674316
+    ],
+    "0x4f0380": [
+      3.0,
+      1.1799999475479126,
+      0.5,
+      1.2000000476837158
+    ],
+    "0x4f0200": [
+      0.4000000059604645,
+      0.20000000298023224,
+      1.350000023841858,
+      12.0
+    ]
+  },
+  "gamedata_hidden_lookup_ids": [
+    10952,
+    90018,
+    90019,
+    90020,
+    90021,
+    90022
+  ],
+  "native_load_exception_handling": "GameData.Load<T>: Exception -> LogError; Custom92.D: Exception -> LogWarning; weighted draw: catch all -> false without deducting currency",
+  "offline_deviations": {
+    "TTRTSession.OnSaved": "Local Saved event replaces TTRTNet.Queue; no network/login",
+    "TTRTConfig.ApplyZone": "Offline profile zone fields only; Navigation zone-dependent static price/limit mutation remains deferred",
+    "OriginalFxLib": "Partial skill catalog only; no effect rendering claim"
+  },
+  "source_hashes": {
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalGameData.cs": "7617471ec7eaa9419c8d718538918e15f146e70be3f226dc98a986dc6c68e041",
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalCustom92.cs": "afdbe89eee4274137be46b400f6bfff19da94fc19ce79ca2cc2793e4632f771e",
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalLimitedPartner15.cs": "929f5de58fe5c7d46867eea602ce7e6117b1060786972430a68a530f20bc4632",
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalLimitedPartnerConfig15.cs": "e2e8fe0eb4f5cc91fa0709a4ba08e1098cc57eb7073fed06e21faf79054ddb9b",
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/TTRTSession.cs": "29a44526ecebe25f5e55c612e8216ff7bd3eb0aad89dce7b0db4040c84b9bd4a",
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/TTRTConfig.cs": "6fce2b1be60a18df1518be744cb2913965fd8ab50c38d7d694bbba98f1935030",
+    "RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalFxLib.Catalog.cs": "c49f090a2a021558476f11eb54deeaadbe6a851d7fab122daa3ebb929748d603"
+  },
+  "limits": [
+    "Native hashes and metadata coverage do not prove complete behavioral equivalence.",
+    "Unity checks cover actual installed data and stated save/event cases, not all possible data documents.",
+    "No full Battle or original Navigation execution; explicit preview UI is a separate offline port."
+  ]
+}

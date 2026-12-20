@@ -491,43 +491,43 @@
   "load_warning_prefix": "Offline state reset: ",
   "sources": [
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Constructor.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Constructor.cs",
       "sha256": "58b3b678d4dd5937ceed961a6b2ab3ae9fefe6c473d8c8ff0bb025ad6003d3c6"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Counters.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Counters.cs",
       "sha256": "a23feecc72d9ce12a1dccc09105009698f425f4049056a8dd16c83827635b634"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Equipment.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Equipment.cs",
       "sha256": "09ffcc6564a51a8b334d15e193e1f288f36351ebb7b6b0b15a9ee468b5f0726d"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Hero.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Hero.cs",
       "sha256": "5013f8f34bb59fda1548dcb0fab7e408517041b3ec4879d74535bbfb2b54682a"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Migrations.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Migrations.cs",
       "sha256": "f5642473c33dd64de6cb2e9f640e50c2d7b61a9bfacc1f3311d8001bf3375c1f"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Partners.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Partners.cs",
       "sha256": "b067ddb3a74b4e01d0fc1914a731a7b57d0977abfabe6ddc1073f411b7a2060b"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Persistence.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Persistence.cs",
       "sha256": "cc3dcb49a0cc8bcd2b9e89a22ded1346ac27b05707eaf94729a4fe35c9a0ea69"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Schema.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Schema.cs",
       "sha256": "846b13cd71400babbfafa79527dc320d3d60db7bbea51762a687e53b80b7789a"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Seeding.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Seeding.cs",
       "sha256": "a2984590d4c041fed97d746af86a048a2c410f75d877d3c7c8a16212647ec4cf"
     },
     {
-      "path": "RecoverySources/OriginalState/OriginalState.Tracking.cs",
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery/OriginalState.Tracking.cs",
       "sha256": "b87f26093fe1f5140e7f8b1d2740fbdf2dc2e1d58b4e6256f46d360660c4d7e3"
     }
   ],
@@ -536,18 +536,15 @@
     "core_compiler_exit": 0,
     "whole_state_api_contract_compile_exit": 0,
     "api_contract_uses_original_metadata_dependency_dll": true,
-    "unity_runtime_integration": false,
+    "unity_runtime_integration": true,
+    "unity_integration_report": "reports/unity-offline-state-audit.json",
     "gameplay_verified": false,
     "ios_build": false
   },
-  "unrestored_dependencies": [
-    "OriginalGameData",
-    "OriginalLimitedPartner15",
-    "TTRTSession"
-  ],
+  "unrestored_dependencies": [],
   "limits": [
     "Field and API coverage do not prove native behavioral equivalence.",
-    "Core checks use real reconstructed sources; persistence/seed/hero calls have not run against restored dependencies.",
-    "All State files remain outside runtime Assets until dependency implementations are ready."
+    "Unity integration executes real Resources, seed, hero, JSON save and local session sources.",
+    "OriginalBattle and OriginalOnlyNavigation are still incomplete; State integration alone is not a complete game."
   ]
 }

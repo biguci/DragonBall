@@ -1,7 +1,7 @@
 {
   "ready_for_ios_build": false,
   "blockers": [
-    "35 referenced managed script classes are not restored",
+    "31 referenced managed script classes are not restored",
     "Gameplay body restoration is not complete or reviewed"
   ],
   "missing_managed_script_classes": [
@@ -12,15 +12,12 @@
     "OriginalBattleInput14",
     "OriginalBmText",
     "OriginalCombatData",
-    "OriginalCustom92",
     "OriginalEffect",
     "OriginalFrameAnim",
     "OriginalFurnaceOrbit14",
     "OriginalFx6",
-    "OriginalGameData",
     "OriginalGuideClick16",
     "OriginalHubSwipe",
-    "OriginalLimitedPartner15",
     "OriginalNativeCommands141",
     "OriginalNativeEffect141",
     "OriginalOnlyNavigation",
@@ -33,7 +30,6 @@
     "OriginalSkillMesh15",
     "OriginalSpineCore",
     "OriginalSpineGraphic",
-    "OriginalState",
     "OriginalTimeline",
     "OriginalUiRenderer",
     "TTRTDisplay",

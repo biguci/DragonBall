@@ -18,29 +18,21 @@
     "OriginalCombatRoles13",
     "OriginalUiLayout142",
     "OriginalBuildProfile14",
-    "OriginalBattleSettlement"
+    "OriginalBattleSettlement",
+    "OriginalState",
+    "OriginalGameData",
+    "OriginalCustom92",
+    "OriginalLimitedPartner15",
+    "OriginalLimitedPartnerConfig15"
   ],
-  "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored",
+  "remaining": "OriginalOnlyNavigation, OriginalBattle and full FX/rendering dependencies remain incomplete; State is now integrated. Explicit OfflinePreview scene is available for partial offline testing.",
   "ported_offline_classes": [
-    "TTRTRes"
+    "TTRTRes",
+    "TTRTSession",
+    "TTRTConfig"
   ],
-  "offline_port_scope": "TTRTRes preserves the public loader/data/coroutine API and uses installed Resources. Network patch transport is intentionally absent from the offline iOS port.",
+  "offline_port_scope": "TTRTRes loads installed Resources. TTRTSession retains local profile/save keys and replaces TTRTNet.Queue with local Saved notification. TTRTConfig selects offline profile zones; Navigation zone-dependent static price mutations await Navigation recovery. No network login, cloud sync or patch transport is included.",
   "staged_recovery": {
-    "OriginalState": {
-      "path": "RecoverySources/OriginalState",
-      "root_native_members": 53,
-      "metadata_fields": 288,
-      "core_checks": 219,
-      "core_compile_exit": 0,
-      "api_contract_compile_exit": 0,
-      "integrated_in_runtime": false,
-      "unrestored_dependencies": [
-        "OriginalGameData",
-        "OriginalLimitedPartner15",
-        "TTRTSession"
-      ],
-      "evidence": "reports/native-recovery/original-state-review.json"
-    },
     "OriginalOnlyNavigation": {
       "path": "RecoverySources/OriginalOnlyNavigation",
       "root_methods_implemented": [
@@ -59,5 +51,37 @@
       "api_contract_compile_exit": 0,
       "integrated_in_runtime": false
     }
+  },
+  "runtime_integration": {
+    "OriginalState": {
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery",
+      "root_native_members": 53,
+      "metadata_fields": 288,
+      "standalone_core_checks": 219,
+      "unity_integration_checks": 137,
+      "unity_editor_exit": 0,
+      "metadata_dependency_dll_in_runtime": false,
+      "report": "reports/unity-offline-state-audit.json"
+    },
+    "OriginalFxLib": {
+      "path": "RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalFxLib.Catalog.cs",
+      "partial_only": true,
+      "implemented": [
+        "Skill schema",
+        "AddHeroSkill",
+        "HeroSkill",
+        "offline skill catalog loader"
+      ],
+      "effect_rendering_restored": false
+    }
+  },
+  "preview": {
+    "document": "OFFLINE_PREVIEW.md",
+    "kind": "offline-preview",
+    "all_gameplay_bodies_reviewed": false,
+    "actual_play_mode_checks": 9,
+    "windows_ios_export": "Succeeded",
+    "export_report": "reports/unity-offline-preview-export.json",
+    "ipa_status": "awaiting Xcode Actions compilation"
   }
 }

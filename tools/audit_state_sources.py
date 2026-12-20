@@ -99,7 +99,7 @@ def main():
     assembly = dnfile.dnPE(str(args.dll))
     state_type = next(t for t in assembly.net.mdtables.TypeDef if str(t.TypeName) == 'OriginalState')
     expected_fields = {str(f.row.Name) for f in state_type.FieldList}
-    files = sorted((ROOT / 'RecoverySources/OriginalState').glob('*.cs'))
+    files = sorted((ROOT / 'RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery').glob('*.cs'))
     sources = '\n'.join(path.read_text(encoding='utf-8') for path in files)
     actual_fields = re.findall(r'^    (?:public|private) (?:static )?[^\n;(){}=]+ (\w+)(?: = [^\n;]+)?;', sources, re.M)
     assert len(actual_fields) == len(set(actual_fields)), 'Duplicate State field'
@@ -167,11 +167,12 @@ def main():
         'validation': {'standalone_core_checks': 219, 'core_compiler_exit': 0,
                        'whole_state_api_contract_compile_exit': 0,
                        'api_contract_uses_original_metadata_dependency_dll': True,
-                       'unity_runtime_integration': False, 'gameplay_verified': False, 'ios_build': False},
-        'unrestored_dependencies': ['OriginalGameData', 'OriginalLimitedPartner15', 'TTRTSession'],
+                       'unity_runtime_integration': json.loads((ROOT / 'reports/unity-offline-state-audit.json').read_text())['success'],
+                       'unity_integration_report': 'reports/unity-offline-state-audit.json', 'gameplay_verified': False, 'ios_build': False},
+        'unrestored_dependencies': [],
         'limits': ['Field and API coverage do not prove native behavioral equivalence.',
-                   'Core checks use real reconstructed sources; persistence/seed/hero calls have not run against restored dependencies.',
-                   'All State files remain outside runtime Assets until dependency implementations are ready.']
+                   'Unity integration executes real Resources, seed, hero, JSON save and local session sources.',
+                   'OriginalBattle and OriginalOnlyNavigation are still incomplete; State integration alone is not a complete game.']
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')

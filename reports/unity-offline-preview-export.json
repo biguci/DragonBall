@@ -1,0 +1,30 @@
+{
+    "kind": "offline-preview",
+    "version": "0.1-state-preview",
+    "unity_version": "6000.6.7f1",
+    "buildResult": "Succeeded",
+    "error": "",
+    "target": "iOS",
+    "scene": "Assets/Scenes/OfflinePreview.unity",
+    "all_gameplay_bodies_reviewed": false,
+    "integrationChecks": 137,
+    "playModeChecks": 9,
+    "heroes": 86,
+    "stages": 4069,
+    "errors": 0,
+    "seconds": 127.037247,
+    "features": [
+        "local-save-load",
+        "original-hero-cards",
+        "formation",
+        "inventory",
+        "weighted-summon-offline-fixture",
+        "stage-catalog"
+    ],
+    "incomplete": [
+        "OriginalBattle gameplay",
+        "OriginalOnlyNavigation renderer",
+        "full FX renderer",
+        "duplicate hero conversion"
+    ]
+}

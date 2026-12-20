@@ -237,6 +237,6 @@ public static class StateCoreChecks
             if (field.FieldType.IsGenericType && field.FieldType.GetGenericTypeDefinition() == typeof(List<>))
                 Check(field.GetValue(state) != null && !Object.ReferenceEquals(field.GetValue(state), field.GetValue(second)), field.Name + " constructor list is initialized and private to each save");
 
-        Console.WriteLine(checks + " reconstructed OriginalState core checks passed; persistence/seed dependencies staged, no game/iOS execution");
+        Console.WriteLine(checks + " reconstructed OriginalState core checks passed; core members only, no game/iOS execution");
     }
 }

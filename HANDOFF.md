@@ -270,3 +270,18 @@ CI cuối run50578876185 ởsourcecommitf76093afd4ce9fc3b0731cbb07359ec92fa7bea7
 verify-managed SUCCESS, gồm C# runtime19class,Statecore219,Settlement24,HLSL;
 preflightFAIL vì35class thiếu/all-gameplay-reviewfalse;build-iosSKIPPED.
 KhôngIPAartifactđượctạo. CodechangesđãđẩyGithub;handoff/reportcommitcuốichỉdocs.
+
+
+## 2026-12-20 — Offline Preview 0.1, State integrated
+
+Latest instruction authorizes a functional early test build with missing functionality disclosed, then fixes after testing. Do not call this a full recovered game.
+
+Moved all ten canonical State partial sources to RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery. OriginalGameData (schema/loaders/hidden hero lookup/native frame tables), OriginalCustom92, OriginalLimitedPartner15 and its config now implemented. TTRTSession local save/profile behavior ported; OnSaved emits local Saved event instead of TTRTNet.Queue. TTRTConfig offline zone selection implemented; native Navigation static price/limit mutations are deferred. OriginalFxLib.Catalog.cs is partial only, not an FX renderer.
+
+Actual Unity 6000.6.7f1 process exit 0: OfflineStateIntegrationAudit.Run, 137 checks, 86 heroes and 4069 stages, real Resources/save/seed/session/event behavior. Pure LimitedPartnerChecks: 27 checks including RNG rollback, cooldown boundaries, weighted buckets, overflow and claim idempotency. Statecore219 + existing MoonSharp21/slots15/pure54/Settlement24 pass. Metadata audit matches288 fields/53members, dependencies no longer missing. No metadata DLL used in runtime.
+
+Added explicit OfflinePreview scene/runtime UI, isolated release/event-level10 save profiles, original card grid, inventory, formation, event fixture and stage catalog. Actual Play Mode smoke process exit0,9 checks (reports/unity-offline-preview-smoke.json). Battle unavailable, original Navigation/FX renderer and duplicate-hero conversion incomplete. No fake combat screen.
+
+Windows licensed Unity export OfflinePreviewBuild.Export completed exit0, Succeeded,0errors,127.037247seconds. Export at E:/DragonBallBuildTools/RecoveredProjectAudit-20261220-0953/OfflinePreviewXcode. Reports/unity-offline-preview-export.json. Next: commit/push, publish using tools/publish_xcode_export.py --preview-report, compile Actions build-xcode-export.yml, validate actual IPA then download to Downloads. At this entry no new IPA exists yet. Full-game preflight remains blocked honestly.
+
+C: was nearly full during shader compilation. Preserving generated .local files by relocating to E:/DragonBallBuildTools/DragonBallLocalRecovery-20261220 and creating a junction at original .local; copy/move may still be running. Do not delete recovery evidence. Editor export has finished. Rebuild automation tools/build_offline_preview.ps1, documentation OFFLINE_PREVIEW.md.

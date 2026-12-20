@@ -18,7 +18,7 @@ try {
         if (-not (Test-Path -LiteralPath $reference -PathType Leaf)) { throw "Missing reference: $reference" }
     }
     New-Item -ItemType Directory -Path '.local/state-core-check' -Force | Out-Null
-    $sources = Get-ChildItem -LiteralPath 'RecoverySources/OriginalState' -Filter '*.cs' | ForEach-Object FullName
+    $sources = Get-ChildItem -LiteralPath 'RecoveredUnity/Assets/Scripts/Assembly-CSharp/StateRecovery' -Filter '*.cs' | ForEach-Object FullName
     $arguments = @('/nologo', '/target:library', '/nowarn:0436', '/out:.local/state-core-check/OriginalState.ContractCompile.dll') +
         @($references | ForEach-Object { '/reference:' + $_ }) + @($sources)
     & $compiler @arguments

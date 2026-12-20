@@ -53,14 +53,22 @@ def main():
         zipped.extractall(target)
     manifest = json.loads((target / 'export-manifest.json').read_text(encoding='utf-8'))
     kind = manifest.get('kind')
-    if kind not in ('capability-only', 'restored-game') or manifest.get('unity_version') != '6000.6.7f1':
+    if kind not in ('capability-only', 'offline-preview', 'restored-game') or manifest.get('unity_version') != '6000.6.7f1':
         raise ValueError('Unexpected export manifest kind or Unity version')
     if kind == 'restored-game':
         if not manifest.get('ready_for_ios_build') or not manifest.get('all_gameplay_bodies_reviewed'):
             raise ValueError('Game export does not establish completed restoration')
+    if kind == 'offline-preview':
+        preview = manifest.get('preview_validation') or {}
+        if (not manifest.get('ready_for_ios_build') or manifest.get('all_gameplay_bodies_reviewed') is not False
+                or preview.get('kind') != kind or preview.get('buildResult') != 'Succeeded' or preview.get('error')
+                or preview.get('errors') != 0 or preview.get('integrationChecks', 0) < 137
+                or preview.get('playModeChecks', 0) < 9 or preview.get('heroes') != 86 or preview.get('stages') != 4069
+                or not preview.get('incomplete') or 'local-save-load' not in preview.get('features', [])):
+            raise ValueError('Preview validation is absent or inconsistent')
     if not (target / 'Xcode/Unity-iPhone.xcodeproj/project.pbxproj').is_file():
         raise ValueError('Unity Xcode project is absent')
-    prefix = 'DragonBall-offline' if kind == 'restored-game' else 'CapabilityOnly-NOT-DragonBall'
+    prefix = {'restored-game': 'DragonBall-offline', 'offline-preview': 'DragonBall-Offline-Preview-0.1', 'capability-only': 'CapabilityOnly-NOT-DragonBall'}[kind]
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
         output.write(f'prefix={prefix}\nkind={kind}\n')
     print(json.dumps({'kind': kind, 'sha256': digest.hexdigest(), 'unity_license_required_on_mac': False}))

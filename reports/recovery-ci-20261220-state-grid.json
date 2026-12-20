@@ -1,0 +1,25 @@
+{
+  "run_id": 50578876185,
+  "url": "https://github.com/biguci/DragonBall/actions/runs/50578876185",
+  "source_commit": "f76093afd4ce9fc3b0731cbb07359ec92fa7bea7",
+  "overall_conclusion": "failure",
+  "jobs": {
+    "verify-managed": "success",
+    "preflight": "failure",
+    "build-ios": "skipped"
+  },
+  "checks": {
+    "moonsharp": 21,
+    "vector_slots": 15,
+    "pure_native": 54,
+    "settlement": 24,
+    "state_core": 219,
+    "hlsl_entrypoints": 20
+  },
+  "missing_managed_classes": 35,
+  "missing_resources": 0,
+  "runtime_source_classes": 19,
+  "staged_state_integrated": false,
+  "gameplay_verified": false,
+  "game_ipa_created": false
+}

@@ -218,3 +218,55 @@ RerunNavigation27scho2752/2753methods,StaminaTick9vẫnskipStackstatenotsettling
 .local/delegate-OriginalOnlyNavigation.cs vàdelegate-ilspy.log vẫn lỗi70lầnđầu.
 
 NativeStateunknownkhácngoàiclass khôngđượccoiđãphụchồi. Đếm36chưađổi.
+
+## Xác nhận cuối 2026-12-20 11:06 +07
+
+State source đã push723d6a62. CI50577996497: verify-managed SUCCESS gồmState219;
+preflight36thiếu vàbuildSKIPPED trước khi thêm Settlement.
+Tool c8d1891e từrun50577852595/17346043605 (sha78abdcdcb44f13ea23a4f2d2438a75738ce07235c78aba9e8323775bf40b988f)
+đã xác minh Navigation vàBattle recoveryexit0; ILSpy cảhai exit0, BuildGrid hết
+IndexOutOfRange. Navigation2752/2753; StaminaTick9 cònStackstate. Diagnostic
+Navigation12441→12190;Battle2260→2248; riêngGrid tựdịch còn35. Khôngcoi
+bản diagnostic là source gameplay.
+
+Đã viết clean partial Grid/KeepScroll113 +5callback/Layer ở RecoverySources/
+OriginalOnlyNavigation; BattleUnit đầyđủschema/ctor và14rootmember ở
+RecoverySources/OriginalBattle. Cảhai compilecontractexit0 bằng
+Verification/check_battle_ui_contract.ps1 -UnityEditorData E:/DragonBallBuildTools/Unity-6000.6.7f1/Editor/Data.
+Có4warningLayer chưađượcgán. Chưa chạy renderer/gameplay; phầnstaged ngoàiAssets.
+Battle chưa cófullctor/update/damage/skills/FX. Bằngchứng:
+reports/native-recovery/delegate-grid-review.json,grid-native-evidence.json,
+battle-core-evidence.json. Full diagnostic mới chỉ ở .local/delegate-field-*.
+Gridalpha0.004f,cacheKeepScroll prune destroyedkeys khi>=301;staticstore0xDE64F0.
+
+OriginalBattleSettlement đã phục hồi TRỌN và vào runtime19class vớiGUIDgốc
+2a64a2b9e669e31eb4cf5742ee092644. Preflight hiện35class thiếu,0Resources thiếu,
+exit1. Source review vẫnfalse. Verification/run_checks.ps1 exit0:
+21MoonSharp/15slots/54pure/24Settlement. Statecore219đạt riêng vàCI.
+audit_pure_sources.py APKexit0:33nativebody,2mathimports,6literal,
+2delaySettlement(3.8/2.2),25taskconst.
+
+UnityEditor thật compile19runtimeclass và chạy24Settlementchecks thànhcông.
+Lần xácminh cuối Start-Process -WindowStyleHidden -PassThru;WaitForExit,
+processExitCode0. reports/unity-settlement-audit.json. Warmcopy vẫn
+E:/DragonBallBuildTools/RecoveredProjectAudit-20261220-0953;log editor-settlement-exit.log.
+Entry Verification/RecoveredSettlementAudit.cs. Khôngtestscene/gameplaylạivàkhôngIPA.
+
+Toàn bộ source/report/test mới đã commit f76093af vàpushmain+branch.
+Đãdispatch ios-offline.yml ởf76093af, đang chờ kếtquả. Repo cósourceState,Grid,
+Battlepartial; runtime chỉ có19class thật. Chưa cóIPA game vàkhôngtảiprobeIPA
+vàoDownloads. Native tool ở.tools/patched-cpp2il-delegate-field,gcServerfalse.
+
+Native State đã đo bổsung: ctorđội10001..10005,releaseSeed KHÔNGgọiHero(),
+Add8700x10,guide100,stamina240/energy32; LoadcatchSystem.Exception,
+LogWarning("Offline state reset: "+exception.Message). Ba dependency
+OriginalGameData/OriginalLimitedPartner15/TTRTSession vẫn chặnState runtime.
+Đếm35khôngđượcgiảmtừcácpartialngoàiAssets.
+
+Ướclượngđãbáo: cònnhiềungàylàmviệccóthểlâuhơn,chưacómốcIPAđángtincậy.
+
+
+CI cuối run50578876185 ởsourcecommitf76093afd4ce9fc3b0731cbb07359ec92fa7bea7:
+verify-managed SUCCESS, gồm C# runtime19class,Statecore219,Settlement24,HLSL;
+preflightFAIL vì35class thiếu/all-gameplay-reviewfalse;build-iosSKIPPED.
+KhôngIPAartifactđượctạo. CodechangesđãđẩyGithub;handoff/reportcommitcuốichỉdocs.

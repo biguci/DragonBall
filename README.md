@@ -1,6 +1,6 @@
 # DragonBall — khôi phục project iOS offline
 
-**Repo đã public; đủ Resources và 14 lớp C# đã khôi phục. Còn 40 lớp tham chiếu thiếu; chưa có game build được hoặc IPA.**
+**Repo đã public; đủ Resources và 16 lớp C# đã khôi phục. Còn 38 lớp tham chiếu thiếu; chưa có game build được hoặc IPA.**
 
 APK nguồn: `DRAGONBALL.apk`, 492.466.263 byte, Unity `6000.6.7f1`, IL2CPP metadata `108`.
 SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
@@ -13,6 +13,8 @@ SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
 - `OriginalLayout`, `OriginalNode`, `OriginalMailAttachment14`, `OriginalSummon141`,
   `PetOwn15`, `RuneLv15`: khai báo dữ liệu và constructor đã đối chiếu native.
 - `OriginalCombatGeometry`, `OriginalCocosTransform`: vùng tác động, góc xoay và phản chiếu từ ARM64.
+- `OriginalCombatRoles13`: xác định đánh xa, tầm đánh và vị trí xuất hiện theo ARM64.
+- `OriginalUiLayout142`: pivot, tỉ lệ hình và kích thước/vị trí danh sách lịch sử.
 - `OriginalFusionRules14`: kiểm tra đủ năm nguyên liệu, cùng phẩm chất và số lượng khả dụng.
 - `PatrolTask15`, `OriginalMail14`, `OriginalTasks12`: dữ liệu tuần tra, thư và 25 hằng task.
 - MoonSharp DLL thật **2.0.0.0**, cùng phiên bản assembly quan sát trong APK.
@@ -52,15 +54,15 @@ python tools/check_combat_lua.py
 python tools/preflight_ios.py
 ```
 
-- MS .NET Framework C# compiler: biên dịch 14 lớp C# trong các executable kiểm tra thành công.
-- Hình học, xoay, tuần tra, thư và ghép nguyên liệu: **32/32** trường hợp đạt.
-- `tools/audit_pure_sources.py`: so mã ARM64 của năm hàm, hai import toán học, bốn literal và 25 hằng task với artifact gốc.
+- MS .NET Framework C# compiler: biên dịch 16 lớp C# trong các executable kiểm tra thành công.
+- Hình học, xoay, tuần tra, thư và ghép nguyên liệu: **54/54** trường hợp đạt.
+- `tools/audit_pure_sources.py`: so mã ARM64 của 13 hàm, hai import toán học, sáu literal và 25 hằng task với artifact gốc.
 - MoonSharp 2.0.0.0: **21/21 kiểm tra đạt**, gồm công thức và begin/end của kỹ năng.
 - Vị trí đội hình: đủ **15 Vector2** và hành vi tạo array mới mỗi lần đều đạt.
 - Lua nguyên bản: **263/263** không lỗi cú pháp; kiểm tra công thức runtime bằng Lupa: **9/9** đạt.
 - `actionlint v1.7.12`: workflow hợp lệ, exit code `0`.
 - `preflight_ios.py`: exit code **2**, đúng với project chưa hoàn tất:
-  **40 lớp MonoScript** chưa được khôi phục; **0 đường dẫn Resources còn thiếu**.
+  **38 lớp MonoScript** chưa được khôi phục; **0 đường dẫn Resources còn thiếu**.
 
 Kiểm tra C# là thực thi .NET/MoonSharp độc lập, chưa phải Unity Editor hoặc iPhone.
 Vector2 fixture nằm ngoài `Assets` và chỉ mô hình hóa lưu trữ hai float.

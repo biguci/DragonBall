@@ -62,6 +62,30 @@ public static class PureNativeChecks
         try { OriginalFusionRules14.Validate(slots, null, null, out reason); }
         catch (NullReferenceException) { propagated = true; }
         Check(propagated, "fusion preserves delegate exception behavior");
+        Check(!OriginalCombatRoles13.Ranged(0, 199f, null), "null description is empty, below ranged threshold");
+        Check(OriginalCombatRoles13.Ranged(1, 0f, null), "explicit ranged attack type");
+        Check(OriginalCombatRoles13.Ranged(0, 200f, ""), "ranged distance includes boundary");
+        Check(OriginalCombatRoles13.Ranged(0, 0f, "TẦM XA") && OriginalCombatRoles13.Ranged(0, 0f, "đánh xa")
+            && OriginalCombatRoles13.Ranged(0, 0f, "từ xa"), "Vietnamese ranged descriptions use invariant case conversion");
+        Check(!OriginalCombatRoles13.Ranged(0, float.NaN, "cận chiến"), "NaN alone does not imply ranged");
+        Check(OriginalCombatRoles13.Reach(true, 100f) == 280f && OriginalCombatRoles13.Reach(true, 400f) == 400f, "ranged minimum reach");
+        Check(OriginalCombatRoles13.Reach(false, 0f) == 18f && OriginalCombatRoles13.Reach(false, 500f) == 95f, "melee reach bounds");
+        Check(float.IsNaN(OriginalCombatRoles13.Reach(false, float.NaN)), "reach preserves unordered input");
+        Check(OriginalCombatRoles13.SpawnX(500f, true, 0) == 395f && OriginalCombatRoles13.SpawnX(500f, true, 1) == 605f, "ranged spawn faces opposing sides");
+        Check(OriginalCombatRoles13.SpawnX(500f, false, 0) == 530f && OriginalCombatRoles13.SpawnX(500f, false, -1) == 470f, "all nonzero sides mirror melee spawn");
+        Check(OriginalCombatRoles13.SpawnX(-1000f, false, 0) == 140f && OriginalCombatRoles13.SpawnX(2000f, false, 0) == 1140f, "spawn clamps to native arena bounds");
+        Check(!OriginalCombatRoles13.Retreat(true, 0f, 0f) && !OriginalCombatRoles13.Retreat(false, float.NaN, float.NaN), "supplied native build never retreats");
+        Check(OriginalUiLayout142.RelativePivot(100f, 80f, 0.5f, 20f, 2f) == 40f, "pivot includes frame scale");
+        Check(OriginalUiLayout142.RelativePivot(100f, 80f, 0.5f, 20f, -2f) == 0f, "negative frame scale preserves signed pivot");
+        Check(OriginalUiLayout142.VisualRatio(100f, -2f, 50f, 2f) == 2f, "visual ratio ignores reflection sign");
+        Check(OriginalUiLayout142.VisualRatio(100f, 1f, 0.0001f, 1f) == 1f, "authored scale threshold is inclusive");
+        Check(OriginalUiLayout142.VisualRatio(100f, 1f, float.NaN, 1f) == 1f, "unordered denominator uses native fallback");
+        Check(float.IsNaN(OriginalUiLayout142.VisualRatio(float.NaN, 1f, 50f, 1f)), "unordered numerator is retained");
+        Check(OriginalUiLayout142.HistoryContentHeight(-1) == 385f && OriginalUiLayout142.HistoryContentHeight(9) == 385f
+            && OriginalUiLayout142.HistoryContentHeight(10) == 410f, "history minimum height and first expanding row");
+        Check(OriginalUiLayout142.HistoryContentHeight(int.MaxValue) == 385f, "history preserves native 32-bit wraparound");
+        Check(OriginalUiLayout142.HistoryRowY(-1) == -60f && OriginalUiLayout142.HistoryRowY(1) == -95f, "history row origin and pitch");
+        Check(OriginalUiLayout142.HistoryRowY(int.MaxValue) == (float)2147483623, "row position preserves native 32-bit wraparound");
         Console.WriteLine(count + " native-derived checks passed; no Unity/iOS execution");
     }
 }

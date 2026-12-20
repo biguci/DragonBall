@@ -14,7 +14,9 @@
     "OriginalCombatGeometry",
     "OriginalTasks12",
     "OriginalMail14",
-    "OriginalFusionRules14"
+    "OriginalFusionRules14",
+    "OriginalCombatRoles13",
+    "OriginalUiLayout142"
   ],
   "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored"
 }

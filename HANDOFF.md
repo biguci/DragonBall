@@ -156,3 +156,65 @@ verify ZIP/Mach-O/hash rồi mới tải Downloads. Unsigned cần ký trước 
 
 Báo cáo dành Ele: C:/Users/AdminT/Downloads/DragonBall-build-status-20261220-100821.txt.
 Không có IPA game thật trong Downloads; chưa test iPhone. Không có lệnh build đang chạy.
+
+
+## Cập nhật 2026-12-20 10:54 +07 — OriginalState và BuildGrid
+
+Yêu cầu mới nhất: tiếp tục36class, ưu tiên hoàn chỉnhState rồiBattle và lỗiBuildGrid;
+Ele hỏi thời gian. Đã trả lời chưa có ETA IPA đáng tin cậy, khối lượng nhiều ngày
+làm việc/có thể lâu hơn, không hứa vài giờ.
+
+Đã tự viết toàn bộ53member native củaState trong RecoverySources/OriginalState/
+(10file partial, nằm NGOÀI Assets). Bao gồm Count/HeroState, counter, migration,
+partner shared, Worn/Free, currency tracking, Grant, ctor, Hero, seeding và
+Key/Current/Forget/Load/Save/Reset. Schema giữ288field đúng tên/kiểu/access/static.
+Các phụ thuộc còn thiếu: OriginalGameData, OriginalLimitedPartner15, TTRTSession.
+Không thêm implementation giả, không đưa DLL metadata thành dependency game thật.
+
+Verification/check_state_core.ps1 exit0:219 kiểm tra chạy trực tiếp core source+
+các DTO đã phục hồi thật; không stub collaborator. FormatterServices chỉ tạo
+instance legacy trống cho edge cases; ctor thật được kiểm tra riêng haiinstance.
+Verification/check_state_contract.ps1 -UnityEditorData
+E:/DragonBallBuildTools/Unity-6000.6.7f1/Editor/Data exit0: toàn bộState compile
+với Unity và DLL metadata API; CHỈ kiểm tra contract, không chạy dependency.
+tools/audit_state_sources.py APK exit0:288field+tên53member+7nhóm literal,
+đội5hero từmetadata FieldRva, catchSystem.Exception vàprefixOffline state reset.
+Báo cáo reports/native-recovery/original-state-review.json ghi hash source/native.
+Standalone core nối thêm vào job verify-managed của ios-offline.yml.
+Preflight vẫn36missing/false. Chưa có gameIPA hoặc gameplay đã chạy.
+
+Lưu ý native đã đo, không "sửa đẹp" hành vi:
+- Root ctor gold2,000,000,000;diamond10,000;stamina240/energy80;
+  servantLv1/HpQ60/AtkQ60;teamLevel/adventureLv60;team10001..10005.
+- ReleaseSeed đặtteamLevel/adventureLv1,energy32/stamina240,
+  lấyprofilegold/diamond,owned1hero,teamnew5,Add8700x10,guide100/intro0,Save;
+  KHÔNG gọiHero() vàkhôngaddhero vào heroes (native không cócall này).
+- Add id8938positive→8007;existing count32-bit wrap rồiMax0;Take chấpnhậnn âm.
+- Partner migration setflag trước,ưu tiênteam rồilegacyfirst;slot0..7copies,
+  bỏnhómkhác; heroarg Partner/SetPartner không dùng; main-team partner bịclear.
+- Save chỉcur==this;Watch→Day12(32)→date→JSON→PlayerPrefs.Save→OnSaved.
+- Load cócatchSystem.Exception,LogWarning prefix;decompiler bỏEH nêntrướcchưathấy.
+
+BuildGrid: đã lấy3192byte native tại0xC9BF18 và5callback củaDisplayClass641.
+Phát hiện callbackb__2/b__4 kếtthúcIL bằngNoteDecompilerIssue mà khôngret/throw;
+ILSpyđọcquácuốivàexit70IndexOutOfRange. NhánhARM64 BR invoke_impl chưađượcxửlý.
+PatchDelegateInvokeRecovery bổsungIndirectJump,concretegenericdelegateInvoke,
+remaprawargsTRƯỚCthayreceiverX0,thêmReturntailverified. Commit8abcbd77;
+CItoolrun50577482961success,artifact17346341126sha
+ defc181d6d7bd42897939a92e8d04b1e77cc37ae00bc1cf75d72f198f1232f6e.
+Lầnđầu chưađủ: typedSSA đãđổiMemoryOperand sangFieldReferenceSystem.Delegate.invoke_impl.
+Đãbổsungpatternfield+offset24vàbỏNopcuốiblockkhiphânbiệttailcall;commitc8d1891e.
+Toolbuildrun50577852595SUCCESS, đang tải artifact/rerun để xác nhận ILSpy.
+Cả2commitđãpushmain+codex/ios-offline-recovery. SourceStatechưacommitởthờiiểmghiđoạnnày.
+
+Toolmới tools/read_native_method.py đọc/hash nativebounds;local evidence:
+.local/state-native-evidence.json (53root),state-*-native.json,
+.local/buildgrid-native.json,.local/grid-callbacks0.json,grid-callbacks1.json.
+.local/read_grid_il.py đọcIL+nhánhtừdnfile,opcodecache.local/il-opcodes.json;
+chỉscratch,kếtquảkhôngphảiverifyhànhvi. .local/grid-tail-trace/typed-ssa.txt
+vàcoalesced.txt từtool8abcbd77 cho callbackb__2 (chưaphảimớinhất).
+Toolhiệncó .tools/patched-cpp2il-delegate; configgcServerfalse.
+RerunNavigation27scho2752/2753methods,StaminaTick9vẫnskipStackstatenotsettling.
+.local/delegate-OriginalOnlyNavigation.cs vàdelegate-ilspy.log vẫn lỗi70lầnđầu.
+
+NativeStateunknownkhácngoàiclass khôngđượccoiđãphụchồi. Đếm36chưađổi.

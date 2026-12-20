@@ -23,5 +23,22 @@
   "ported_offline_classes": [
     "TTRTRes"
   ],
-  "offline_port_scope": "TTRTRes preserves the public loader/data/coroutine API and uses installed Resources. Network patch transport is intentionally absent from the offline iOS port."
+  "offline_port_scope": "TTRTRes preserves the public loader/data/coroutine API and uses installed Resources. Network patch transport is intentionally absent from the offline iOS port.",
+  "staged_recovery": {
+    "OriginalState": {
+      "path": "RecoverySources/OriginalState",
+      "root_native_members": 53,
+      "metadata_fields": 288,
+      "core_checks": 219,
+      "core_compile_exit": 0,
+      "api_contract_compile_exit": 0,
+      "integrated_in_runtime": false,
+      "unrestored_dependencies": [
+        "OriginalGameData",
+        "OriginalLimitedPartner15",
+        "TTRTSession"
+      ],
+      "evidence": "reports/native-recovery/original-state-review.json"
+    }
+  }
 }

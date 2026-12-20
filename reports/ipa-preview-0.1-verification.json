@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "kind": "offline-preview",
+  "file": "DragonBall-Offline-Preview-0.1-unsigned.ipa",
+  "bytes": 149675270,
+  "sha256": "0c8d6bcae00b8edb2e91a85ccd86ebde6a6d40ba1e27cc8b6a3296340cc3e58f",
+  "bundle_id": "com.biguci.dragonball.preview",
+  "version": "0.1",
+  "build": "1",
+  "minimum_ios": "15.0",
+  "orientations": [
+    "UIInterfaceOrientationLandscapeRight",
+    "UIInterfaceOrientationLandscapeLeft"
+  ],
+  "app_executable": {
+    "cpu": "ARM64",
+    "cpu_subtype": 0,
+    "macho_file_type": 2
+  },
+  "unity_framework": {
+    "cpu": "ARM64",
+    "cpu_subtype": 0,
+    "macho_file_type": 6
+  },
+  "metadata_matches_current_unity_export": true,
+  "metadata_sha256": "f5267baaa6df3ca783640811450dfdab50fd4bab0cf2c33ed457fdbad19141d0",
+  "embedded_provisioning_profile": false,
+  "source_commit": "fbb7db4abac91e942ce0c45fd37920b1ba12812f",
+  "input_asset_id": 909102901,
+  "input_sha256": "c2e8ff0e2bed073ada2460bd982bb40559ddc0758c9a755a8c743cab71e13a9f",
+  "integration_checks": 137,
+  "play_mode_checks": 10,
+  "incomplete": [
+    "OriginalBattle gameplay",
+    "OriginalOnlyNavigation renderer",
+    "full FX renderer",
+    "duplicate hero conversion"
+  ],
+  "device_gameplay_observed": false,
+  "signing": "unsigned; sign before installing on an iPhone",
+  "delivered_file": "DragonBall-Offline-Preview-0.1-landscape-unsigned.ipa",
+  "downloads_copy_sha256_verified": true,
+  "actions_run_id": 50583506222,
+  "actions_url": "https://github.com/biguci/DragonBall/actions/runs/50583506222",
+  "actions_conclusion": "success",
+  "artifact_id": 17348434420,
+  "artifact_zip_sha256": "da880e63191ebfe53853342f94ffb2d98b69e9bf8fce27d17354f7c53ca713af",
+  "mac_packager_summary_matched": true,
+  "windows_unity_exit": 0,
+  "xcodebuild_exit": 0,
+  "xcode_command": "xcodebuild -project build/export/Xcode/Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build/xcode CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build"
+}

@@ -1,0 +1,6 @@
+{
+  "capability_only_ipa_rejected": true,
+  "exit_code": 1,
+  "reason": "Wrong application bundle ID; capability-only probe cannot pass as the offline preview",
+  "valid_landscape_ipa_test": "passed; see ipa-preview-0.1-verification.json"
+}

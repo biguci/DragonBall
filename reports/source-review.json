@@ -82,8 +82,10 @@
     "actual_play_mode_checks": 10,
     "windows_ios_export": "Succeeded",
     "export_report": "reports/unity-offline-preview-export.json",
-    "ipa_status": "awaiting Xcode Actions compilation",
+    "ipa_status": "verified ARM64 iPhoneOS IPA; downloaded and copied to Downloads",
     "orientation": "landscape-left-and-right",
-    "render": "reports/offline-preview-landscape.png"
+    "render": "reports/offline-preview-landscape.png",
+    "verification_report": "reports/ipa-preview-0.1-verification.json",
+    "actions_run_id": 50583506222
   }
 }

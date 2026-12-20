@@ -1,0 +1,44 @@
+{
+  "kind": "offline-preview",
+  "unity_version": "6000.6.7f1",
+  "ready_for_ios_build": true,
+  "all_gameplay_bodies_reviewed": false,
+  "preview_validation": {
+    "kind": "offline-preview",
+    "version": "0.1-state-preview",
+    "unity_version": "6000.6.7f1",
+    "buildResult": "Succeeded",
+    "error": "",
+    "target": "iOS",
+    "orientation": "landscape-left-and-right",
+    "scene": "Assets/Scenes/OfflinePreview.unity",
+    "all_gameplay_bodies_reviewed": false,
+    "integrationChecks": 137,
+    "playModeChecks": 10,
+    "heroes": 86,
+    "stages": 4069,
+    "errors": 0,
+    "seconds": 80.5690554,
+    "features": [
+      "local-save-load",
+      "original-hero-cards",
+      "formation",
+      "inventory",
+      "weighted-summon-offline-fixture",
+      "stage-catalog"
+    ],
+    "incomplete": [
+      "OriginalBattle gameplay",
+      "OriginalOnlyNavigation renderer",
+      "full FX renderer",
+      "duplicate hero conversion"
+    ]
+  },
+  "source_commit": "fbb7db4abac91e942ce0c45fd37920b1ba12812f",
+  "license_transfer_to_mac": false,
+  "asset_id": 909102901,
+  "release_id": 489718568,
+  "sha256": "c2e8ff0e2bed073ada2460bd982bb40559ddc0758c9a755a8c743cab71e13a9f",
+  "bytes": 339094634,
+  "draft_release": true
+}

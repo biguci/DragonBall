@@ -271,6 +271,23 @@ index de03988..bca746d 100644
                      {
                          callInstruction.OpCode = OpCode.Newobj;
                          callInstruction.SetOperands(produced, thrown);
+diff --git a/Cpp2IL.Core/Analysis/SsaSimplifier.cs b/Cpp2IL.Core/Analysis/SsaSimplifier.cs
+index 239f4c9..5bcca5f 100644
+--- a/Cpp2IL.Core/Analysis/SsaSimplifier.cs
++++ b/Cpp2IL.Core/Analysis/SsaSimplifier.cs
+@@ -128,6 +128,12 @@ public static class SsaSimplifier
+                         case FieldReference field when field.Local is { } fieldLocal:
+                             reads.Add(fieldLocal);
+                             break;
++                        case AddressOf { Target: LocalVariable addressed }:
++                            // Forwarding value reads does not rewrite &local.
++                            // Its initializing Move must survive for the callee
++                            // to see the value (e.g. DateTime.Now.ToString()).
++                            reads.Add(addressed);
++                            break;
+                     }
+                 }
+             }
 diff --git a/Cpp2IL.Core/Analysis/StackAnalyzer.cs b/Cpp2IL.Core/Analysis/StackAnalyzer.cs
 index 223928e..1ef079b 100644
 --- a/Cpp2IL.Core/Analysis/StackAnalyzer.cs

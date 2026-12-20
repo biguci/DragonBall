@@ -1,0 +1,14 @@
+{
+  "editorVersion": "6000.6.7f1",
+  "host": "WindowsEditor",
+  "iosModuleSupported": true,
+  "buildResult": "Succeeded",
+  "exception": "",
+  "xcodeProjectExists": true,
+  "errors": 0,
+  "buildSeconds": 60.4553787,
+  "editor_exit": 0,
+  "game_build": false,
+  "ipa_created": false,
+  "recovered_runtime_included": true
+}

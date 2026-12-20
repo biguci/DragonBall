@@ -1,4 +1,4 @@
-// C# 5+, BuildIos.cs, Unity 6000.6.7f1 Editor on macOS; iOS IL2CPP project export.
+// C# 5+, BuildIos.cs, Unity 6000.6.7f1 Editor on Windows/macOS; iOS IL2CPP project export.
 using System;
 using System.IO;
 using UnityEditor;
@@ -12,8 +12,6 @@ public static class BuildIos
     public static void Perform()
     {
         const string scene_path = "Assets/Scenes/LLNT_ORIGINAL_CLEAN_V14_1.unity";
-        if (Application.platform != RuntimePlatform.OSXEditor)
-            throw new BuildFailedException("iOS export requires the macOS Unity Editor");
         if (!BuildPipeline.IsBuildTargetSupported(BuildTargetGroup.iOS, BuildTarget.iOS))
             throw new BuildFailedException("The iOS build module is missing");
         var scene = EditorSceneManager.OpenScene(scene_path, OpenSceneMode.Single);

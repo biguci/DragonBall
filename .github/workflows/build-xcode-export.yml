@@ -1,0 +1,56 @@
+name: Compile exported Xcode project without a Mac Unity license
+on:
+  workflow_dispatch:
+    inputs:
+      export_asset_id:
+        description: Repository release asset ID of a validated Windows Unity export
+        required: true
+        type: string
+      export_sha256:
+        description: SHA-256 of the export ZIP
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  xcode:
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fetch validated Xcode export
+        id: export
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPORT_ASSET_ID: ${{ inputs.export_asset_id }}
+          EXPORT_SHA256: ${{ inputs.export_sha256 }}
+        run: python ci/fetch_xcode_export.py --asset-id "$EXPORT_ASSET_ID" --sha256 "$EXPORT_SHA256"
+      - name: Compile physical iPhone application
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          xcodebuild -project build/export/Xcode/Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build/xcode CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build > build/xcodebuild.log 2>&1 || { tail -n 100 build/xcodebuild.log; exit 1; }
+      - name: Package verified unsigned IPA
+        env:
+          IPA_PREFIX: ${{ steps.export.outputs.prefix }}
+        run: python ci/package_ipa.py build/xcode/Build/Products/Release-iphoneos --output "artifacts/${IPA_PREFIX}-unsigned.ipa"
+      - name: Publish compiled application with explicit export kind
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.export.outputs.prefix }}-unsigned-IPA
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish Xcode log and export manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcode-export-build-evidence
+          path: |
+            build/xcodebuild.log
+            build/export/export-manifest.json
+          if-no-files-found: ignore
+          retention-days: 7

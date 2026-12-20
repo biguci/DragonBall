@@ -1,0 +1,29 @@
+{
+  "workflow_run": 50572330057,
+  "workflow_url": "https://github.com/biguci/DragonBall/actions/runs/50572330057",
+  "xcode_build": "succeeded",
+  "export": {
+    "kind": "capability-only",
+    "unity_version": "6000.6.7f1",
+    "ready_for_ios_build": false,
+    "all_gameplay_bodies_reviewed": false,
+    "source_commit": "ff05333a5ba7d90411e26a6d7804fd821ca1b40a",
+    "license_transfer_to_mac": false
+  },
+  "ipa": {
+    "file": "CapabilityOnly-NOT-DragonBall-unsigned.ipa",
+    "bytes": 10566936,
+    "sha256": "24a1131ba7d82259875b02a993c44dc98135ff5ee2706ad21beebcd6435a1fa3",
+    "signing": "unsigned; requires signing before device installation",
+    "bundle_id": "local.capability.unityios"
+  },
+  "mach_o_cpu_type": "0x100000c",
+  "physical_iphoneos": [
+    "iPhoneOS"
+  ],
+  "artifact_sha256_verified": true,
+  "ipa_zip_verified": true,
+  "gameplay_executed": false,
+  "is_dragonball_game": false,
+  "downloaded_to_user_downloads": false
+}

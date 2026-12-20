@@ -1,0 +1,13 @@
+{
+  "type": "OriginalState",
+  "member": "Current",
+  "native_rva": "0xE6C838",
+  "getter_sha256": "20758e4f3736d2e0204042f7258ffd439f6f42ff1126358c50529cb6104959c2",
+  "compiler_exit": 0,
+  "checks_exit": 0,
+  "checks_count": 9,
+  "load_body_is_test_double": true,
+  "game_type_restored": false,
+  "unity_or_ios_execution": false,
+  "evidence": "reports/native-recovery/reviewed/OriginalState.Current.cs.txt"
+}

@@ -1,0 +1,15 @@
+// Reviewed cache getter only; OriginalState remains incomplete.
+public static OriginalState Current
+	{
+		get
+		{
+			string key = Key;
+			if (cur == null || curKey != key)
+			{
+				OriginalState originalState = Load();
+				cur = originalState;
+				curKey = key;
+			}
+			return cur;
+		}
+	}

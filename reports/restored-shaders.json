@@ -7,8 +7,10 @@
       "reports/native-shaders/llnt_uiadditive.gles1.txt",
       "reports/native-shaders/llnt_uiadditive.shader.txt"
     ],
-    "unity_compiled": false,
-    "device_verified": false
+    "unity_compiled": true,
+    "device_verified": false,
+    "unity_compile_target": "iOS/Metal",
+    "unity_compile_evidence": "reports/windows-metal-capability.json"
   },
   {
     "path": "RecoveredUnity/Assets/Resources/originalshaders/llnt_uinative141.shader",
@@ -20,8 +22,10 @@
       "reports/native-shaders/llnt_uinative141.gles3.txt",
       "reports/native-shaders/llnt_uinative141.shader.txt"
     ],
-    "unity_compiled": false,
-    "device_verified": false
+    "unity_compiled": true,
+    "device_verified": false,
+    "unity_compile_target": "iOS/Metal",
+    "unity_compile_evidence": "reports/windows-metal-capability.json"
   },
   {
     "path": "RecoveredUnity/Assets/Resources/originalshaders/llnt_uisequence15.shader",
@@ -33,7 +37,9 @@
       "reports/native-shaders/llnt_uisequence15.gles3.txt",
       "reports/native-shaders/llnt_uisequence15.shader.txt"
     ],
-    "unity_compiled": false,
-    "device_verified": false
+    "unity_compiled": true,
+    "device_verified": false,
+    "unity_compile_target": "iOS/Metal",
+    "unity_compile_evidence": "reports/windows-metal-capability.json"
   }
 ]

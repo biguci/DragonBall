@@ -514,7 +514,7 @@ index 8562038..a3acfd2 100644
                  {
                      if (!field.Field.IsStatic)
 diff --git a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
-index 0ba9188..ff15b6e 100644
+index 0ba9188..56b771c 100644
 --- a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 +++ b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 @@ -5,6 +5,7 @@ using Disarm;
@@ -659,7 +659,32 @@ index 0ba9188..ff15b6e 100644
                  return new MemoryOperand(addend: (long)page + offset);
  
              return new MemoryOperand(Reg(baseReg), addend: offset);
-@@ -776,7 +860,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -660,6 +744,24 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+             case Arm64Mnemonic.FNEG:
+                 Add(address, OpCode.Negate, ConvertOperand(instruction, 0), ConvertOperand(instruction, 1));
+                 break;
++            case Arm64Mnemonic.FABS when Cpp2IlApi.IsMeasuredDragonBallBinary:
++                {
++                    var numberType = instruction.Op0Reg switch
++                    {
++                        >= Arm64Register.S0 and <= Arm64Register.S31 => context.AppContext.SystemTypes.SystemSingleType,
++                        >= Arm64Register.D0 and <= Arm64Register.D31 => context.AppContext.SystemTypes.SystemDoubleType,
++                        _ => null
++                    };
++                    var math = numberType?.DeclaringAssembly.GetTypeByFullName("System.Math");
++                    var absolute = math?.Methods.FirstOrDefault(m => m.IsStatic && m.Name == "Abs"
++                        && m.Parameters.Count == 1 && m.Parameters[0].ParameterType.FullName == numberType!.FullName
++                        && m.ReturnType.FullName == numberType.FullName);
++                    if (absolute != null)
++                        Add(address, OpCode.Call, absolute, ConvertOperand(instruction, 0), ConvertOperand(instruction, 1));
++                    else
++                        Add(address, OpCode.NotImplemented, new StringLiteral("FABS has no exact managed floating-point signature"));
++                    break;
++                }
+             case Arm64Mnemonic.LSL:
+                 Add(address, OpCode.ShiftLeft, ConvertOperand(instruction, 0), ConvertOperand(instruction, 1), ConvertOperand(instruction, 2));
+                 break;
+@@ -776,7 +878,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                          break;
                      }
  

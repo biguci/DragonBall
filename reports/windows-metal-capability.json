@@ -1,0 +1,24 @@
+{
+  "editorVersion": "6000.6.7f1",
+  "host": "WindowsEditor",
+  "iosModuleSupported": true,
+  "buildResult": "Succeeded",
+  "exception": "",
+  "xcodeProjectExists": true,
+  "errors": 0,
+  "buildSeconds": 25.5152114,
+  "recoveredShaderNames": [
+    "LLNT/UIAdditive",
+    "LLNT/UINative141",
+    "LLNT/UISequence15"
+  ],
+  "recoveredShaderErrors": [],
+  "graphicsApis": [
+    "Metal"
+  ],
+  "editor_exit": 0,
+  "game_build": false,
+  "ipa_created": false,
+  "recovered_runtime_included": true,
+  "recovered_shaders_included": true
+}

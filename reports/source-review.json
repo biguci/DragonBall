@@ -110,11 +110,16 @@
     "actual_play_mode_checks": 16,
     "windows_ios_export": "Succeeded",
     "export_report": "reports/unity-offline-preview-export.json",
-    "ipa_status": "0.2 Xcode export succeeded; Mac compile pending",
+    "ipa_status": "0.2 verified ARM64/iPhoneOS landscape IPA; downloaded to Downloads; unsigned",
     "orientation": "landscape-left-and-right",
     "render": "reports/offline-battle-0.2.png",
     "verification_report": "reports/ipa-preview-0.2-verification.json",
     "previous_verified_version": "0.1",
-    "version": "0.2-battle-preview"
+    "version": "0.2-battle-preview",
+    "actions_run_id": 50589465666,
+    "source_commit": "884bf02e023e7d4edaf9ad4e16abd810ab4979fc",
+    "content_checks": 198,
+    "hero_battle_fixtures": 86,
+    "device_gameplay_observed": false
   }
 }

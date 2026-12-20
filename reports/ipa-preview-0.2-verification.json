@@ -1,0 +1,58 @@
+{
+  "success": true,
+  "kind": "offline-preview",
+  "file": "DragonBall-Offline-Preview-0.2-landscape-unsigned.ipa",
+  "bytes": 150275545,
+  "sha256": "cc165c860ef5186c016f02e6bc4c40eb10687d808fde8782dae48e91a7ab5cdd",
+  "bundle_id": "com.biguci.dragonball.preview",
+  "version": "0.2",
+  "build": "2",
+  "minimum_ios": "15.0",
+  "orientations": [
+    "UIInterfaceOrientationLandscapeRight",
+    "UIInterfaceOrientationLandscapeLeft"
+  ],
+  "app_executable": {
+    "cpu": "ARM64",
+    "cpu_subtype": 0,
+    "macho_file_type": 2
+  },
+  "unity_framework": {
+    "cpu": "ARM64",
+    "cpu_subtype": 0,
+    "macho_file_type": 6
+  },
+  "metadata_matches_current_unity_export": true,
+  "metadata_sha256": "62188e970d961f20bf22612706b2efca473c2f6f6baed0daf5515b07f4cf9484",
+  "embedded_provisioning_profile": false,
+  "source_commit": "884bf02e023e7d4edaf9ad4e16abd810ab4979fc",
+  "input_asset_id": 909297177,
+  "input_sha256": "9e3b074129763bbc8c7a6314a9749facd2469a576775bf647639f0e8b52eb2f9",
+  "integration_checks": 137,
+  "play_mode_checks": 16,
+  "incomplete": [
+    "OriginalOnlyNavigation full UI",
+    "full native skill/buff/clone semantics",
+    "scripted custom ultimate choreography",
+    "native particle cfg152 parity",
+    "missing APK effect textures/definitions",
+    "all specialized item operations and shop tabs",
+    "additional native victory-star grading"
+  ],
+  "device_gameplay_observed": false,
+  "signing": "unsigned; sign before installing on an iPhone",
+  "actions_run_id": 50589465666,
+  "actions_job_id": 156099984802,
+  "actions_conclusion": "success",
+  "ipa_artifact_id": 17350849024,
+  "artifact_archive_sha256": "4382cadecdb2017be7d705d2f0b15df2aea82161d55c2bee3bd3b49ccc680b68",
+  "artifact_digest_matches_github": true,
+  "mac_packager_ipa_hash_matches": true,
+  "mac_manifest_matches_windows_input": true,
+  "downloaded_to": "C:\\Users\\AdminT\\Downloads\\DragonBall-Offline-Preview-0.2-landscape-unsigned.ipa",
+  "download_readback_hash_matches": true,
+  "content_checks": 198,
+  "hero_battle_fixtures": 86,
+  "campaign_battle_fixtures": 87,
+  "effect_node_families": 6
+}

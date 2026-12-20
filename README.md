@@ -29,6 +29,6 @@ python tools/preflight_ios.py
 ./tools/build_offline_preview.ps1 -BuildProject E:/DragonBallBuildTools/OfflinePreviewBuild
 ```
 
-Báo cáo: `reports/unity-offline-content-audit.json`, `reports/unity-offline-preview-smoke.json`, `reports/preview-0.2-source-snapshot.json`. Build IPA0.2 đang được thực hiện; trạng thái cuối sẽ ghi trong báo cáo IPA. Bản0.1 đã giao được giữ riêng tại `reports/ipa-preview-0.1-verification.json` (State/UI, chưa Battle).
+Báo cáo: `reports/unity-offline-content-audit.json`, `reports/unity-offline-preview-smoke.json`, `reports/preview-0.2-source-snapshot.json`. [Actions 0.2](https://github.com/biguci/DragonBall/actions/runs/50589465666) đã thành công. IPA `DragonBall-Offline-Preview-0.2-landscape-unsigned.ipa` (150.275.545 byte) đã tải về Downloads và xác minh ARM64/iPhoneOS, hướng ngang, CRC, hash, metadata khớp export hiện tại. Báo cáo: `reports/ipa-preview-0.2-verification.json`. Bản0.1 đã giao được giữ riêng tại `reports/ipa-preview-0.1-verification.json` (State/UI, chưa Battle).
 
 IPA được đóng gói unsigned và cần ký trước khi cài iPhone. Chưa test trên thiết bị thật.

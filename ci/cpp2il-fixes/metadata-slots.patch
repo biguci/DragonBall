@@ -323,7 +323,7 @@ index 0ba9188..c7c55e0 100644
                          // unconditional branch out of the method is a tail call
                          AddCallAt(target);
 diff --git a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
-index d47abce..9811e2f 100644
+index d47abce..518bbc1 100644
 --- a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 +++ b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 @@ -70,7 +70,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
@@ -335,6 +335,40 @@ index d47abce..9811e2f 100644
  
      public List<ParameterAnalysisContext> Parameters = [];
  
+@@ -407,6 +407,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+         InterfaceDispatchRecovery.Run(this);
+ 
+         LocalVariables.ResolveTypesAndFields(this);
++        WriteDiagnosticTrace("typed-ssa");
+ 
+         // Needs the MethodInfo* receivers typed, so runs after resolution unlike the class-init guards
+         MetadataInitGuardRemover.RunRgctx(this);
+@@ -433,6 +434,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+ 
+         // Phi removal leaves a copy per merged version, most of which can share one local
+         CopyCoalescer.Run(this);
++        WriteDiagnosticTrace("coalesced");
+ 
+         // Now out of SSA: clean up the per-edge copies that phi removal introduced (a local can have
+         // several definitions merging at a join here, so this pass propagates conservatively), then
+@@ -460,6 +462,17 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+         LocalVariables.RemoveUnused(this);
+     }
+ 
++    private void WriteDiagnosticTrace(string stage)
++    {
++        if (Environment.GetEnvironmentVariable("CPP2IL_TRACE_METHOD") != FullName || ControlFlowGraph == null)
++            return;
++        var directory = Environment.GetEnvironmentVariable("CPP2IL_TRACE_DIRECTORY") ?? ".local/cpp2il-trace";
++        System.IO.Directory.CreateDirectory(directory);
++        System.IO.File.WriteAllLines(System.IO.Path.Combine(directory, stage + ".txt"),
++            ControlFlowGraph.Instructions.Select(i => $"{i.Index} {i.OpCode}: " + string.Join(" | ",
++                i.Operands.Select(o => o is Instruction target ? $"instruction#{target.Index}" : o.ToString()))));
++    }
++
+     public void AddWarning(string warning) => AnalysisWarnings.Add(warning);
+ 
+     public void ReleaseAnalysisData()
 diff --git a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs b/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs
 index 26ad284..d4a2a1b 100644
 --- a/Cpp2IL.Core/OutputFormats/AsmResolverDllOutputFormat.cs

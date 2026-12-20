@@ -17,6 +17,8 @@ jobs:
       - name: Import license and create an empty activation probe
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_LICENSE_IMPORT_METHOD: cli
+          UNITY_CHECK_CLOCK: '1'
         run: python ci/check_unity_activation.py
       - name: Publish sanitized activation status
         if: always()

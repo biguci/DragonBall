@@ -70,6 +70,7 @@ def main():
     if "GITHUB_ENV" in os.environ:
         with Path(os.environ["GITHUB_ENV"]).open("a", encoding="utf-8") as stream:
             stream.write("UNITY_EDITOR=" + str(editor) + "\n")
+            stream.write("UNITY_CLI=" + str(executable) + "\n")
     print("Installed Unity Editor: " + str(editor))
     return 0
 

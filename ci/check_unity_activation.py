@@ -5,6 +5,10 @@ from pathlib import Path
 import re
 import subprocess
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import urllib.request
+import urllib.error
 
 
 def redact_diagnostic(text, license_text):
@@ -34,12 +38,36 @@ def main():
     result = {'license_import_exit': None, 'project_probe_exit': None, 'project_created': False,
               'game_project_compiled': False}
     editor = os.environ['UNITY_EDITOR']
+    result['activation_method'] = os.environ.get('UNITY_LICENSE_IMPORT_METHOD', 'editor')
+    result['clock_checks'] = []
+    if os.environ.get('UNITY_CHECK_CLOCK') == '1':
+        for url in ('https://license.unity3d.com/', 'https://api.github.com/'):
+            before = datetime.now(timezone.utc)
+            try:
+                try:
+                    response = urllib.request.urlopen(urllib.request.Request(url, method='HEAD', headers={'Cache-Control': 'no-cache'}), timeout=20)
+                except urllib.error.HTTPError as error:
+                    response = error
+                with response:
+                    server_date = response.headers.get('Date')
+                after = datetime.now(timezone.utc)
+                delta = (parsedate_to_datetime(server_date) - before).total_seconds()
+                result['clock_checks'].append({'source': url, 'local_utc': before.isoformat(), 'server_date': server_date,
+                                               'server_minus_local_seconds': delta, 'round_trip_seconds': (after - before).total_seconds()})
+            except Exception as error:
+                result['clock_checks'].append({'source': url, 'error_type': type(error).__name__})
     try:
         with open(license_path, 'w', encoding='utf-8', opener=lambda p, flags: os.open(p, flags, 0o600)) as stream:
             stream.write(os.environ['UNITY_LICENSE'])
-        activation = subprocess.run([editor, '-batchmode', '-nographics', '-quit', '-manualLicenseFile',
-                                     str(license_path), '-logFile', str(root / 'activation-private.log')],
-                                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=300)
+        if result['activation_method'] == 'cli':
+            activation = subprocess.run([os.environ['UNITY_CLI'], 'license', 'activate', '--file', str(license_path),
+                                         '--non-interactive', '--json'], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                        text=True, timeout=300)
+            (root / 'activation-private.log').write_text((activation.stdout or '') + '\n' + (activation.stderr or ''), encoding='utf-8')
+        else:
+            activation = subprocess.run([editor, '-batchmode', '-nographics', '-quit', '-manualLicenseFile',
+                                         str(license_path), '-logFile', str(root / 'activation-private.log')],
+                                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=300)
         result['license_import_exit'] = activation.returncode
         if activation.returncode == 0:
             project = root / 'EmptyActivationProbe'

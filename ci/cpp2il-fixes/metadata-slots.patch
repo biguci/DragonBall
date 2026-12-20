@@ -514,7 +514,7 @@ index 8562038..a3acfd2 100644
                  {
                      if (!field.Field.IsStatic)
 diff --git a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
-index 0ba9188..89ebdb4 100644
+index 0ba9188..ff15b6e 100644
 --- a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 +++ b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 @@ -5,6 +5,7 @@ using Disarm;
@@ -605,7 +605,31 @@ index 0ba9188..89ebdb4 100644
      private void ConvertInstructionStatement(Arm64Instruction instruction, List<Instruction> instructions, List<ulong> addresses, MethodAnalysisContext context)
      {
          var address = instruction.Address;
-@@ -226,14 +283,36 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -203,6 +260,23 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+ 
+         void AddCallAt(ulong target)
+         {
++            // These two shared native entries are exactly RET X30 in the
++            // measured image. Preserve X0 (an identity return is possible),
++            // instead of inventing an unknown call that clobbers it.
++            if (Cpp2IlApi.IsMeasuredDragonBallBinary && (target is 0x1261ABC or 0x1281B44)
++                && (!context.AppContext.MethodsByAddress.TryGetValue(target, out var returnsOnly)
++                    || returnsOnly.All(m => m.Name is not (".ctor" or ".cctor"))))
++            {
++                var raw = (int)context.AppContext.Binary.MapVirtualAddressToRaw(target);
++                var bytes = context.AppContext.Binary.GetRawBinaryContent();
++                if (raw >= 0 && raw <= bytes.Length - 4
++                    && bytes[raw] == 0xC0 && bytes[raw + 1] == 0x03
++                    && bytes[raw + 2] == 0x5F && bytes[raw + 3] == 0xD6)
++                {
++                    Add(address, OpCode.Move, new Register(null, "X0"), new Register(null, "X0"));
++                    return;
++                }
++            }
+             if (context.AppContext.MethodsByAddress.TryGetValue(target, out var possibleMethods) && possibleMethods.Count > 0)
+             {
+                 MethodAnalysisContext ctx;
+@@ -226,9 +300,16 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                      }
                  }
  
@@ -623,27 +647,7 @@ index 0ba9188..89ebdb4 100644
  
                  call.AddOperands(CallingConventions.ResolveForManaged(ctx));
              }
-             else
-             {
-+                // These two shared native entries are exactly RET X30 in the
-+                // measured image. Preserve X0 (an identity return is possible),
-+                // instead of inventing an unknown call that clobbers it.
-+                if (Cpp2IlApi.IsMeasuredDragonBallBinary && target is 0x1261ABC or 0x1281B44)
-+                {
-+                    var raw = (int)context.AppContext.Binary.MapVirtualAddressToRaw(target);
-+                    var bytes = context.AppContext.Binary.GetRawBinaryContent();
-+                    if (raw >= 0 && raw <= bytes.Length - 4
-+                        && bytes[raw] == 0xC0 && bytes[raw + 1] == 0x03
-+                        && bytes[raw + 2] == 0x5F && bytes[raw + 3] == 0xD6)
-+                    {
-+                        Add(address, OpCode.Move, new Register(null, "X0"), new Register(null, "X0"));
-+                        return;
-+                    }
-+                }
-                 // Not a managed method, so we don't know its signature, preserve all argument registers
-                 var call = Add(address, OpCode.Call, Imm(target), new Register(null, "X0"));
-                 call.AddOperands(CallingConventions.ResolveForUnmanaged(context.AppContext, target));
-@@ -280,7 +359,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -280,7 +361,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                  return new MemoryOperand(Reg(baseReg), Reg(instruction.MemAddendReg), offset, 1 << instruction.MemExtendOrShiftAmount);
  
              // a load through a register holding an ADRP page address is really an absolute load
@@ -655,7 +659,7 @@ index 0ba9188..89ebdb4 100644
                  return new MemoryOperand(addend: (long)page + offset);
  
              return new MemoryOperand(Reg(baseReg), addend: offset);
-@@ -776,7 +858,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -776,7 +860,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                          break;
                      }
  

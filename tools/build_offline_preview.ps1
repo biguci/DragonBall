@@ -15,7 +15,7 @@ foreach($folder in @('Assets','Packages','ProjectSettings')) {
     New-Item -ItemType Directory -Path $targetFolder -Force | Out-Null
     Copy-Item -Path (Join-Path $sourceProject "$folder/*") -Destination $targetFolder -Recurse -Force
 }
-$editorFolder=Join-Path $buildRoot 'Assets/Editor/PreviewVerification'
+$editorFolder=Join-Path $buildRoot 'Assets/Editor'
 New-Item -ItemType Directory -Path $editorFolder -Force | Out-Null
 foreach($name in @('LimitedPartnerChecks.cs','OfflineStateIntegrationAudit.cs','OfflinePreviewBuild.cs')) {
     Copy-Item -LiteralPath (Join-Path $repoRoot "Verification/$name") -Destination $editorFolder -Force

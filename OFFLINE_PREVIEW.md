@@ -1,6 +1,7 @@
 # Offline Preview 0.1
 
-Bản thử độc lập để kiểm tra State, dữ liệu và giao diện cảm ứng khi Battle còn đang phục hồi.
+Bản thử độc lập để kiểm tra State, dữ liệu và giao diện cảm ứng ngang khi Battle còn đang phục hồi.
+Hỗ trợ hai chiều màn hình ngang; tự chia cột theo vùng an toàn của màn hình.
 Scene: `RecoveredUnity/Assets/Scenes/OfflinePreview.unity`. Không thay scene gốc hay bỏ cổng kiểm tra full game.
 
 Có: 86 nhân vật với thẻ ảnh gốc, xem kho, xếp đội hình gồm nhân vật đã sở hữu,

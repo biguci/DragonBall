@@ -3,6 +3,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import plistlib
 from pathlib import Path
 import subprocess
 import urllib.parse
@@ -31,12 +32,20 @@ def main():
     if args.preview_report:
         preview = json.loads(args.preview_report.read_text(encoding='utf-8'))
         if (preview.get('kind') != 'offline-preview' or preview.get('buildResult') != 'Succeeded'
+                or preview.get('unity_version') != '6000.6.7f1' or preview.get('orientation') != 'landscape-left-and-right'
                 or preview.get('error') or preview.get('errors') != 0 or preview.get('target') != 'iOS'
-                or preview.get('integrationChecks', 0) < 137 or preview.get('playModeChecks', 0) < 9
+                or preview.get('integrationChecks', 0) < 137 or preview.get('playModeChecks', 0) < 10
                 or preview.get('heroes') != 86 or preview.get('stages') != 4069
                 or preview.get('all_gameplay_bodies_reviewed') is not False
                 or xcode != args.preview_report.resolve().parent / 'OfflinePreviewXcode'):
             parser.error('Preview must match the real successful export and actual State/Play Mode checks')
+        info = plistlib.loads((xcode / 'Info.plist').read_bytes())
+        wanted = {'UIInterfaceOrientationLandscapeLeft', 'UIInterfaceOrientationLandscapeRight'}
+        for key in ('UISupportedInterfaceOrientations', 'UISupportedInterfaceOrientations~ipad'):
+            if key in info and set(info[key]) != wanted:
+                parser.error('Preview must declare both landscape orientations only')
+        if not info.get('UISupportedInterfaceOrientations'):
+            parser.error('Preview has no device orientation declaration')
         kind = 'offline-preview'
         ready = True
     elif args.capability_report:

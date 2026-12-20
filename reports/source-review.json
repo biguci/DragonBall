@@ -79,9 +79,11 @@
     "document": "OFFLINE_PREVIEW.md",
     "kind": "offline-preview",
     "all_gameplay_bodies_reviewed": false,
-    "actual_play_mode_checks": 9,
+    "actual_play_mode_checks": 10,
     "windows_ios_export": "Succeeded",
     "export_report": "reports/unity-offline-preview-export.json",
-    "ipa_status": "awaiting Xcode Actions compilation"
+    "ipa_status": "awaiting Xcode Actions compilation",
+    "orientation": "landscape-left-and-right",
+    "render": "reports/offline-preview-landscape.png"
   }
 }

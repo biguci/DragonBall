@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "classes_and_nested_schemas": 46,
+  "fields": 250,
+  "names_types_public_static_readonly_matched": true,
+  "families": [
+    "OriginalCustom92",
+    "OriginalGameData",
+    "OriginalLimitedPartner15",
+    "OriginalLimitedPartnerConfig15"
+  ],
+  "comparison": "original metadata DLL versus actual Unity-compiled runtime assembly; no dependency metadata DLL included in runtime",
+  "does_not_prove": "complete native behavioral equivalence"
+}

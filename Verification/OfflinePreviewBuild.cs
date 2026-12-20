@@ -24,6 +24,7 @@ public static class OfflinePreviewBuild
         public string buildResult;
         public string error;
         public string target="iOS";
+        public string orientation="landscape-left-and-right";
         public string scene=ScenePath;
         public bool all_gameplay_bodies_reviewed=false;
         public int integrationChecks;
@@ -89,6 +90,8 @@ public static class OfflinePreviewBuild
             if(++frames<45) return;
             Require(preview.HeroCount==86 && preview.StageCount==4069,"actual catalogs in runtime preview");result.checks++;
             Canvas.ForceUpdateCanvases();
+            float tabHeight=((RectTransform)FindButton("Đội hình").transform.parent).rect.height;
+            Require(tabHeight>=48 && tabHeight<=56,"tab rows retain their intended height");result.checks++;
             Require(UnityEngine.Object.FindObjectsByType<Button>(FindObjectsSortMode.None).Length>=30,"hero grid buttons created");result.checks++;
             Require(UnityEngine.Object.FindObjectsByType<RawImage>(FindObjectsSortMode.None).Length>10,"original cards loaded into grid");result.checks++;
             FindButton("Kho").onClick.Invoke();Canvas.ForceUpdateCanvases();result.checks++;
@@ -125,9 +128,9 @@ public static class OfflinePreviewBuild
             PlayerSettings.SetManagedStrippingLevel(NamedBuildTarget.iOS,ManagedStrippingLevel.Low);
             PlayerSettings.iOS.sdkVersion=iOSSdkVersion.DeviceSDK;PlayerSettings.iOS.targetOSVersionString="15.0";
             PlayerSettings.iOS.appleEnableAutomaticSigning=false;
-            PlayerSettings.defaultInterfaceOrientation=UIOrientation.Portrait;
-            PlayerSettings.allowedAutorotateToLandscapeLeft=false;PlayerSettings.allowedAutorotateToLandscapeRight=false;
-            PlayerSettings.allowedAutorotateToPortraitUpsideDown=false;PlayerSettings.allowedAutorotateToPortrait=true;
+            PlayerSettings.defaultInterfaceOrientation=UIOrientation.AutoRotation;
+            PlayerSettings.allowedAutorotateToLandscapeLeft=true;PlayerSettings.allowedAutorotateToLandscapeRight=true;
+            PlayerSettings.allowedAutorotateToPortraitUpsideDown=false;PlayerSettings.allowedAutorotateToPortrait=false;
             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions {scenes=new[]{ScenePath},locationPathName=Path.Combine(Root,"OfflinePreviewXcode"),target=BuildTarget.iOS,options=BuildOptions.CompressWithLz4HC});
             r.buildResult=report.summary.result.ToString();r.errors=(int)report.summary.totalErrors;r.seconds=report.summary.totalTime.TotalSeconds;
         }

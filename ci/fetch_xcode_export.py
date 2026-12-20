@@ -82,6 +82,12 @@ def main():
                     or preview.get('effectKinds') != 6 or preview.get('playModeChecks', 0) < 16
                     or info.get('CFBundleShortVersionString') != '0.2'):
                 raise ValueError('Battle preview lacks real combat/content/Play Mode verification')
+        if preview.get('version') == '0.3-buffs-items-preview':
+            if (preview.get('advancedBattleChecks', 0) < 31 or preview.get('inventoryChecks', 0) < 16
+                    or preview.get('items') != 889 or preview.get('contentChecks', 0) < 198
+                    or preview.get('heroBattleFixtures') != 86 or preview.get('effectKinds') != 6
+                    or preview.get('playModeChecks', 0) < 16 or info.get('CFBundleShortVersionString') != '0.3'):
+                raise ValueError('0.3 preview lacks validated buff, clone, ultimate, inventory and Play Mode checks')
     prefix = {'restored-game': 'DragonBall-offline', 'offline-preview': 'DragonBall-Offline-Preview', 'capability-only': 'CapabilityOnly-NOT-DragonBall'}[kind]
     if kind == 'offline-preview':
         version = info.get('CFBundleShortVersionString', '')

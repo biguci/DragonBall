@@ -46,7 +46,7 @@ public sealed partial class OriginalBattle
     private void ResizeArena()
     {
         if(!arena || !hud)return;
-        float scale=Mathf.Min(hud.rect.width/WorldWidth,Mathf.Max(1,hud.rect.height-155)/WorldHeight);arena.localScale=Vector3.one*scale;
+        float scale=Mathf.Min(hud.rect.width/WorldWidth,Mathf.Max(1,hud.rect.height-155)/WorldHeight);arena.localScale=Vector3.one*(scale*spotZoom);
     }
     private void CreateHeadButton(Unit unit,int index)
     {
@@ -78,6 +78,7 @@ public sealed partial class OriginalBattle
         foreach(var u in units){PlaceOffline(u);UpdateBars(u);}
         // Higher ground-plane Y is behind lower Y; all health bars remain above actor meshes.
         var sorted=new List<Unit>(units);sorted.Sort((a,b)=>b.pos.y.CompareTo(a.pos.y));foreach(var u in sorted)if(u.r)u.r.SetAsLastSibling();foreach(var u in sorted)if(u.bar)u.bar.SetAsLastSibling();
+        if(spot!=null && spot.r)spot.r.SetAsLastSibling();
     }
     private void Floating(Unit u,string value,Color color)
     {
@@ -103,6 +104,8 @@ public sealed partial class OriginalBattle
     }
     private void AdvanceEffects(float dt)
     {
+        AdvanceUltimateSounds(dt);
+        AdvanceProjectiles(dt);
         for(int i=pendingFx.Count-1;i>=0;i--)
         {
             var item=pendingFx[i];item.remaining-=dt;if(item.remaining>0)continue;pendingFx.RemoveAt(i);

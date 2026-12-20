@@ -17,11 +17,11 @@ foreach($folder in @('Assets','Packages','ProjectSettings')) {
 }
 $editorFolder=Join-Path $buildRoot 'Assets/Editor'
 New-Item -ItemType Directory -Path $editorFolder -Force | Out-Null
-foreach($name in @('LimitedPartnerChecks.cs','OfflineStateIntegrationAudit.cs','OfflinePreviewBuild.cs','OfflineContentAudit.cs')) {
+foreach($name in @('LimitedPartnerChecks.cs','OfflineStateIntegrationAudit.cs','OfflinePreviewBuild.cs','OfflineContentAudit.cs','AdvancedBattleAudit.cs','InventoryRulesAudit.cs')) {
     Copy-Item -LiteralPath (Join-Path $repoRoot "Verification/$name") -Destination $editorFolder -Force
 }
-foreach($step in @('Content','Smoke','Export')) {
-    $method=if($step -eq 'Content'){'OfflineContentAudit.Run'}else{"OfflinePreviewBuild.$step"}
+foreach($step in @('Advanced','Inventory','Content','Smoke','Export')) {
+    $method=if($step -eq 'Content'){'OfflineContentAudit.Run'}elseif($step -eq 'Advanced'){'AdvancedBattleAudit.Run'}elseif($step -eq 'Inventory'){'InventoryRulesAudit.Run'}else{"OfflinePreviewBuild.$step"}
     $arguments=@('-batchmode','-projectPath',('"'+$buildRoot+'"'),'-executeMethod',$method,'-logFile',('"'+(Join-Path $buildRoot "preview-$step.log")+'"'))
     if($step -ne 'Smoke') { $arguments += '-nographics' }
     $process=Start-Process -FilePath $UnityEditor -ArgumentList $arguments -WindowStyle Hidden -PassThru

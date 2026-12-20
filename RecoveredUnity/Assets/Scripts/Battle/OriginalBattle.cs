@@ -11,12 +11,12 @@ public sealed partial class OriginalBattle
     [Serializable] private sealed class HeroStatsTable {public HeroStatsRow[] heroStats;}
     [Serializable] private sealed class HeroStatsRow {public int id;public int[] v;}
     [Serializable] private sealed class CustomFx {public OriginalFxLib.Skill[] fxSkills;}
-    private sealed class BuffState {public OriginalCombatData.Buff definition;public Unit caster;public float remaining,nextTick;}
+    private sealed class BuffState {public OriginalCombatData.Buff definition;public Unit caster;public float remaining,nextTick,shield=float.NaN;public int attacks,damage,hits,rebirths;public bool fired;}
     private sealed class Actor
     {
-        public Unit unit;public int level;public float baseHp,baseAtk,baseDef,baseMove,baseAspd;public readonly float[] cooldowns=new float[7];
+        public Unit unit;public int level;public string skeleton;public Vector3 scale;public float baseHp,baseAtk,baseDef,baseMove,baseAspd;public readonly float[] cooldowns=new float[7];
         public readonly List<BuffState> buffs=new List<BuffState>();public readonly List<float> hits=new List<float>();public int nextHit;
-        public OriginalBattleLua15.Flags flags;public int system;public bool revived;public float[] baseExtras;
+        public OriginalBattleLua15.Flags flags;public int system;public bool revived;public float[] baseExtras;public float expiresAt=float.PositiveInfinity;public OriginalCustom92.Ult customUltimate;public OriginalCombatData.Skill[] cloneSkills;
     }
     private sealed class TimedFx {public float remaining;public OriginalFxLib.Ref data;public Unit owner;public bool screen;public bool flip;}
     private sealed class LiveFx {public OfflineEffectPlayer effect;public Unit owner;public string bone;public Vector2 offset;public bool follow;}
@@ -87,7 +87,7 @@ public sealed partial class OriginalBattle
             SpawnWaveOffline();int players=AliveCount(0),enemies=AliveCount(1);
             if(!settlement.Arm(players,enemies)) throw new InvalidOperationException("Battle requires live players and actual enemies");
             phase=Phase.Fighting;
-            foreach(var unit in units) if(unit.hero!=null) for(int system=1;system<=7;system++) {var skill=SkillOffline(unit,system);if(skill!=null && skill.passive) ExecuteCommands(unit,unit,skill.passiveBuffs);}
+            foreach(var unit in units.ToArray()) if(unit.hero!=null) for(int system=1;system<=7;system++) {var skill=SkillOffline(unit,system);if(skill!=null && skill.passive && skill.learn<=actors[unit].level) ExecuteCommands(unit,unit,skill.passiveBuffs);}
             UpdateHud();
         }
         catch(Exception e) {InvalidOffline(e.Message);Debug.LogException(e);}
@@ -98,7 +98,7 @@ public sealed partial class OriginalBattle
         u.g=OriginalSpineGraphic.Create(actorLayer,skeletonId,"stand",u.hero!=null && u.hero.sps>0?u.hero.sps/100f:1);
         u.g.simulationDriven=true;u.r=u.g.rectTransform;u.r.localScale=new Vector3(u.side==0?Mathf.Abs(u.r.localScale.x):-Mathf.Abs(u.r.localScale.x),u.r.localScale.y,u.r.localScale.z);
         u.top=u.g.Top()*Mathf.Abs(u.r.localScale.y);u.halfW=Mathf.Clamp(u.g.Bounds().width*Mathf.Abs(u.r.localScale.x)*.25f,20,65);
-        units.Add(u);actors.Add(u,new Actor {unit=u,level=level,baseHp=u.maxHp,baseAtk=u.atk,baseDef=u.def,baseMove=u.move,baseAspd=u.aspd});
+        units.Add(u);actors.Add(u,new Actor {unit=u,level=level,skeleton=skeletonId,scale=u.r.localScale,baseHp=u.maxHp,baseAtk=u.atk,baseDef=u.def,baseMove=u.move,baseAspd=u.aspd});
         CaptureStats(actors[u]);CreateBars(u);PlaceOffline(u);
     }
     private static bool IsFinite(float value) {return !float.IsNaN(value) && !float.IsInfinity(value);}
@@ -106,12 +106,20 @@ public sealed partial class OriginalBattle
     {if(v==null || v.Length<9)return;u.ign=v[0];u.mign=v[1];u.mdef=v[2];u.crit=v[3];u.dodge=v[4];u.ten=v[5];u.hit=v[6];u.suck=v[7];u.rebound=v[8];}
     private void ApplyEquipment(Unit u,OriginalState.HeroState saved)
     {
+        int category=0;
         foreach(int[] slots in new[]{saved.equips,saved.runes,saved.crystals})
-            if(slots!=null) foreach(int id in slots)
+        {
+            if(slots!=null)for(int index=0;index<slots.Length;index++)
             {
+                int id=slots[index];
                 if(id==0)continue;var item=data.AnyItemById(id);if(item==null)continue;
-                foreach(var command in OriginalNativeCommands141.Read(item.attrs)) if(command.Length>=2) ApplyAttribute(u,command[0],command[1],false);
+                string attributes=item.attrs;float multiplier=category==1?OfflineInventory.RuneMultiplier(OriginalState.Current,saved.id,index):1;
+                if(category==2){int level=Math.Max(1,OriginalState.Current.ItemLv(id));var crystal=Array.Find(data.crystalLevels,c=>c.id==id && c.lv==level);attributes=crystal==null?"":crystal.attrs;}
+                foreach(var command in OriginalNativeCommands141.Read(attributes))if(command.Length>=2)
+                {string value=command[1];if(multiplier!=1 && !value.EndsWith("%",StringComparison.Ordinal))value=(OriginalNativeCommands141.Number(value)*multiplier).ToString(CultureInfo.InvariantCulture);ApplyAttribute(u,command[0],value,false);}
             }
+            category++;
+        }
         CaptureStats(actors[u]);u.hp=u.maxHp;
     }
     private void SpawnWaveOffline()
@@ -142,7 +150,7 @@ public sealed partial class OriginalBattle
     {
         foreach(var u in units)
         {
-            if(u.g) u.g.Advance(dt);
+            if(u.g && (spot==null || ReferenceEquals(u,spot) || phase!=Phase.Fighting)) u.g.Advance(dt);
             if(u.dead){u.deadT+=dt;if(u.deadT>u.g.Duration(u.act)+.5f)u.r.gameObject.SetActive(false);}
         }
         AdvanceEffects(dt);
@@ -151,15 +159,18 @@ public sealed partial class OriginalBattle
             if(settlement.Advance(dt)) CompleteOffline();UpdateHud();return;
         }
         if(phase!=Phase.Fighting) return;
-        elapsed+=dt;timeLeft=Mathf.Max(0,timeLeft-dt);
+        elapsed+=dt;if(spot==null)timeLeft=Mathf.Max(0,timeLeft-dt);else spotRemaining-=dt;
+        foreach(var actor in new List<Actor>(actors.Values))if(!actor.unit.dead && elapsed>=actor.expiresAt)KillOffline(actor.unit,null,false);
         for(int i=0;i<units.Count;i++)
         {
             var u=units[i];if(u.dead || u.reserve)continue;
+            if(spot!=null && !ReferenceEquals(u,spot))continue;
             var actor=actors[u];TickBuffs(actor,dt);
             for(int s=0;s<actor.cooldowns.Length;s++) actor.cooldowns[s]=Mathf.Max(0,actor.cooldowns[s]-dt);
             if(u.acting)
             {
                 u.actT+=dt;
+                if(actor.customUltimate!=null && u.actT>=actor.customUltimate.charge)u.charging=false;
                 while(actor.nextHit<actor.hits.Count && u.actT>=actor.hits[actor.nextHit]) {actor.nextHit++;HitOffline(u,actor.hits.Count);}
                 if(u.actT>=u.actDur) EndCast(actor);
             }
@@ -167,9 +178,10 @@ public sealed partial class OriginalBattle
             PlaceOffline(u);UpdateBars(u);
         }
         SeparateOffline();
+        if(spot!=null && (spotRemaining<=0 || spot.dead || !spot.acting))EndSpotOffline();
         int players=AliveCount(0),enemies=AliveCount(1);
         if(players==0 || timeLeft<=0) FinishOffline(false);
-        else if(enemies==0) {if(wave<waves.Count)SpawnWaveOffline();else FinishOffline(true);}
+        else if(enemies==0 && spot==null) {if(wave<waves.Count)SpawnWaveOffline();else FinishOffline(true);}
         UpdateHud();
     }
     private Unit NearestOffline(Unit source,bool ally=false)
@@ -184,7 +196,7 @@ public sealed partial class OriginalBattle
     }
     private void StepOffline(Actor actor,float dt)
     {
-        var u=actor.unit;u.target=NearestOffline(u);if(u.target==null)return;
+        var u=actor.unit;u.target=TauntTargetOffline(actor)??NearestOffline(u);if(u.target==null)return;
         if(IsBlocked(actor,"stop") || IsBlocked(actor,"dizzy") || IsBlocked(actor,"freeze")) {u.g.Loop("stand");return;}
         if(InRange113(u,u.target))
         {
@@ -193,6 +205,7 @@ public sealed partial class OriginalBattle
             if((u.wantUlt || autoUltimate) && u.mp>=u.maxMp && SkillAvailableOffline(actor,2))system=2;
             else if(u.seq!=null && u.seq.Length>0)
             {int next=u.seq[u.seqI++%u.seq.Length]+1;if(next>=1 && next<=6 && SkillAvailableOffline(actor,next))system=next;}
+            if(IsBlocked(actor,"nextSkillNormal"))system=1;
             CastOffline(actor,system);
         }
         else
@@ -207,11 +220,12 @@ public sealed partial class OriginalBattle
     private bool SkillAvailableOffline(Actor a,int system)
     {
         if(a.cooldowns[system]>0) return false;
-        var d=SkillOffline(a.unit,system);if(d==null || !Castable19(d) || d.learn>a.level) return false;
+        var d=SkillOffline(a.unit,system);if(d==null || !Castable19(d) || (a.unit.hero!=null && d.learn>a.level) || (system!=1 && IsBlocked(a,"noSkill"))) return false;
         return system!=2 || a.unit.mp>=a.unit.maxMp;
     }
     private OriginalCombatData.Skill SkillOffline(Unit u,int system)
     {
+        var overrides=actors[u].cloneSkills;if(overrides!=null && overrides.Length>0)return overrides[Mathf.Clamp(system-1,0,overrides.Length-1)];
         if(u.mon!=null) return OriginalCombatData.MonsterSkill(u.mon.id,Mathf.Max(0,system-1));
         var skill=OriginalCombatData.SkillOf(u.hero.srcHero>0?u.hero.srcHero:u.hero.id,system);if(skill!=null)return skill;
         var info=data.SkillOf(u.hero,system);if(info==null)return null;
@@ -223,9 +237,10 @@ public sealed partial class OriginalBattle
         var u=actor.unit;var skill=SkillOffline(u,system);if(skill==null)return;
         var map=u.hero!=null?OriginalFxLib.HeroSkill(u.hero.id,system):null;
         var ski=map!=null?OriginalFxLib.SkiById(map.ski):(u.mon!=null?OriginalFxLib.MonsterSki(u.mon.id,system-1):OriginalFxLib.SkiById(skill.ski));
+        if(ski==null)ski=OriginalFxLib.SkiById(skill.ski);
         string animation=ski!=null?ski.anim:"skill"+Mathf.Max(0,system-1);
         if(!u.g.Has(animation)) animation=u.g.Has("skill0")?"skill0":u.g.Animation;
-        u.acting=true;u.actT=0;u.castId++;u.combatSkill=skill;u.ski=ski;u.act=animation;u.mult=Mathf.Max(0,skill.mult);actor.system=system;
+        u.acting=true;u.ultimate=system==2;u.actT=0;u.castId++;u.combatSkill=skill;u.ski=ski;u.act=animation;u.mult=Mathf.Max(0,skill.mult);actor.system=system;
         u.g.Loop(u.g.Has("stand")?"stand":"idle");u.g.speed=Mathf.Max(.01f,u.aspd/100f);u.g.PlayOnce(animation);
         u.actDur=Mathf.Max(.05f,u.g.Duration(animation)/u.g.speed);
         actor.hits.Clear();foreach(float t in u.g.Events(animation)) actor.hits.Add(t/u.g.speed);
@@ -233,20 +248,23 @@ public sealed partial class OriginalBattle
         if(actor.hits.Count==0) actor.hits.Add(u.actDur*.5f);actor.hits.Sort();actor.nextHit=0;
         actor.flags=lua.Begin(skill.id,system,skill.isStop,skill.isHideEffect,skill.isAim,ReferenceEquals(u,u.target));
         if(actor.flags.spend) u.mp=Mathf.Max(0,u.mp-u.maxMp);u.wantUlt=false;
-        ScheduleFx(ski==null?null:ski.cast,u,false);ScheduleFx(ski==null?null:ski.hit,u.target,false,u.side!=0);ScheduleFx(ski==null?null:ski.screen,u,true);
+        if(!PrepareCustomUltimateOffline(actor))
+        {ScheduleProjectiles(actor,ski);ScheduleFx(ski==null?null:ski.cast,u,false);ScheduleFx(ski==null?null:ski.hit,u.target,false,u.side!=0);ScheduleFx(ski==null?null:ski.screen,u,true);}
         PlaySound(!string.IsNullOrEmpty(skill.sound)?skill.sound:map==null?null:map.snd);
         ExecuteCommands(u,u.target,skill.before);ExecuteCommands(u,u.target,skill.casting);
+        OnAttackOffline(u,system);
     }
     private void EndCast(Actor a)
     {
-        var u=a.unit;lua.End(a.flags,false);a.flags=null;u.acting=false;u.g.speed=1;
+        var u=a.unit;lua.End(a.flags,false);a.flags=null;u.acting=false;u.g.speed=1;u.charging=false;if(ReferenceEquals(spot,u))EndSpotOffline();
         ExecuteCommands(u,u.target,u.combatSkill==null?null:u.combatSkill.after);
         // Non-ultimate skill readiness follows its original animation cycle in this offline port.
-        a.cooldowns[a.system]=u.actDur;u.g.Loop(u.g.Has("stand")?"stand":"idle");
+        a.cooldowns[a.system]=u.actDur;a.customUltimate=null;u.g.Loop(u.g.Has("stand")?"stand":"idle");
     }
     private void HitOffline(Unit a,int hits)
     {
         if(a.dead || a.target==null)return;
+        if(actors[a].customUltimate!=null){CustomUltimateHitOffline(actors[a]);return;}
         var definition=a.combatSkill;bool area=definition!=null && !string.IsNullOrEmpty(definition.geometry) && definition.geometry!="lock";
         var targets=new List<Unit>();
         foreach(var b in units)
@@ -260,39 +278,46 @@ public sealed partial class OriginalBattle
     private void StrikeOffline(Unit a,Unit b,float mult)
     {
         var defender=actors[b];if(IsBlocked(defender,"immune") || (defender.flags!=null && defender.flags.immune)) return;
+        if(IsBlocked(defender,a.magic?"magdmgimmunity":"phydmgimmunity"))return;
         float chance=lua.Formula(1,a.atk,b.def,a.ign,a.hit,b.dodge,a.crit,b.ten);
-        if(UnityEngine.Random.value*100>=chance) {Floating(b,"NÉ",Color.white);return;}
+        if(!IsBlocked(actors[a],"percentilehit") && UnityEngine.Random.value*100>=chance) {Floating(b,"NÉ",Color.white);return;}
         float flat=a.combatSkill==null?0:a.combatSkill.flatAttack;
         float amount=lua.Formula(3,a.atk+flat,a.magic?b.mdef:b.def,a.magic?a.mign:a.ign,a.hit,b.dodge,a.crit,b.ten)*mult;
         bool crit=UnityEngine.Random.value<lua.Formula(2,a.atk,b.def,a.ign,a.hit,b.dodge,a.crit,b.ten)*.01f;if(crit)amount*=lua.CritMultiplier;
-        DamageOffline(a,b,Mathf.Max(1,amount),crit);
+        amount=DamageOffline(a,b,Mathf.Max(1,amount)*DamageMultiplierOffline(a,b),crit);
+        if(amount<=0)return;
+        AfterHitOffline(a,b,amount);
         a.mp=Mathf.Min(a.maxMp,a.mp+lua.AttackMp);if(a.suck>0) HealOffline(a,amount*a.suck*.01f);
-        if(b.rebound>0 && !a.dead) DamageOffline(b,a,amount*b.rebound*.01f,false,false);
+        if(b.rebound>0 && !a.dead) DamageOffline(null,a,amount*b.rebound*.01f,false,false);
     }
-    public void DamageOffline(Unit attacker,Unit target,float amount,bool critical=false,bool reflected=true)
+    public float DamageOffline(Unit attacker,Unit target,float amount,bool critical=false,bool reflected=true)
     {
-        if(target==null || target.dead || amount<=0 || !IsFinite(amount))return;
+        if(target==null || target.dead || amount<=0 || !IsFinite(amount) || IsBlocked(actors[target],"noDamage"))return 0;
+        if(target.charging)amount*=target.chargeMul;amount=ShieldOffline(target,amount);if(amount<=0)return 0;OnDamageCountOffline(target);
         target.hp=Mathf.Max(0,target.hp-amount);if(attacker!=null)attacker.dealt+=amount;settlement.RegisterDamage();Floating(target,"-"+Mathf.CeilToInt(amount),critical?new Color(1,.75f,.1f):Color.white);
         var passive=target.hero==null?null:OriginalCustom92.PassiveOf(target.hero.id);
         if(passive!=null && !target.furyUsed && target.hp>0 && target.hp/target.maxHp<=passive.hpBelow)
         {target.furyUsed=true;target.furyT=passive.time;target.furyMul=passive.atkMul;HealOffline(target,target.maxHp*passive.heal);}
-        if(target.hp<=0)
-        {
-            target.dead=true;target.acting=false;target.deadT=0;var state=actors[target];if(state.flags!=null)lua.End(state.flags,true);
-            target.act=target.g.Has("die")?"die":target.g.Has("dead")?"dead":null;
-            if(target.act!=null){target.g.StopLoop();target.g.PlayOnce(target.act);}else target.r.gameObject.SetActive(false);
-            if(attacker!=null)attacker.mp=Mathf.Min(attacker.maxMp,attacker.mp+lua.KillMp);
-        }
-        UpdateBars(target);
+        if(target.hp<=0)KillOffline(target,attacker);
+        UpdateBars(target);return amount;
     }
     private void HealOffline(Unit unit,float value)
     {if(unit.dead || value<=0 || !IsFinite(value))return;unit.hp=Mathf.Min(unit.maxHp,unit.hp+value);Floating(unit,"+"+Mathf.CeilToInt(value),Color.green);}
+    private void KillOffline(Unit target,Unit attacker,bool allowRebirth=true)
+    {
+        if(target.dead)return;if(allowRebirth && RebornOffline(target))return;target.hp=0;target.dead=true;target.acting=false;target.deadT=0;var state=actors[target];if(state.flags!=null)lua.End(state.flags,true);
+        target.act=target.g.Has("die")?"die":target.g.Has("dead")?"dead":null;
+        if(target.act!=null){target.g.StopLoop();target.g.PlayOnce(target.act);}else target.r.gameObject.SetActive(false);
+        if(attacker!=null)attacker.mp=Mathf.Min(attacker.maxMp,attacker.mp+lua.KillMp);UpdateBars(target);
+        DeathSkillsOffline(target);
+    }
     private int AliveCount(int side) {int n=0;foreach(var u in units)if(u.side==side && !u.dead && !u.reserve)n++;return n;}
     private void FinishOffline(bool win)
     {
         if(phase!=Phase.Fighting || over)return;
         if(!settlement.TryResolve(win)){InvalidOffline("Không có giao chiến hợp lệ để tính kết quả.");return;}
         over=true;phase=Phase.Resolving;resultStars=win?1:0;
+        EndSpotOffline();foreach(var unit in units)if(!unit.dead){unit.acting=false;unit.g.speed=1;unit.g.Loop(win && unit.side==0 && unit.g.Has("victory")?"victory":"idle");}
         // A clear earns its guaranteed completion star; additional native grading is kept separate from combat validity.
         if(message)message.text=win?"Chiến thắng — đang xác nhận kết quả":"Thất bại";
     }

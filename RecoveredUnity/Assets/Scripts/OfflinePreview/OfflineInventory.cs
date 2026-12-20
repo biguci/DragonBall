@@ -3,10 +3,10 @@ using System;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using UnityEngine;
-public sealed class OfflineInventory
+public sealed partial class OfflineInventory
 {
     [Serializable] private sealed class Levels {public Level[] levels;}
-    [Serializable] private sealed class Level {public int lv,exp;}
+    [Serializable] private sealed class Level {public int lv,exp,teamExp;}
     private readonly OriginalGameData data;
     private readonly OriginalState state;
     private readonly Level[] levels;
@@ -15,6 +15,8 @@ public sealed class OfflineInventory
     {
         this.data=data;this.state=state;var ids=new HashSet<int>();
         foreach(var list in new[]{data.bagItems,data.equips,data.runes,data.crystals})foreach(var item in list)if(ids.Add(item.id))Items.Add(item);
+        foreach(var item in JsonUtility.FromJson<OriginalGameData.IndexList>(Resources.Load<TextAsset>("originaldata/item_index").text).items)
+            if(ids.Add(item.id))Items.Add(new OriginalGameData.Item{id=item.id,photo=item.photo,star=item.star,name=item.name,remark="Bản ghi chỉ mục gốc; APK không có định nghĩa công dụng trong bốn bảng vật phẩm."});
         levels=JsonUtility.FromJson<Levels>(Resources.Load<TextAsset>("originaldata/v13").text).levels;
     }
     private static int First(string text){var m=Regex.Match(text??"","\\d+");int n;return m.Success && int.TryParse(m.Value,out n)?n:0;}
@@ -33,6 +35,9 @@ public sealed class OfflineInventory
     {
         message=null;var item=data.AnyItemById(id);
         if(item==null || state.Free(id)<1){message="Không còn vật phẩm có thể dùng.";return false;}
+        bool used;int consumed;
+        if(TryExpandedUse(item,heroId,out used,out consumed,out message))
+        {if(used){if(!state.Take(id,consumed))throw new InvalidOperationException("Inventory changed during item transaction");state.Save();}return used;}
         int amount=Math.Max(1,First(item.remark));
         if(item.cat2==103)
         {

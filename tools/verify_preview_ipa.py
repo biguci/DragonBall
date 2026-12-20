@@ -46,6 +46,8 @@ def main():
             raise ValueError('Wrong application bundle ID')
         if preview.get('version') == '0.2-battle-preview' and info.get('CFBundleShortVersionString') != '0.2':
             raise ValueError('Battle preview is not the current 0.2 application')
+        if preview.get('version') == '0.3-buffs-items-preview' and (info.get('CFBundleShortVersionString') != '0.3' or info.get('CFBundleVersion') != '3'):
+            raise ValueError('Buff/item preview is not the current 0.3 build3 application')
         if 'iPhoneOS' not in info.get('CFBundleSupportedPlatforms', []):
             raise ValueError('This is not a physical iPhone build')
         expected = {'UIInterfaceOrientationLandscapeLeft', 'UIInterfaceOrientationLandscapeRight'}
@@ -73,7 +75,8 @@ def main():
                   'embedded_provisioning_profile': app + 'embedded.mobileprovision' in names,
                   'source_commit': manifest['source_commit'], 'input_asset_id': manifest['asset_id'],
                   'input_sha256': manifest['sha256'], 'integration_checks': preview['integrationChecks'],
-                  'play_mode_checks': preview['playModeChecks'], 'incomplete': preview['incomplete'],
+                  'play_mode_checks': preview['playModeChecks'], 'advanced_battle_checks': preview.get('advancedBattleChecks'),
+                  'inventory_checks': preview.get('inventoryChecks'), 'items': preview.get('items'), 'incomplete': preview['incomplete'],
                   'device_gameplay_observed': False, 'signing': 'unsigned; sign before installing on an iPhone'}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')

@@ -1,3 +1,15 @@
+# Tiếp tục buff/vật phẩm0.3 —2026-12-20
+
+Yêu cầu hiện tại: hoàn thiện buff, phân thân, hiệu ứng đặc biệt và công dụng vật phẩm, build IPA để test. Đã cho phép push source/public repo biguci/DragonBall, Actions và tải IPA về Downloads; không hỏi lại quyền.
+
+Source0.3 bổ sung counter tấn công/sát thương, lá chắn/damage multiplier, hồi sinh, actorclone70% chỉ số + skill/lifetime/cap40, temporary skeleton morph, spotlight/Custom92 ultimate3hits, bone projectiles. Inventory889 records gồm15 index-only thiếu full definition;80 candy mappings từ initializer gốc, mảnh→tướng, gradecardXP/gold, quà theo tên, EXP VIP, khảm rune/crystal và feed tinh hoa.
+
+Đã kiểm tra Unity thực31 advanced combat,16 inventory,198 content/87battles/86heroes/6effectkinds,16 actualPlayMode; exit0. Native C# checks21+15+54+24+27+25 exit0. `reports/preview-0.3-source-snapshot.json` xác nhận132 source/meta/resource mới khớp build copy. Không chạy iPhone. `all_gameplay_bodies_reviewed=false` vẫn giữ;25 lớp original scene và một số mechanics/material/progression/UI/particle cfg152 chưa đủ. Texture `a` thiếu trong87fixtures; không thay FX giả. APK nguồn C:/Users/AdminT/Downloads/DRAGONBALL.apk không còn tại đường dẫn này khi kiểm tra15:25; các source/evidence/.local đã trích và export vẫn còn.
+
+Bản copy Unity: E:/DragonBallBuildTools/RecoveredProjectAudit-20261220-0953. Pipeline cuối `delivery03-*` chạy AdvancedBattleAudit.Run,OfflineContentAudit.Run,OfflinePreviewBuild.Smoke,OfflinePreviewBuild.Export;3 bước đầu exit0; export đang chạy khi viết mục này. Cần đối chiếu report export advancedBattleChecks31 rồi commit/push, publish_xcode_export.py, đợi Actions macOS, verify_preview_ipa.py và tải IPA0.3 về Downloads. Không giao nhầm IPA0.2. Repo branch codex/ios-offline-recovery, push HEAD:main và HEAD:codex/ios-offline-recovery đã ủy quyền.
+
+Các lần kiểm tra trước bên dưới là lịch sử; mục này và báo cáo0.3 mới là trạng thái hiện tại.
+
 # DragonBall iOS offline — trạng thái 2026-12-20, 10:10 +07
 
 ## Yêu cầu và quyền đã có

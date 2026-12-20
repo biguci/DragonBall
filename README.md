@@ -1,6 +1,6 @@
 # DragonBall — port iOS offline
 
-Bản test 0.2 đã có Battle campaign, mô hình/animation Spine, hiệu ứng, shop vàng và kho 874 món. Đây là bản port thử còn thiếu cơ chế gốc; chưa phải game đã phục hồi hoàn chỉnh.
+Bản test0.3 bổ sung buff, lá chắn, hồi sinh, phân thân, biến hình Buu, chiêu cuối theo nhịp và đạn bay. Kho có889 bản ghi; đã thêm ghép mảnh, kẹo tướng, thẻ tiến giai, khảm và nâng tinh hoa. Đây là bản port thử còn thiếu cơ chế gốc; chưa phải game đã phục hồi hoàn chỉnh.
 
 Hướng dẫn thao tác, kiểm tra, phần còn thiếu và build: [OFFLINE_PREVIEW.md](OFFLINE_PREVIEW.md).
 
@@ -19,9 +19,9 @@ APK nguồn `DRAGONBALL.apk`: 492.466.263 byte, Unity `6000.6.7f1`, metadata `10
 - TTRTSession/Config/Res dùng save và Resources offline; không có luồng đăng nhập/mạng. Đủ 8.771 đường dẫn Resources đã xuất, 263 Lua gốc và MoonSharp thực.
 - Review đầy đủ tại `reports/source-review.json`; full-game preflight còn 25 lớp thiếu và luôn giữ `all_gameplay_bodies_reviewed=false`.
 
-## Xác minh 0.2
+## Xác minh
 
-Unity thật đạt 198 kiểm tra nội dung, 87 trận fixture/86 nhân vật, sáu loại effect; Play Mode16 đạt. Spine241 file/1.209 animation có hình học hữu hạn. Các kết quả này không thay cho test iPhone hoặc xác nhận tất cả cơ chế gốc.
+0.3 thêm31 kiểm tra chiến đấu chuyên biệt và16 kiểm tra vật phẩm. Unity thật đạt198 kiểm tra nội dung, 87 trận fixture/86 nhân vật, sáu loại effect; Play Mode16 đạt. Spine241 file/1.209 animation có hình học hữu hạn. Các kết quả này không thay cho test iPhone hoặc xác nhận tất cả cơ chế gốc.
 
 ```powershell
 ./Verification/run_checks.ps1

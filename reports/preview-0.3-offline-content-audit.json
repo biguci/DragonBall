@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "checks": 198,
+  "heroes": 86,
+  "battles": 87,
+  "effectKinds": 6,
+  "items": 889,
+  "missingTextures": [
+    "a"
+  ],
+  "unsupportedCommands": [],
+  "error": ""
+}

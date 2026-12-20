@@ -29,7 +29,7 @@
     "OriginalSkillMesh15",
     "OriginalProgression13"
   ],
-  "remaining": "OriginalBattle now has a functional offline campaign port with actual animations/effects and settlement. Full native skill/buff/clone/projectile parity, Navigation, specialized items and full-game scene remain incomplete.",
+  "remaining": "Offline port0.3 implements counter triggers, 70% clones with actual skills/lifetime, shields, rebirth, timed Custom92 ultimate, homing bone projectiles and temporary morphs. Remaining specialized buff/skill commands, native particle cfg parity, original Navigation, crafting/progression operations and full-game scene are incomplete.",
   "ported_offline_classes": [
     "TTRTRes",
     "TTRTSession",
@@ -120,6 +120,15 @@
     "source_commit": "884bf02e023e7d4edaf9ad4e16abd810ab4979fc",
     "content_checks": 198,
     "hero_battle_fixtures": 86,
+    "device_gameplay_observed": false
+  },
+  "offline_preview_03": {
+    "version": "0.3-buffs-items-preview",
+    "advanced_combat_checks": 31,
+    "inventory_checks": 16,
+    "catalog_records": 889,
+    "index_only_records_without_full_item_definition": 15,
+    "native_battle_full_body_review": false,
     "device_gameplay_observed": false
   }
 }

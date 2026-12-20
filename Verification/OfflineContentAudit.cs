@@ -17,7 +17,7 @@ public static class OfflineContentAudit
         {
             EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);TTRTSession.SaveKey=key;OriginalState.Forget();UnityEngine.Random.InitState(19124);
             var data=OriginalGameData.LoadAll();var state=OriginalState.Current;state.EnsureSeed(data);var inventory=new OfflineInventory(data,state);var shop=new OfflineGoldShop(data,state);result.items=inventory.Items.Count;
-            Check(result,result.items==874,"All four item tables");string error;var now=new DateTime(2026,12,20,8,59,59);long gold=state.gold;int count=state.Has(8712);
+            Check(result,result.items==889,"All four item tables plus index-only records");string error;var now=new DateTime(2026,12,20,8,59,59);long gold=state.gold;int count=state.Has(8712);
             Check(result,shop.Buy(8712,1,now,out error),"Buy stamina item: "+error);Check(result,state.gold==gold-20000 && state.Has(8712)==count+1,"Real price and inventory");
             gold=state.gold;Check(result,!shop.Buy(8712,1,now,out error) && state.gold==gold,"Limit rejects duplicate debit");
             Check(result,!shop.Buy(8700,-1,now,out error) && state.gold==gold,"Negative quantity rejected");Check(result,!shop.Buy(8702,1,now,out error),"Level gate");
@@ -25,7 +25,7 @@ public static class OfflineContentAudit
             gold=state.gold;state.gold=0;Check(result,!shop.Buy(8700,1,now,out error) && state.gold==0,"Insufficient currency");state.gold=gold;
             int stamina=state.stamina;Check(result,inventory.Use(8712,10953,out error) && state.stamina==stamina+10,"Consume stamina potion");
             state.Add(8793,1);int energy=state.adventureEnergy;Check(result,inventory.Use(8793,10953,out error) && state.adventureEnergy==energy+5,"Consume adventure energy potion");
-            state.Add(8004,1);count=state.Has(8004);Check(result,!inventory.Use(8004,10953,out error) && state.Has(8004)==count,"Unrecovered item is retained");
+            state.Add(8004,1);count=state.Has(8004);Check(result,inventory.Use(8004,10953,out error) && state.Has(8004)==count-1 && state.StarExp(10953)==20,"Grade material applies its real EXP");
             state.Add(7700,1);Check(result,inventory.Equip(7700,10953,out error) && state.Worn(7700)==1,"Equip real slot");Check(result,inventory.Equip(7700,10953,out error) && state.Free(7700)==1,"Unequip returns availability");
             state.teamLevel=10;state.Hero(10953,data).lv=1;state.Add(8700,1);Check(result,inventory.Use(8700,10953,out error) && state.Hero(10953,data).lv>1,"Potion uses real level EXP table");
             var canvas=new GameObject("Canvas",typeof(Canvas),typeof(CanvasScaler)).GetComponent<Canvas>();canvas.renderMode=RenderMode.ScreenSpaceOverlay;

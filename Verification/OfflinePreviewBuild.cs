@@ -34,10 +34,13 @@ public static class OfflinePreviewBuild
         public int contentChecks;
         public int heroBattleFixtures;
         public int effectKinds;
+        public int advancedBattleChecks;
+        public int inventoryChecks;
+        public int items;
         public int errors;
         public double seconds;
-        public string[] features={"local-save-load","original-hero-cards","formation","inventory-874-items","weighted-summon-offline-fixture","playable-offline-campaign","rigged-spine-animation","six-effect-node-families","original-price-gold-shop-32","equipment-and-consumables","appearance-viewer"};
-        public string[] incomplete={"OriginalOnlyNavigation full UI","full native skill/buff/clone semantics","scripted custom ultimate choreography","native particle cfg152 parity","missing APK effect textures/definitions","all specialized item operations and shop tabs","additional native victory-star grading"};
+        public string[] features={"local-save-load","original-hero-cards","formation","inventory-889-records","weighted-summon-offline-fixture","playable-offline-campaign","rigged-spine-animation","six-effect-node-families","original-price-gold-shop-32","equipment-and-consumables","appearance-viewer","buff-counters-shields-rebirth","native-clone-skills-lifetime","timed-custom92-ultimate-spotlight","bone-tracking-projectiles","candy-piece-grade-card-rewards","rune-crystal-sockets-and-rune-exp","temporary-buu-morph"};
+        public string[] incomplete={"OriginalOnlyNavigation full UI","remaining specialized skill/buff commands and full native battle parity","native particle cfg152 parity","missing APK effect textures/definitions","remaining material crafting, progression operations and shop tabs","15 index-only item records lack full definitions","additional native victory-star grading","physical iPhone gameplay validation"};
     }
     static OfflinePreviewBuild()
     {
@@ -127,7 +130,11 @@ public static class OfflinePreviewBuild
             var smoke=JsonUtility.FromJson<SmokeResult>(File.ReadAllText(Path.Combine(Root,"offline-preview-smoke.json")));
             if(!smoke.success || !smoke.actualPlayMode || smoke.checks<16) throw new BuildFailedException("Actual preview Play Mode battle checks have not passed");
             var content=JsonUtility.FromJson<OfflineContentAudit.Result>(File.ReadAllText(Path.Combine(Root,"offline-content-audit.json")));
-            if(!content.success || content.checks<198 || content.heroes!=86 || content.battles<87 || content.effectKinds!=6 || content.items!=874)throw new BuildFailedException("Real Resources combat/content audit has not passed");
+            if(!content.success || content.checks<198 || content.heroes!=86 || content.battles<87 || content.effectKinds!=6 || content.items!=889)throw new BuildFailedException("Real Resources combat/content audit has not passed");
+            var advanced=JsonUtility.FromJson<AdvancedBattleAudit.Result>(File.ReadAllText(Path.Combine(Root,"advanced-battle-audit.json")));
+            var inventory=JsonUtility.FromJson<InventoryRulesAudit.Result>(File.ReadAllText(Path.Combine(Root,"inventory-rules-audit.json")));
+            if(!advanced.success || advanced.checks<31 || !inventory.success || inventory.checks<16 || inventory.items!=889)throw new BuildFailedException("Advanced combat/inventory audit has not passed");
+            r.advancedBattleChecks=advanced.checks;r.inventoryChecks=inventory.checks;r.items=inventory.items;
             r.contentChecks=content.checks;r.heroBattleFixtures=content.heroes;r.effectKinds=content.effectKinds;
             var verified=OfflineStateIntegrationAudit.Verify();
             r.integrationChecks=verified.checks;r.playModeChecks=smoke.checks;r.heroes=verified.heroes;r.stages=verified.stages;
@@ -135,7 +142,7 @@ public static class OfflinePreviewBuild
             if(!BuildPipeline.IsBuildTargetSupported(BuildTargetGroup.iOS,BuildTarget.iOS)) throw new BuildFailedException("iOS build module missing");
             MakeScene();
             PlayerSettings.companyName="biguci";PlayerSettings.productName="DragonBall Offline Preview";
-            PlayerSettings.bundleVersion="0.2";PlayerSettings.iOS.buildNumber="2";
+            PlayerSettings.bundleVersion="0.3";PlayerSettings.iOS.buildNumber="3";
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.iOS,"com.biguci.dragonball.preview");
             PlayerSettings.SetScriptingBackend(NamedBuildTarget.iOS,ScriptingImplementation.IL2CPP);
             PlayerSettings.SetManagedStrippingLevel(NamedBuildTarget.iOS,ManagedStrippingLevel.Low);

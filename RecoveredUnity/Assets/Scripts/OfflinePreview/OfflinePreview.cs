@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.UI;
 public sealed partial class OfflinePreview : MonoBehaviour
 {
-    public const string Version = "0.2-battle-preview";
+    public const string Version = "0.3-buffs-items-preview";
     private OriginalGameData data;
     private OriginalState state;
     private OriginalLimitedPartnerConfig15 eventConfig;
@@ -114,7 +114,7 @@ public sealed partial class OfflinePreview : MonoBehaviour
         var bg=Node("Background",canvas.transform,typeof(Image));bg.GetComponent<Image>().color=Ink;Fill((RectTransform)bg.transform);
         var body=Column(canvas.transform,"Safe area");safe=(RectTransform)body;UpdateSafeArea();
         body.GetComponent<VerticalLayoutGroup>().padding=new RectOffset(18,18,10,10);
-        Label(body,"DRAGONBALL · OFFLINE PREVIEW 0.2",28,36);
+        Label(body,"DRAGONBALL · OFFLINE PREVIEW 0.3",28,36);
         status=Label(body,"Bản thử chiến đấu offline.",20,28);
         balance=Label(body,"",22,36);
         var workspace=Node("Landscape workspace",body,typeof(HorizontalLayoutGroup));workspace.AddComponent<LayoutElement>().flexibleHeight=1;
@@ -142,6 +142,8 @@ public sealed partial class OfflinePreview : MonoBehaviour
         Button(sidebar,"Vị trí đội: 1–5",()=>{slot=(slot+1)%5;message="Vị trí đang chọn: "+(slot+1);Refresh();},52);
         Button(sidebar,"Thực hiện",PrimaryAction,52);
         Button(sidebar,"Kho: sở hữu / tất cả",()=>{allItems=!allItems;page=0;tab=1;Refresh();},44);
+        Button(sidebar,"Ô khảm: đổi 1–15",()=>{socketSlot=(socketSlot+1)%15;message="Ô phù văn "+(socketSlot+1)+" / ô tinh thể "+(socketSlot%3+1);Refresh();},44);
+        Button(sidebar,"Dùng món chọn nâng tinh hoa",()=>{string result;inventory.FeedRune(selectedItem,selected,socketSlot,out result);message=result;Refresh();},44);
         Button(sidebar,"Lưu / đọc lại",()=>{state.Save();OriginalState.Forget();state=OriginalState.Current;message="Đã lưu xuống máy và đọc lại tiến trình.";Refresh();},52);
         if(!FindFirstObjectByType<UnityEngine.EventSystems.EventSystem>())
             Node("EventSystem",transform,typeof(UnityEngine.EventSystems.EventSystem),typeof(UnityEngine.EventSystems.StandaloneInputModule));
@@ -170,7 +172,7 @@ public sealed partial class OfflinePreview : MonoBehaviour
     private void Refresh()
     {
         Clear(); balance.text=(eventFixture?"MẪU SỰ KIỆN":"HỒ SƠ GỐC")+" · Lv"+state.teamLevel+" · Vàng "+state.gold.ToString("N0")+" · KC "+state.diamond.ToString("N0")+" · TL "+state.stamina;
-        status.text="0.2 · "+data.heroes.Length+" nhân vật / "+data.stages.Length+" màn / "+inventory.Items.Count+" vật phẩm · "+(tab==3?"Chọn màn → Thực hiện":tab==4?"Chọn món → Thực hiện để mua":tab==1?"Chọn món → Thực hiện để dùng / mặc":tab==5?"Chọn nhân vật để xem mô hình":"Chọn nhân vật → Thực hiện để xếp đội");
+        status.text="0.3 · "+data.heroes.Length+" nhân vật / "+data.stages.Length+" màn / "+inventory.Items.Count+" vật phẩm · "+(tab==3?"Chọn màn → Thực hiện":tab==4?"Chọn món → Thực hiện để mua":tab==1?"Chọn món → Thực hiện để dùng / mặc":tab==5?"Chọn nhân vật để xem mô hình":"Chọn nhân vật → Thực hiện để xếp đội");
         grid.cellSize=new Vector2(180,190);
         if(tab==0 || tab==5) ShowHeroes(); else if(tab==1) ShowItems(); else if(tab==2) ShowEvent(); else if(tab==3) ShowStages();else ShowShop();
         Canvas.ForceUpdateCanvases();UpdateGridColumns();
@@ -205,7 +207,7 @@ public sealed partial class OfflinePreview : MonoBehaviour
         int count=list.Count;page=Math.Min(page,Math.Max(0,(count-1)/24));
         for(int i=page*24;i<Math.Min(count,(page+1)*24);i++)
         {
-            var item=list[i];var b=Button(content,item.name+"\n× "+state.Has(item.id),()=>{selectedItem=item.id;message=item.name+" (#"+item.id+")\n"+item.remark+"\n"+item.desc+"\nĐã mặc: "+state.Worn(item.id)+" · Nhân vật chọn: "+selected;details.text=message;},190);
+            var item=list[i];var b=Button(content,item.name+"\n× "+state.Has(item.id),()=>{selectedItem=item.id;message=item.name+" (#"+item.id+")\n"+inventory.Purpose(item.id)+"\n"+item.remark+"\nĐã mặc: "+state.Worn(item.id)+" · Nhân vật chọn: "+selected;details.text=message;},190);
             AddItemIcon(b,item.photo);
         }
     }

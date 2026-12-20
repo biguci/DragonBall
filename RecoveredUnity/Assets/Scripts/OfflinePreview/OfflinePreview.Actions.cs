@@ -8,6 +8,7 @@ public sealed partial class OfflinePreview
     private OfflineGoldShop shop;
     private int selectedStage=2000,selectedItem,selectedGood;
     private bool allItems;
+    private int socketSlot=12;
     private GameObject overlay;
     public OriginalBattle ActiveBattle {get;private set;}
     private void PrimaryAction()
@@ -16,7 +17,7 @@ public sealed partial class OfflinePreview
         if(tab==3){EnterStage(selectedStage);return;}
         if(tab==4){string error;message=shop.Buy(selectedGood,1,DateTime.Now,out error)?"Đã mua và lưu vật phẩm vào kho.":error;Refresh();return;}
         if(tab==1)
-        {string result;if(inventory.IsEquipment(selectedItem))inventory.Equip(selectedItem,selected,out result);else inventory.Use(selectedItem,selected,out result);message=result;Refresh();return;}
+        {string result;if(inventory.IsEquipment(selectedItem))inventory.Equip(selectedItem,selected,out result);else if(inventory.IsSocketItem(selectedItem))inventory.EquipSocket(selectedItem,selected,socketSlot,out result);else inventory.Use(selectedItem,selected,out result);message=result;Refresh();return;}
         if(tab==5){var hero=data.HeroById(selected);if(hero!=null)ShowAppearance(hero);}
     }
     private void AddItemIcon(Button button,int photo)

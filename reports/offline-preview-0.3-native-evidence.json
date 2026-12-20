@@ -1,0 +1,218 @@
+{
+  "native_sha256": "2d2919ac46e667606eeb53570892151eef15b40e714bb5bd7559bd5c99d01e17",
+  "runtime_execution_of_original_apk": false,
+  "method_evidence": [
+    {
+      "owner": "OriginalBattle",
+      "method": "Damage",
+      "RVA": 14900880,
+      "Length": 2240,
+      "sha256": "93a99699f0aae9ec98ce7390fb6cd590cdc5e9b09b2eb089f3f8bf75dc46c2ef"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Attr113",
+      "RVA": 14933956,
+      "Length": 2376,
+      "sha256": "0041081cfca2fcd8c5d1da1f3447a4d2b7242e79d146f0a4fd80d981def7561e"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Periodic113",
+      "RVA": 14936332,
+      "Length": 2584,
+      "sha256": "7b49f57bfdc0d5387682dff23e1871b21e3932fd7c466a59229182b5d29ccbbd"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Commands141",
+      "RVA": 14874804,
+      "Length": 3632,
+      "sha256": "7107cdcd6fde78268dc52f53be330e638d7e44c518274473439963d3d4f5defd"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "AddBuff141",
+      "RVA": 14942944,
+      "Length": 2472,
+      "sha256": "3a3389b0758d0285d777d98dcc9a7d0f81d29065f9ca6e1a4e0c6418f2cb7e76"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "ApplyAttributes141",
+      "RVA": 14952608,
+      "Length": 5972,
+      "sha256": "cf2cd71bf3a99db78ee38167136a887bcf7c14c7892c07bf227ceb0fb777bf31"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Periodic141",
+      "RVA": 14959640,
+      "Length": 2516,
+      "sha256": "028e4b11e901f6749628e2ea103634f5dd086d698618e4d2bce2715979190ce6"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Status113",
+      "RVA": 14962408,
+      "Length": 516,
+      "sha256": "6437ac07b61f4ee738d3c87ee6188d8364110bccca031cdc759b29b28248f468"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "AtkCount113",
+      "RVA": 14883656,
+      "Length": 3124,
+      "sha256": "228320bd6a48f669feb49742aa7e783db14b1cb4259de4291992f392aca55884"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "DmgCount113",
+      "RVA": 14945416,
+      "Length": 1784,
+      "sha256": "dae01082f7a6ffab2bd0c146dcdaba64395dabf78fdbf6eba5b3f013a8edc8cb"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Clone141",
+      "RVA": 14950896,
+      "Length": 952,
+      "sha256": "053e1f28765c6bb011d8f8726202d7b1ba90c623c67696f44524bee47abf6bfc"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "AfterHit113",
+      "RVA": 14903120,
+      "Length": 2292,
+      "sha256": "cbfb0fa97493236c1336d035a6b3e7d2f57645887174678726262e8f14d8d059"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Area113",
+      "RVA": 14931316,
+      "Length": 736,
+      "sha256": "1cc35e7a3377b546c2ed8ef4e64c5075500bd8e01ea794a1fb17b7d40210a7fc"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Reborn113",
+      "RVA": 14906900,
+      "Length": 1588,
+      "sha256": "799387142f239d586569f388bfff6920fc3cda35da455bfabc81c2ac913b9fae"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Area141",
+      "RVA": 14932052,
+      "Length": 904,
+      "sha256": "a3300273e17522d710fc8c9fe8a437cc1bfce833f4c10246bd9ed7196e8127bd"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "NewPk113",
+      "RVA": 14931184,
+      "Length": 132,
+      "sha256": "e78e2444e50db8e12e5eb49de93244cc5a9568ff8f90b8063c15361013671812"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "PkKey113",
+      "RVA": 14962156,
+      "Length": 252,
+      "sha256": "ce35f122b1d548e686e29cef0485ab8dafbe27a6ab9fde7f835e6f847d504318"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "PkMul113",
+      "RVA": 14894668,
+      "Length": 1848,
+      "sha256": "4c8101b9e5ba0d2e9cf8f3d91c4c347a39f1f08c7844a2aa9cc201d15d9af182"
+    },
+    {
+      "owner": "OriginalBattle",
+      "method": "Shield113",
+      "RVA": 14896516,
+      "Length": 1900,
+      "sha256": "9c00f3e4510cc04b1de924d2649a6b2ec1fc8d242502f4f3312b464f7c078989"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "OpenOne",
+      "RVA": 14265144,
+      "Length": 1900,
+      "sha256": "af6f520443f11dc426a6f5c33073aee567bfc6d4f7d660d33f3572a14495b23e"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "CardTierExp11",
+      "RVA": 13888220,
+      "Length": 180,
+      "sha256": "c5ce879dc6f96f4c61fb9181b253c6621847ca9c33c1383b756b3e6dbc99ec01"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "GradeNeed13",
+      "RVA": 13913804,
+      "Length": 272,
+      "sha256": "5121501912b46f7c0bad8b54872d86308f9a0e399ec52d206d84ba0fc09bcee7"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "GradeCardGold141",
+      "RVA": 13914628,
+      "Length": 560,
+      "sha256": "a0fea1092991886ae98e6126a7e95f9b9c16e67dfe569ff86e10c7c1df0f9f57"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "RuneDup112",
+      "RVA": 13209584,
+      "Length": 296,
+      "sha256": "7a6315897d1867e65e8bb887e1cfc60a2a95eb43c8e815d6531ceffbf3ea59fb"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "RuneMul15",
+      "RVA": 13932752,
+      "Length": 432,
+      "sha256": "8c363c6fc5827002bc24e4a0a927f6bd3139ad40a40995925bdc9903defba3d1"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "RuneSlot",
+      "RVA": 14153824,
+      "Length": 1596,
+      "sha256": "d66623640d78ebae1d03900464ba9487283b1d5a6fb3e425deacaea3abf48dc5"
+    },
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "RuneLevel15",
+      "RVA": 14044388,
+      "Length": 696,
+      "sha256": "5fb5b4fbf290c7588daafebe74129a399a4d90331ad8e8b6c9017bef7714973a"
+    }
+  ],
+  "candy_map": {
+    "count": 80,
+    "field_initializer_got": "0x1DD12E0",
+    "initializer_RVA": "0xDE6500",
+    "resource_sha256": "97121a62224b5c582251d270d16d0011b9327a918066f707e0d138905f02605d"
+  },
+  "confirmed_semantics": [
+    "canAdd=2 refreshes duration without stacking",
+    "Clone141 hp and attack inheritance 0.7, minimum life0.1, cap40",
+    "attack/damage event counters and five-hit maxHP heal",
+    "Shield113 shared per-buff capacity, percent uses maxHP",
+    "PkMul113 percent additions from outgoing side1 and incoming side-1",
+    "reborn percentHP, per-buff cap, effectID",
+    "CardTierExp11 values20/100/500/2500/12500/62500",
+    "GradeCardGold141 item price10000, 7star gradeEXP62500 through20",
+    "RuneSlot15 three groups of4 plus3 essences; RuneMul15 5% per level",
+    "OpenOne native switch retained; gold100000, teamEXP1000, diamond100, VIP level from item.name"
+  ],
+  "port_deviations": [
+    "Hidden clone Hero rows used where APK actorclone IDs are absent from Monster table",
+    "Custom92 line damage target geometry is an offline reconstruction, not full native choreography parity",
+    "Particles cfg152 and specialized buff/property semantics remain partially implemented"
+  ]
+}

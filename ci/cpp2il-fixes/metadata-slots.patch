@@ -172,6 +172,51 @@ index de03988..bca746d 100644
                      {
                          callInstruction.OpCode = OpCode.Newobj;
                          callInstruction.SetOperands(produced, thrown);
+diff --git a/Cpp2IL.Core/Analysis/StackAnalyzer.cs b/Cpp2IL.Core/Analysis/StackAnalyzer.cs
+index 223928e..1ef079b 100644
+--- a/Cpp2IL.Core/Analysis/StackAnalyzer.cs
++++ b/Cpp2IL.Core/Analysis/StackAnalyzer.cs
+@@ -46,12 +46,40 @@ public class StackAnalyzer
+ 
+         analyzer.ResolveFrameAliases(graph);
+         analyzer.CorrectOffsets(graph);
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary)
++            ResolveLocalStackAddresses(graph);
+         ReplaceStackWithRegisters(method);
+ 
+         graph.RemoveNops();
+         graph.RemoveEmptyBlocks();
+     }
+ 
++    // Only follow address aliases within a basic block. Stack offsets are already
++    // canonical here. This recovers writes through the ARM64 X8 return buffer,
++    // without treating an address that differs between predecessors as known.
++    private static void ResolveLocalStackAddresses(ISILControlFlowGraph graph)
++    {
++        foreach (var block in graph.Blocks)
++        {
++            var aliases = new Dictionary<string, StackOffset>();
++            foreach (var instruction in block.Instructions)
++            {
++                for (var index = 0; index < instruction.Operands.Count; index++)
++                    if (instruction.Operands[index] is MemoryOperand { Base: Register pointer, Index: null, Scale: 0, Addend: 0 }
++                        && aliases.TryGetValue(pointer.Name, out var slot))
++                        instruction.SetOperand(index, slot);
++                if (instruction is { OpCode: OpCode.Move, Operands: [Register dest, AddressOf { Target: StackOffset addressed }] })
++                    aliases[dest.Name] = addressed;
++                else if (instruction is { OpCode: OpCode.Move, Operands: [Register copy, Register source] }
++                         && aliases.TryGetValue(source.Name, out var origin))
++                    aliases[copy.Name] = origin;
++                else if (instruction.Destination is Register written)
++                    aliases.Remove(written.Name);
++                if (instruction.IsCall) aliases.Clear();
++            }
++        }
++    }
++
+     // consider mov [reg], [stack pointer]
+     // now we need to handle [reg] as if it were a stack pointer, forever.
+     private void ResolveFrameAliases(ISILControlFlowGraph graph)
 diff --git a/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs b/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs
 new file mode 100644
 index 0000000..4318079
@@ -348,7 +393,7 @@ index 7a0476d..a655b8a 100644
      }
  
 diff --git a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
-index 0ba9188..c7c55e0 100644
+index 0ba9188..e2c9169 100644
 --- a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 +++ b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 @@ -5,6 +5,7 @@ using Disarm;
@@ -439,7 +484,25 @@ index 0ba9188..c7c55e0 100644
      private void ConvertInstructionStatement(Arm64Instruction instruction, List<Instruction> instructions, List<ulong> addresses, MethodAnalysisContext context)
      {
          var address = instruction.Address;
-@@ -280,7 +337,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -226,9 +283,16 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+                     }
+                 }
+ 
++                IOperand result = CallingConventions.ReturnRegister(ctx);
++                if (Cpp2IlApi.IsMeasuredDragonBallBinary && !ctx.IsVoid
++                    && HomogeneousFloatAggregate.Count(ctx.ReturnType) == 0
++                    && CallingConventions.HiddenReturnBufferRegister(ctx) is { } buffer)
++                    result = new MemoryOperand(buffer);
++                if (Cpp2IlApi.IsMeasuredDragonBallBinary && ctx.Name == "GetEnumerator")
++                    Logger.VerboseNewline($"ARM64 return {ctx.FullName}: {ctx.ReturnType.FullName}, size {TypeSizes.UnboxedSize(ctx.ReturnType, 8)}, destination {result}");
+                 var call = ctx.IsVoid
+                     ? Add(address, OpCode.CallVoid, Imm(target))
+-                    : Add(address, OpCode.Call, Imm(target), CallingConventions.ReturnRegister(ctx));
++                    : Add(address, OpCode.Call, Imm(target), result);
+ 
+                 call.AddOperands(CallingConventions.ResolveForManaged(ctx));
+             }
+@@ -280,7 +344,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                  return new MemoryOperand(Reg(baseReg), Reg(instruction.MemAddendReg), offset, 1 << instruction.MemExtendOrShiftAmount);
  
              // a load through a register holding an ADRP page address is really an absolute load
@@ -451,7 +514,7 @@ index 0ba9188..c7c55e0 100644
                  return new MemoryOperand(addend: (long)page + offset);
  
              return new MemoryOperand(Reg(baseReg), addend: offset);
-@@ -776,7 +836,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -776,7 +843,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                          break;
                      }
  

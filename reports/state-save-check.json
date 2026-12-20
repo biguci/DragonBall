@@ -1,0 +1,14 @@
+{
+  "type": "OriginalState",
+  "member": "Save",
+  "native_rva": "0xE7EC0C",
+  "body_sha256": "3eb88b0d44b17edcc9c909c16f5ed68327b7b733b8640366e05dad22bd02ef6b",
+  "compiler_exit": 0,
+  "checks_exit": 0,
+  "checks_count": 6,
+  "collaborators_are_test_doubles": true,
+  "actual_system_datetime_used": true,
+  "game_type_restored": false,
+  "unity_or_ios_execution": false,
+  "evidence": "reports/native-recovery/reviewed/OriginalState.Save.cs.txt"
+}

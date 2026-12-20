@@ -16,7 +16,12 @@
     "OriginalMail14",
     "OriginalFusionRules14",
     "OriginalCombatRoles13",
-    "OriginalUiLayout142"
+    "OriginalUiLayout142",
+    "OriginalBuildProfile14"
   ],
-  "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored"
+  "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored",
+  "ported_offline_classes": [
+    "TTRTRes"
+  ],
+  "offline_port_scope": "TTRTRes preserves the public loader/data/coroutine API and uses installed Resources. Network patch transport is intentionally absent from the offline iOS port."
 }

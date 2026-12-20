@@ -1,4 +1,4 @@
-# Python 3.11+, audit_pure_sources.py, ARM64 APK; static provenance for restored framework-only classes.
+# Python 3.11+, audit_pure_sources.py, ARM64 APK; static provenance for restored data, math and profile classes.
 import argparse
 import hashlib
 import io
@@ -37,7 +37,7 @@ def main():
     decoder = Cs(CS_ARCH_ARM64, CS_MODE_ARM)
     decoder.detail = True
     names = {'PatrolTask15', 'OriginalCocosTransform', 'OriginalCombatGeometry', 'OriginalMail14', 'OriginalFusionRules14',
-             'OriginalCombatRoles13', 'OriginalUiLayout142'}
+             'OriginalCombatRoles13', 'OriginalUiLayout142', 'OriginalBuildProfile14', 'OriginalBuildProfile14+Settings'}
     methods = json.loads((ROOT / 'reports/native-methods.json').read_text())
     evidence = []
     for method in methods:

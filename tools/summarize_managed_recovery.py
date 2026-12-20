@@ -12,13 +12,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--generation', choices=['v3', 'v5', 'v7'], default='v3')
+    parser.add_argument('--generation', choices=['v3', 'v5', 'v7', 'v9'], default='v3')
     args = parser.parse_args()
     generation = args.generation
     native = json.loads((ROOT / 'reports/native-methods.json').read_text(encoding='utf-8'))
     results = []
     for short, name in [('state', 'OriginalState'), ('battle', 'OriginalBattle'), ('navigation', 'OriginalOnlyNavigation')]:
-        source = ROOT / '.local' / (('ret2-' if generation == 'v7' else 'patched-' + generation + '-') + name + '.cs')
+        prefix = {'v7': 'ret2-', 'v9': 'address-'}.get(generation, 'patched-' + generation + '-')
+        source = ROOT / '.local' / (prefix + name + '.cs')
         if not source.is_file():
             raise FileNotFoundError(source)
         text = source.read_text(encoding='utf-8-sig')
@@ -28,7 +29,7 @@ def main():
         target_dir.mkdir(exist_ok=True)
         target = target_dir / (name + '.diagnostic.cs.txt')
         shutil.copyfile(source, target)
-        log_path = ROOT / '.local' / ('ret2-' + short + '.log') if generation == 'v7' else ROOT / ('cpp2il-' + generation + '-' + short + '-recovery.log')
+        log_path = ROOT / '.local' / (prefix + short + '.log') if generation in ('v7', 'v9') else ROOT / ('cpp2il-' + generation + '-' + short + '-recovery.log')
         log = log_path.read_text(encoding='utf-8-sig')
         success = re.search(r'(\d+)% of methods successfully decompiled \((\d+) / (\d+)\)', log)
         results.append({'type': name, 'source_evidence': target.relative_to(ROOT).as_posix(),

@@ -1,0 +1,18 @@
+{
+  "editorVersion": "6000.6.7f1",
+  "scriptCompilationSucceeded": true,
+  "requestedResources": 8771,
+  "loadedResources": 8771,
+  "missingResources": [],
+  "spritesWithoutTextures": [],
+  "missingSceneScripts": [
+    "LLNT ORIGINAL SOURCE UI ONLY"
+  ],
+  "errors": [],
+  "gameplayExecuted": false,
+  "offlineResourceProviderVerified": true,
+  "buildProfileVerified": true,
+  "unity_exit_code": 2,
+  "source_classes_compiled": 18,
+  "scope": "Actual restored Assets/Packages/ProjectSettings in Unity; audit exits2 because original startup implementation is absent"
+}

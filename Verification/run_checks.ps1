@@ -8,7 +8,8 @@ try {
     New-Item -ItemType Directory -Path '.local' -Force | Out-Null
     $source_root = 'RecoveredUnity\Assets\Scripts\Assembly-CSharp'
     $managed_sources = Get-ChildItem -LiteralPath $source_root -Filter '*.cs' |
-        Where-Object Name -ne 'OriginalCombatRules.cs' |
+        # Unity-backed providers are compiled and exercised by RecoveredProjectAudit in the real Editor.
+        Where-Object Name -notin @('OriginalCombatRules.cs', 'TTRTRes.cs', 'OriginalBuildProfile14.cs') |
         ForEach-Object { Join-Path $source_root $_.Name }
     $bridge_arguments = @('/nologo', '/target:exe', '/out:.local\CombatBridgeChecks.exe',
         '/reference:RecoveredUnity\Assets\Plugins\MoonSharp.Interpreter.dll') +

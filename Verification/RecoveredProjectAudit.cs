@@ -20,6 +20,8 @@ public static class RecoveredProjectAudit
         public string[] missingSceneScripts;
         public string[] errors;
         public bool gameplayExecuted;
+        public bool offlineResourceProviderVerified;
+        public bool buildProfileVerified;
     }
 
     public static void Run()
@@ -36,6 +38,25 @@ public static class RecoveredProjectAudit
         var result = new Result { editorVersion = Application.unityVersion, scriptCompilationSucceeded = true, gameplayExecuted = false };
         try
         {
+            int callbacks = 0;
+            TTRTRes.Ready = false;
+            var initialization = TTRTRes.Run(null, () => callbacks++);
+            if (initialization.MoveNext() || !TTRTRes.Ready || callbacks != 1 || TTRTRes.NeedPatch)
+                throw new InvalidOperationException("Offline resource initialization contract failed");
+            if (TTRTRes.Load<TextAsset>("OriginalData/heroes") != Resources.Load<TextAsset>("OriginalData/heroes"))
+                throw new InvalidOperationException("Offline resource provider returned a different asset");
+            result.offlineResourceProviderVerified = true;
+            var defaults = new OriginalBuildProfile14.Settings();
+            if (!defaults.testAccount || !defaults.unlockElite || defaults.testVip != 16
+                || defaults.startGold != 20000 || defaults.startDiamond != 0 || defaults.startHero != 10002)
+                throw new InvalidOperationException("Build profile constructor does not match native defaults");
+            var expected = JsonUtility.FromJson<OriginalBuildProfile14.Settings>(Resources.Load<TextAsset>("OriginalData/build_profile").text);
+            var profile = OriginalBuildProfile14.Current;
+            if (profile != OriginalBuildProfile14.Current || profile.testAccount != expected.testAccount
+                || profile.unlockElite != (expected.testAccount && expected.unlockElite) || profile.testVip != expected.testVip
+                || profile.startGold != expected.startGold || profile.startDiamond != expected.startDiamond || profile.startHero != expected.startHero)
+                throw new InvalidOperationException("Cached build profile differs from installed JSON");
+            result.buildProfileVerified = true;
             var scene = EditorSceneManager.OpenScene("Assets/Scenes/LLNT_ORIGINAL_CLEAN_V14_1.unity", OpenSceneMode.Single);
             foreach (var item in scene.GetRootGameObjects())
                 foreach (var child in item.GetComponentsInChildren<Transform>(true))
@@ -45,7 +66,7 @@ public static class RecoveredProjectAudit
             result.requestedResources = paths.Length;
             foreach (var path in paths)
             {
-                var resource = Resources.Load(path);
+                var resource = TTRTRes.Load<UnityEngine.Object>(path);
                 if (resource == null) missing.Add(path);
                 else
                 {

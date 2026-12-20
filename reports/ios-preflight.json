@@ -1,7 +1,7 @@
 {
   "ready_for_ios_build": false,
   "blockers": [
-    "38 referenced managed script classes are not restored",
+    "36 referenced managed script classes are not restored",
     "Gameplay body restoration is not complete or reviewed"
   ],
   "missing_managed_script_classes": [
@@ -12,7 +12,6 @@
     "OriginalBattleInput14",
     "OriginalBattleSettlement",
     "OriginalBmText",
-    "OriginalBuildProfile14",
     "OriginalCombatData",
     "OriginalCustom92",
     "OriginalEffect",
@@ -41,8 +40,7 @@
     "TTRTDisplay",
     "TTRTEvents",
     "TTRTLive",
-    "TTRTLogin",
-    "TTRTRes"
+    "TTRTLogin"
   ],
   "unresolved_source_files": [],
   "missing_resource_paths": [],

@@ -1,0 +1,19 @@
+// Reviewed Save body only; collaborators and full OriginalState remain incomplete.
+public void Save()
+	{
+		if (cur == this)
+		{
+			Watch12();
+			int num = Day12(32);
+			spend113 = num;
+			DateTime now = DateTime.Now;
+			DateTime dateTime = now;
+			string text = dateTime.ToString("yyyy-MM-dd");
+			spendDay113 = text;
+			string text2 = JsonUtility.ToJson(this);
+			string key = Key;
+			PlayerPrefs.SetString(key, text2);
+			PlayerPrefs.Save();
+			TTRTSession.OnSaved(text2);
+		}
+	}

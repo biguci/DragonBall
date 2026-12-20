@@ -1,0 +1,16 @@
+{
+  "editorVersion": "6000.6.7f1",
+  "scriptCompilationSucceeded": true,
+  "requestedResources": 8771,
+  "loadedResources": 8771,
+  "missingResources": [],
+  "spritesWithoutTextures": [],
+  "missingSceneScripts": [
+    "LLNT ORIGINAL SOURCE UI ONLY"
+  ],
+  "errors": [],
+  "gameplayExecuted": false,
+  "unity_exit_code": 2,
+  "source_classes_compiled": 16,
+  "scope": "Actual restored Assets/Packages/ProjectSettings copied to a separate E: project; missing startup script prevents gameplay"
+}

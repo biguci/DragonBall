@@ -77,7 +77,17 @@ def main():
             raise ValueError('Preview iPhone orientation is not landscape only')
         if 'UISupportedInterfaceOrientations~ipad' in info and set(info['UISupportedInterfaceOrientations~ipad']) != wanted:
             raise ValueError('Preview iPad orientation is not landscape only')
-    prefix = {'restored-game': 'DragonBall-offline', 'offline-preview': 'DragonBall-Offline-Preview-0.1', 'capability-only': 'CapabilityOnly-NOT-DragonBall'}[kind]
+        if preview.get('version') == '0.2-battle-preview':
+            if (preview.get('contentChecks', 0) < 198 or preview.get('heroBattleFixtures') != 86
+                    or preview.get('effectKinds') != 6 or preview.get('playModeChecks', 0) < 16
+                    or info.get('CFBundleShortVersionString') != '0.2'):
+                raise ValueError('Battle preview lacks real combat/content/Play Mode verification')
+    prefix = {'restored-game': 'DragonBall-offline', 'offline-preview': 'DragonBall-Offline-Preview', 'capability-only': 'CapabilityOnly-NOT-DragonBall'}[kind]
+    if kind == 'offline-preview':
+        version = info.get('CFBundleShortVersionString', '')
+        if not re.fullmatch(r'\d+\.\d+', version):
+            raise ValueError('Invalid preview bundle version')
+        prefix += '-' + version + '-landscape'
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
         output.write(f'prefix={prefix}\nkind={kind}\n')
     print(json.dumps({'kind': kind, 'sha256': digest.hexdigest(), 'unity_license_required_on_mac': False}))

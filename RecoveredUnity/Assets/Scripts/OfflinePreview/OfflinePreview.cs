@@ -3,9 +3,9 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-public sealed class OfflinePreview : MonoBehaviour
+public sealed partial class OfflinePreview : MonoBehaviour
 {
-    public const string Version = "0.1-state-preview";
+    public const string Version = "0.2-battle-preview";
     private OriginalGameData data;
     private OriginalState state;
     private OriginalLimitedPartnerConfig15 eventConfig;
@@ -17,7 +17,7 @@ public sealed class OfflinePreview : MonoBehaviour
     private readonly Dictionary<string, Texture2D> cards = new Dictionary<string, Texture2D>();
     private int tab, slot, page, selected;
     private bool eventFixture;
-    private string message="Chọn nhân vật để xem chi tiết. Battle đang khôi phục.";
+    private string message="Chọn đội hình rồi vào Màn chơi để đánh trận.";
     private static readonly Color Ink = new Color(.075f,.10f,.16f);
     private static readonly Color Panel = new Color(.13f,.18f,.27f);
     public bool Ready { get; private set; }
@@ -61,6 +61,7 @@ public sealed class OfflinePreview : MonoBehaviour
             state.limitedPartner15.Open(DateTimeOffset.UtcNow.ToUnixTimeSeconds(),eventConfig);
             state.Save();
         }
+        inventory=new OfflineInventory(data,state);shop=new OfflineGoldShop(data,state);
     }
     private GameObject Node(string name, Transform parent, params Type[] components)
     {
@@ -113,15 +114,15 @@ public sealed class OfflinePreview : MonoBehaviour
         var bg=Node("Background",canvas.transform,typeof(Image));bg.GetComponent<Image>().color=Ink;Fill((RectTransform)bg.transform);
         var body=Column(canvas.transform,"Safe area");safe=(RectTransform)body;UpdateSafeArea();
         body.GetComponent<VerticalLayoutGroup>().padding=new RectOffset(18,18,10,10);
-        Label(body,"DRAGONBALL · OFFLINE PREVIEW 0.1",28,36);
-        status=Label(body,"Bản thử offline. Battle đang khôi phục.",20,28);
+        Label(body,"DRAGONBALL · OFFLINE PREVIEW 0.2",28,36);
+        status=Label(body,"Bản thử chiến đấu offline.",20,28);
         balance=Label(body,"",22,36);
         var workspace=Node("Landscape workspace",body,typeof(HorizontalLayoutGroup));workspace.AddComponent<LayoutElement>().flexibleHeight=1;
         var horizontal=workspace.GetComponent<HorizontalLayoutGroup>();horizontal.spacing=14;horizontal.childControlHeight=true;horizontal.childControlWidth=true;
         horizontal.childForceExpandHeight=true;horizontal.childForceExpandWidth=false;
         var main=Column(workspace.transform,"Catalog");var mainSize=main.gameObject.AddComponent<LayoutElement>();mainSize.flexibleWidth=1;mainSize.minWidth=360;
         var sidebar=Column(workspace.transform,"Details and actions");var sideSize=sidebar.gameObject.AddComponent<LayoutElement>();sideSize.minWidth=300;sideSize.preferredWidth=300;sideSize.flexibleWidth=0;
-        var tabs=Row(main,52);string[] names={"Đội hình","Kho","Triệu hồi","Màn chơi"};
+        var tabs=Row(main,52);string[] names={"Đội hình","Kho","Triệu hồi","Màn chơi","Shop","Ngoại hình"};
         for(int i=0;i<names.Length;i++) {int n=i;Button(tabs,names[i],()=>{tab=n;page=0;Refresh();},52);}
         var viewportHost=Node("Scroll",main,typeof(Image),typeof(ScrollRect));viewportHost.GetComponent<Image>().color=new Color(.09f,.12f,.19f);
         viewportHost.AddComponent<LayoutElement>().flexibleHeight=1;
@@ -139,7 +140,8 @@ public sealed class OfflinePreview : MonoBehaviour
         details=Label(sidebar,"",21,190);var detailSize=details.GetComponent<LayoutElement>();detailSize.minHeight=80;detailSize.flexibleHeight=1;
         Button(sidebar,"Đổi hồ sơ: gốc ↔ mẫu thử sự kiện Lv10",()=>{UseProfile(!eventFixture);message="Đã đổi hồ sơ riêng; tiến trình của mỗi hồ sơ được lưu độc lập.";Refresh();},72);
         Button(sidebar,"Vị trí đội: 1–5",()=>{slot=(slot+1)%5;message="Vị trí đang chọn: "+(slot+1);Refresh();},52);
-        Button(sidebar,"Xếp nhân vật",EquipSelected,52);
+        Button(sidebar,"Thực hiện",PrimaryAction,52);
+        Button(sidebar,"Kho: sở hữu / tất cả",()=>{allItems=!allItems;page=0;tab=1;Refresh();},44);
         Button(sidebar,"Lưu / đọc lại",()=>{state.Save();OriginalState.Forget();state=OriginalState.Current;message="Đã lưu xuống máy và đọc lại tiến trình.";Refresh();},52);
         if(!FindFirstObjectByType<UnityEngine.EventSystems.EventSystem>())
             Node("EventSystem",transform,typeof(UnityEngine.EventSystems.EventSystem),typeof(UnityEngine.EventSystems.StandaloneInputModule));
@@ -167,10 +169,10 @@ public sealed class OfflinePreview : MonoBehaviour
     }
     private void Refresh()
     {
-        Clear(); balance.text=(eventFixture?"MẪU SỰ KIỆN":"HỒ SƠ GỐC")+" · Lv"+state.teamLevel+" · Vàng "+state.gold.ToString("N0")+" · Kim cương "+state.diamond.ToString("N0");
-        status.text="0.1 · "+data.heroes.Length+" nhân vật / "+data.stages.Length+" màn · Battle chưa phục hồi";
+        Clear(); balance.text=(eventFixture?"MẪU SỰ KIỆN":"HỒ SƠ GỐC")+" · Lv"+state.teamLevel+" · Vàng "+state.gold.ToString("N0")+" · KC "+state.diamond.ToString("N0")+" · TL "+state.stamina;
+        status.text="0.2 · "+data.heroes.Length+" nhân vật / "+data.stages.Length+" màn / "+inventory.Items.Count+" vật phẩm · "+(tab==3?"Chọn màn → Thực hiện":tab==4?"Chọn món → Thực hiện để mua":tab==1?"Chọn món → Thực hiện để dùng / mặc":tab==5?"Chọn nhân vật để xem mô hình":"Chọn nhân vật → Thực hiện để xếp đội");
         grid.cellSize=new Vector2(180,190);
-        if(tab==0) ShowHeroes(); else if(tab==1) ShowItems(); else if(tab==2) ShowEvent(); else ShowStages();
+        if(tab==0 || tab==5) ShowHeroes(); else if(tab==1) ShowItems(); else if(tab==2) ShowEvent(); else if(tab==3) ShowStages();else ShowShop();
         Canvas.ForceUpdateCanvases();UpdateGridColumns();
         details.text=(tab==2 ? "Sự kiện Lv10 · Lượt "+state.limitedPartner15.calls+" · Điểm "+state.limitedPartner15.points+"\n" : "")+message;
     }
@@ -180,7 +182,7 @@ public sealed class OfflinePreview : MonoBehaviour
         for(int i=page*size;i<Math.Min(data.heroes.Length,(page+1)*size);i++)
         {
             var h=data.heroes[i];bool owned=state.owned.Contains(h.id);
-            var b=Button(content,"",()=>{selected=h.id;message=h.name+" · "+h.star+"★ · "+(owned?"Đã sở hữu":"Chưa sở hữu")+"\nHP "+h.hp+" / ATK "+h.atk+" / DEF "+h.def+"\n"+h.desc+"\nĐang chọn vị trí "+(slot+1);details.text=message;},190);
+            var b=Button(content,"",()=>{selected=h.id;if(tab==5){ShowAppearance(h);return;}message=h.name+" · "+h.star+"★ · "+(owned?"Đã sở hữu":"Chưa sở hữu")+"\nHP "+h.hp+" / ATK "+h.atk+" / DEF "+h.def+"\n"+h.desc+"\nĐang chọn vị trí "+(slot+1);details.text=message;},190);
             Texture2D texture;
             if(!string.IsNullOrEmpty(h.card))
             {
@@ -199,11 +201,12 @@ public sealed class OfflinePreview : MonoBehaviour
     }
     private void ShowItems()
     {
-        int count=state.inv.Count;page=Math.Min(page,Math.Max(0,(count-1)/24));
+        var list=allItems?inventory.Items:inventory.Items.FindAll(item=>state.Has(item.id)>0);
+        int count=list.Count;page=Math.Min(page,Math.Max(0,(count-1)/24));
         for(int i=page*24;i<Math.Min(count,(page+1)*24);i++)
         {
-            var entry=state.inv[i];var item=data.AnyItemById(entry.id);string name=item==null?"Vật phẩm "+entry.id:item.name;
-            Button(content,name+"\n× "+entry.n,()=>{message=name+" (#"+entry.id+")\n"+(item==null?"":item.desc);details.text=message;},190);
+            var item=list[i];var b=Button(content,item.name+"\n× "+state.Has(item.id),()=>{selectedItem=item.id;message=item.name+" (#"+item.id+")\n"+item.remark+"\n"+item.desc+"\nĐã mặc: "+state.Worn(item.id)+" · Nhân vật chọn: "+selected;details.text=message;},190);
+            AddItemIcon(b,item.photo);
         }
     }
     public bool Draw(int count)
@@ -216,8 +219,8 @@ public sealed class OfflinePreview : MonoBehaviour
             if(reward.hero)
             {
                 var hero=data.HeroById(reward.id);bool duplicate=state.owned.Contains(reward.id);
-                if(!duplicate) state.owned.Add(reward.id);
-                lines.Add((hero==null?reward.id.ToString():hero.name)+(duplicate?" (đã sở hữu; chưa đổi mảnh)":" (mới)"));
+                state.owned.Add(reward.id);
+                lines.Add((hero==null?reward.id.ToString():hero.name)+(duplicate?" (thêm bản dự trữ)":" (mới)"));
             }
             else {state.Add(reward.id,reward.count);var item=data.ItemById(reward.id);lines.Add((item==null?reward.id.ToString():item.name)+" ×"+reward.count);}
         }
@@ -242,7 +245,7 @@ public sealed class OfflinePreview : MonoBehaviour
         grid.cellSize=new Vector2(180,120);page=Math.Min(page,Math.Max(0,(data.stages.Length-1)/36));
         for(int i=page*36;i<Math.Min(data.stages.Length,(page+1)*36);i++)
         {
-            var s=data.stages[i];Button(content,s.id+" · "+s.name,()=>{message=s.name+"\nChương "+s.chapterId+" · Lực chiến "+s.power+" · Cấp "+s.level+"\nDữ liệu đã có. Battle chưa đủ để bắt đầu trận.";details.text=message;},120);
+            var s=data.stages[i];Button(content,s.id+" · "+s.name+"\n"+state.StarOf(s.id)+"★",()=>{selectedStage=s.id;message=s.name+"\nChương "+s.chapterId+" · Thể lực "+OfflineCampaign.Cost(s)+" · Cấp "+s.level+"\nThưởng "+s.money+" vàng / "+s.teamExp+" EXP đội\nBấm Thực hiện để vào đánh.";details.text=message;},120);
         }
     }
     public void EquipSelected()

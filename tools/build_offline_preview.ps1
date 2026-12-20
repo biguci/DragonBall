@@ -17,12 +17,13 @@ foreach($folder in @('Assets','Packages','ProjectSettings')) {
 }
 $editorFolder=Join-Path $buildRoot 'Assets/Editor'
 New-Item -ItemType Directory -Path $editorFolder -Force | Out-Null
-foreach($name in @('LimitedPartnerChecks.cs','OfflineStateIntegrationAudit.cs','OfflinePreviewBuild.cs')) {
+foreach($name in @('LimitedPartnerChecks.cs','OfflineStateIntegrationAudit.cs','OfflinePreviewBuild.cs','OfflineContentAudit.cs')) {
     Copy-Item -LiteralPath (Join-Path $repoRoot "Verification/$name") -Destination $editorFolder -Force
 }
-foreach($step in @('Smoke','Export')) {
-    $arguments=@('-batchmode','-projectPath',('"'+$buildRoot+'"'),'-executeMethod',"OfflinePreviewBuild.$step",'-logFile',('"'+(Join-Path $buildRoot "preview-$step.log")+'"'))
-    if($step -eq 'Export') { $arguments += '-nographics' }
+foreach($step in @('Content','Smoke','Export')) {
+    $method=if($step -eq 'Content'){'OfflineContentAudit.Run'}else{"OfflinePreviewBuild.$step"}
+    $arguments=@('-batchmode','-projectPath',('"'+$buildRoot+'"'),'-executeMethod',$method,'-logFile',('"'+(Join-Path $buildRoot "preview-$step.log")+'"'))
+    if($step -ne 'Smoke') { $arguments += '-nographics' }
     $process=Start-Process -FilePath $UnityEditor -ArgumentList $arguments -WindowStyle Hidden -PassThru
     $process.WaitForExit()
     Write-Output "Preview $step Unity exit code: $($process.ExitCode)"

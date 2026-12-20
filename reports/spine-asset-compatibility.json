@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "files": 241,
+  "animations": 1209,
+  "sampled_vertices": 399271,
+  "errors": 0,
+  "command": ".local/SpineAssetAudit.exe RecoveredUnity/Assets/Resources/originalspine .local/spine-compat-final-errors.txt",
+  "exit_code": 0,
+  "native_game_execution": false
+}

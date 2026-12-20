@@ -40,6 +40,11 @@ def main():
                 or xcode != args.preview_report.resolve().parent / 'OfflinePreviewXcode'):
             parser.error('Preview must match the real successful export and actual State/Play Mode checks')
         info = plistlib.loads((xcode / 'Info.plist').read_bytes())
+        if preview.get('version') == '0.2-battle-preview':
+            if (preview.get('contentChecks', 0) < 198 or preview.get('heroBattleFixtures') != 86
+                    or preview.get('effectKinds') != 6 or preview.get('playModeChecks', 0) < 16
+                    or info.get('CFBundleShortVersionString') != '0.2'):
+                parser.error('Battle preview must pass combat, content and actual Play Mode battle checks')
         wanted = {'UIInterfaceOrientationLandscapeLeft', 'UIInterfaceOrientationLandscapeRight'}
         for key in ('UISupportedInterfaceOrientations', 'UISupportedInterfaceOrientations~ipad'):
             if key in info and set(info[key]) != wanted:

@@ -1,0 +1,37 @@
+{
+  "ready_for_ios_build": false,
+  "blockers": [
+    "25 referenced managed script classes are not restored",
+    "Gameplay body restoration is not complete or reviewed"
+  ],
+  "missing_managed_script_classes": [
+    "OriginalAudio",
+    "OriginalAvatarRim15",
+    "OriginalBattleEffects15",
+    "OriginalBattleInput14",
+    "OriginalBmText",
+    "OriginalEffect",
+    "OriginalFrameAnim",
+    "OriginalFurnaceOrbit14",
+    "OriginalFx6",
+    "OriginalGuideClick16",
+    "OriginalHubSwipe",
+    "OriginalNativeEffect141",
+    "OriginalOnlyNavigation",
+    "OriginalPager",
+    "OriginalResourceTexture151",
+    "OriginalRules141",
+    "OriginalRules16",
+    "OriginalSkewSource",
+    "OriginalSpineCore",
+    "OriginalTimeline",
+    "OriginalUiRenderer",
+    "TTRTDisplay",
+    "TTRTEvents",
+    "TTRTLive",
+    "TTRTLogin"
+  ],
+  "unresolved_source_files": [],
+  "missing_resource_paths": [],
+  "scene_present": true
+}

@@ -1,0 +1,236 @@
+{
+  "currency": 5044,
+  "rows": [
+    {
+      "id": 8700,
+      "cost": 2000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8701,
+      "cost": 20000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8712,
+      "cost": 20000,
+      "level": 1,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8793,
+      "cost": 10000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8004,
+      "cost": 10000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8005,
+      "cost": 30000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8789,
+      "cost": 20000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8775,
+      "cost": 60000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8916,
+      "cost": 10000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8917,
+      "cost": 30000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8923,
+      "cost": 10000,
+      "level": 1,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8780,
+      "cost": 50000,
+      "level": 1,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8702,
+      "cost": 100000,
+      "level": 15,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8713,
+      "cost": 80000,
+      "level": 15,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8792,
+      "cost": 20000,
+      "level": 15,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8006,
+      "cost": 80000,
+      "level": 15,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8918,
+      "cost": 80000,
+      "level": 15,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8924,
+      "cost": 30000,
+      "level": 15,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8781,
+      "cost": 200000,
+      "level": 15,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8776,
+      "cost": 200000,
+      "level": 30,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8714,
+      "cost": 150000,
+      "level": 30,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8791,
+      "cost": 40000,
+      "level": 30,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8919,
+      "cost": 250000,
+      "level": 30,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8925,
+      "cost": 80000,
+      "level": 30,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8943,
+      "cost": 150000,
+      "level": 30,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8703,
+      "cost": 500000,
+      "level": 45,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8007,
+      "cost": 200000,
+      "level": 45,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8777,
+      "cost": 600000,
+      "level": 45,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8782,
+      "cost": 800000,
+      "level": 45,
+      "limit": 1,
+      "count": 1
+    },
+    {
+      "id": 8920,
+      "cost": 700000,
+      "level": 60,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8926,
+      "cost": 250000,
+      "level": 60,
+      "limit": 0,
+      "count": 1
+    },
+    {
+      "id": 8944,
+      "cost": 400000,
+      "level": 60,
+      "limit": 1,
+      "count": 1
+    }
+  ],
+  "refreshHours": [
+    0,
+    9,
+    12,
+    18,
+    21
+  ]
+}

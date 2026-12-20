@@ -9,7 +9,7 @@ try {
     $source_root = 'RecoveredUnity\Assets\Scripts\Assembly-CSharp'
     $managed_sources = Get-ChildItem -LiteralPath $source_root -Filter '*.cs' |
         # Unity-backed providers are compiled and exercised by RecoveredProjectAudit in the real Editor.
-        Where-Object Name -notin @('OriginalCombatRules.cs', 'TTRTRes.cs', 'OriginalBuildProfile14.cs', 'OriginalGameData.cs', 'OriginalCustom92.cs', 'OriginalFxLib.Catalog.cs', 'TTRTConfig.cs', 'TTRTSession.cs') |
+        Where-Object Name -notin @('OriginalCombatRules.cs', 'OriginalCombatData.cs', 'TTRTRes.cs', 'OriginalBuildProfile14.cs', 'OriginalGameData.cs', 'OriginalCustom92.cs', 'OriginalFxLib.Catalog.cs', 'TTRTConfig.cs', 'TTRTSession.cs') |
         ForEach-Object { Join-Path $source_root $_.Name }
     $bridge_arguments = @('/nologo', '/target:exe', '/out:.local\CombatBridgeChecks.exe',
         '/reference:RecoveredUnity\Assets\Plugins\MoonSharp.Interpreter.dll') +
@@ -39,6 +39,10 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Limited partner compilation failed: $LASTEXITCODE" }
     & '.\.local\LimitedPartnerChecks.exe'
     if ($LASTEXITCODE -ne 0) { throw "Limited partner lifecycle checks failed: $LASTEXITCODE" }
+    & $compiler /nologo /target:exe '/out:.local\CombatContentChecks.exe' (Join-Path $source_root 'OriginalProgression13.cs') (Join-Path $source_root 'OriginalNativeCommands141.cs') (Join-Path $source_root 'OriginalSkillMesh15.cs') 'Verification\CombatContentChecks.cs'
+    if ($LASTEXITCODE -ne 0) { throw "Combat content compilation failed: $LASTEXITCODE" }
+    & '.\.local\CombatContentChecks.exe'
+    if ($LASTEXITCODE -ne 0) { throw "Combat content checks failed: $LASTEXITCODE" }
 
 } finally {
     Pop-Location

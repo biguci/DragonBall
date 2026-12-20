@@ -1,0 +1,124 @@
+{
+  "repository": "https://github.com/EsotericSoftware/spine-runtimes",
+  "commit": "81eb9c49b436f803394b055a733c7129c0a9471f",
+  "unmodified_upstream": true,
+  "files": [
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Animation.cs",
+      "sha256": "18ab23a65443dafba8ac8a0f3121c00562d23bc15a8629acd385fcd3537caa27"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/AnimationState.cs",
+      "sha256": "a9bcc82cc8efd1c5ec68385841c0584493fe7e58ccd0edad9191217cc76c5e1a"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/AnimationStateData.cs",
+      "sha256": "2a491c0f788afcedb1137ccfc163e8a1cb17bc7f58c0f1cc567b33008748eb74"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Atlas.cs",
+      "sha256": "1bb9d57534164fdb50a79a1f1e87115ef63edeba398eaef36701c014a7b27526"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/AtlasAttachmentLoader.cs",
+      "sha256": "1d9e38343eff4747a45e839ab59b62184280812b07f9d6fdb89a657bc2e30e39"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/Attachment.cs",
+      "sha256": "f891271ff495047829da8c3dd6242d9f2decce68438bd1e9c4940244a4277c5e"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/AttachmentLoader.cs",
+      "sha256": "f365515bd60d4d4c385653554b3c483a9e7584708c4ce22886ab6c7cab7b2f74"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/AttachmentType.cs",
+      "sha256": "91fbc607d190bf22bf8697a9a459eefdd83958d840d0029ea872b3b440a65d10"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/BoundingBoxAttachment.cs",
+      "sha256": "65d670edde9bc91dab482434391a9d17ef04aa43bf787f5cd64493ab3e43b369"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/MeshAttachment.cs",
+      "sha256": "5d50410bff46795c96dd38b83032c3ffe10249c2af9c9a250b38f195c0dd9333"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/RegionAttachment.cs",
+      "sha256": "6645be3afb1d1ba1eb81b0223a82a3c22f82d096c040b222f9a9067baee0a2e4"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Attachments/SkinnedMeshAttachment.cs",
+      "sha256": "c5a072509a5a393dbbb7618b57db416d09e29826b1787cb67e1cd033cdeac2f7"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/BlendMode.cs",
+      "sha256": "28f9c6d6aaf9092d63788d2ba956e5a6918da8d8d68ade71570409095cb3c7f4"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Bone.cs",
+      "sha256": "af12cc5f0116dd628486c556cd3b97358cdb2365b931a691743a5f9d24adf55b"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/BoneData.cs",
+      "sha256": "129871f3d3a8ff6f66899021cd8fda85d29af956efb432410cd901b26030abb0"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Event.cs",
+      "sha256": "848157dfeab9f67790d56555d999dc4e4a13c06fb7695fb5d8f3ce56642c3a14"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/EventData.cs",
+      "sha256": "6060295bbb604574c1a7c2393bef1e1599429e870c640b77f3aa518e9e390e3c"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/ExposedList.cs",
+      "sha256": "6e267fc1fa868e30fa9ee6304bba1cb7540d82f86261ba321f3b934877318455"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/IkConstraint.cs",
+      "sha256": "884d9e280f179f1b135590b64fc258d053f91a838b9c81db980d721b83fcd3bc"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/IkConstraintData.cs",
+      "sha256": "4cc9eb7ceaecac3dc6c43002d1ebb18b02f49354359f804fecbeb10fb3261e19"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Json.cs",
+      "sha256": "6a5197cdc17f71f09f6b4061fc9140dbff301bbdda2ce60ad8cea58e2f8400b2"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Skeleton.cs",
+      "sha256": "06b0ed13fd01b5d2aebd7bcfe99976d5b42f4f29e99adda581f34525ae07a375"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/SkeletonBinary.cs",
+      "sha256": "c409b3c514db1edf7d1a65bcc2ab5459be552d5b49f4c66271616b953a2327a0"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/SkeletonBounds.cs",
+      "sha256": "7bd55ead59e4065271cb770b50e028f2b6220675333ea739392aa7dde049fdbd"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/SkeletonData.cs",
+      "sha256": "55d186b987a30bbdd90455e07a2bf4c68f4b6b88e3b6ae632db9cc838cfb19b8"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/SkeletonJson.cs",
+      "sha256": "b887218809e0e22b9fd1cdea84a50be070b11e5fb74d901a04e9428432938d7d"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Skin.cs",
+      "sha256": "407cea736a2b7e583f45a6cb6e24d11d84001e1c1a802c74f8434a0c2e7979a9"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/Slot.cs",
+      "sha256": "9e848ceb1f7ee83363b6fc806f110880372f4485a5766431160c904f9ae3231b"
+    },
+    {
+      "path": "RecoveredUnity/Assets/ThirdParty/SpineLegacy/SlotData.cs",
+      "sha256": "5a9cc04793e2882fa707e67c0c21c6adf484ab9a55675a7349cf22bf5ab909f8"
+    }
+  ],
+  "scope": "legacy JSON Spine runtime; full asset compatibility must be measured"
+}

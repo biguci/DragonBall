@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "files": [
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalBattleLua15.cs",
+      "sha256": "b422388a222cbde4f90693f3328af369a59e0eef5f0626de58fca68cbf1d9726"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalBattleSettlement.cs",
+      "sha256": "3ebb8b29c60ec3c167545cbbdb1506566209469e526ffffd49aaa926cd7ad47c"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalBuildProfile14.cs",
+      "sha256": "db210945a96dd90c76f051b5f807fd32c27fc90a868cba9a8b546e576f76de7d"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalCocosTransform.cs",
+      "sha256": "6123c384420c253068650eb4d0cf094d1e86e5a6e930d84dfdc7f725193eb766"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalCombatData.cs",
+      "sha256": "1623ec81bf21683b49e52c350f6d39402b1d2f012ecaf365738f39ff0aa57ae5"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalCombatGeometry.cs",
+      "sha256": "bd8d71afdc66d9781673a3e57b53415f0588271262cd424cc8069cf228d7891a"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalCombatRoles13.cs",
+      "sha256": "1b0e5f6bd5f5532e3e51bd848ed7f24607e184c715c0c345c7a0096fb632be6c"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalCombatRules.cs",
+      "sha256": "f8d0e0ac9d8a97d65dda5f27e8ac552899d1e6beaccfe75fe0ddcdb4c7c9d8af"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalCustom92.cs",
+      "sha256": "afdbe89eee4274137be46b400f6bfff19da94fc19ce79ca2cc2793e4632f771e"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalFusionRules14.cs",
+      "sha256": "a86ee42660be351ea876e31f712c164d836670173e88a68b77956b63951e6507"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalFxLib.Catalog.cs",
+      "sha256": "583e8ae6bc2e3aef7c0cdb2c0d659f715751d8799dae574a4f31c3fb073a99df"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalGameData.cs",
+      "sha256": "7617471ec7eaa9419c8d718538918e15f146e70be3f226dc98a986dc6c68e041"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalLayout.cs",
+      "sha256": "9aefe1aa35f4508466cc8af0b8e7a714021e55f74b146fcbf7e491a3ddc6aa1c"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalLimitedPartner15.cs",
+      "sha256": "929f5de58fe5c7d46867eea602ce7e6117b1060786972430a68a530f20bc4632"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalLimitedPartnerConfig15.cs",
+      "sha256": "e2e8fe0eb4f5cc91fa0709a4ba08e1098cc57eb7073fed06e21faf79054ddb9b"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalMail14.cs",
+      "sha256": "320fbcb31b14d730a5c5e737ed77a9147adde73a27a02375b1861a2c58da9526"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalMailAttachment14.cs",
+      "sha256": "42a609e6a449ff0ebea9ae278960272b73247e624109da89579aabf5cf4d1efe"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalNativeCommands141.cs",
+      "sha256": "580b4cd3ca7858a0523beeb701f862f9450ed76cfb2a1802f4a3e31c09cc0ce4"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalNode.cs",
+      "sha256": "46268048bb48d3ce95c6c0989ce16ba9e0afc5f2238a1e1dd068d30925ce4134"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalProgression13.cs",
+      "sha256": "0cb956fca139231cc7f62ec97cfe8488649477c118af4969236f79abcc1451bf"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalSkillMesh15.cs",
+      "sha256": "c9d91649a4ebb7009b010d6f9f7577c05fcad4824f10ea0dd37ac788360c03b4"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalSummon141.cs",
+      "sha256": "815066fd6c381bb7fc83c6ab6e473644d8c33772f22fe6be2ec0a0cffb0b70e0"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalTasks12.cs",
+      "sha256": "dbf1ab445c585cb0404bfdde094cdf6308ec320c6939ee15409d12d68b41ef37"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/OriginalUiLayout142.cs",
+      "sha256": "1eeffd8ce689f6402abab9b45a9ce6530b718e4aa3792fed3ddf3a292d5bbe1d"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/PatrolTask15.cs",
+      "sha256": "7b1addec8a825d974e4c5f0d89f7193bfaf175e207d10db134e3cbe98188e9a6"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/PetOwn15.cs",
+      "sha256": "5424a659c9d7c2088892880087c49d172db28ebc096d7220a2f5acc27d0f01a0"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/RuneLv15.cs",
+      "sha256": "3279d86801290e998e57514b20d9eb748aecdccd49d4ecd7ae0dc543567cc7c4"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/TTRTConfig.cs",
+      "sha256": "6fce2b1be60a18df1518be744cb2913965fd8ab50c38d7d694bbba98f1935030"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/TTRTRes.cs",
+      "sha256": "9ed72cd79a483e4b1dfc1105530823df09d36a165cdb658ba3f52e744156965a"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/TTRTSession.cs",
+      "sha256": "29a44526ecebe25f5e55c612e8216ff7bd3eb0aad89dce7b0db4040c84b9bd4a"
+    },
+    {
+      "path": "Scripts/Battle/OriginalBattle.cs",
+      "sha256": "897450b6e47f29d7ff973457950837f0105126a005875fc78a48771f7bbde971"
+    },
+    {
+      "path": "Scripts/Battle/OriginalBattle.OfflineBuffs.cs",
+      "sha256": "2ba5015a888bad36b32cd2f7fb61af86ec08df125255e93ec77af26736ff562b"
+    },
+    {
+      "path": "Scripts/Battle/OriginalBattle.OfflineView.cs",
+      "sha256": "e628f716f9b83e9ec1d8122a52945c7b29d6c645efc0d0ddae4bc770632d6648"
+    },
+    {
+      "path": "Scripts/Battle/OriginalBattle.State.cs",
+      "sha256": "c07659027f7f92d0f29280548a2cb8e6d7b0a4147e77c2f3f7295596d2b87ccc"
+    },
+    {
+      "path": "Scripts/Battle/OriginalBattle.Unit.cs",
+      "sha256": "8d13fdb4b05cd1f7ce62d6786a3b267755ebeda42a979609dd6ceb7948b50b1b"
+    },
+    {
+      "path": "Scripts/OfflinePreview/OfflineCampaign.cs",
+      "sha256": "b3ee7d43952f6d60f0a4573e0221a4cfa9f01973cbe76ac8dda55dfc6ef84318"
+    },
+    {
+      "path": "Scripts/OfflinePreview/OfflineGoldShop.cs",
+      "sha256": "4f9484f3425a547c3cd74f7f398eea313f6b02bb874d92e2b789c339c42ffcfe"
+    },
+    {
+      "path": "Scripts/OfflinePreview/OfflineInventory.cs",
+      "sha256": "ba40933f6d11c4c8699b599dcb909756cdd5c0f7388d7e84bbed1ac892d4b9ae"
+    },
+    {
+      "path": "Scripts/OfflinePreview/OfflinePreview.Actions.cs",
+      "sha256": "69d5ecc25e221f00fade5bfbf9afb0ca112e65b684621a09678b8bca6f83f6ad"
+    },
+    {
+      "path": "Scripts/OfflinePreview/OfflinePreview.cs",
+      "sha256": "73ca7730c94819bc42ac42760dd75224e65666ef134343409e6c75985fe87e29"
+    },
+    {
+      "path": "Scripts/Rendering/LegacySpineDocument.cs",
+      "sha256": "35374e21187eaaed84af1454e6aec1fd2565701b4f01b939a9c1acaf004fef18"
+    },
+    {
+      "path": "Scripts/Rendering/OfflineEffectPlayer.cs",
+      "sha256": "57a131bb492f23516c5e257baf9df179105ec2ed6db2c4adb764f25ecce4daf8"
+    },
+    {
+      "path": "Scripts/Rendering/OfflineSpriteCatalog.cs",
+      "sha256": "b7a208e14e08857de4654958da27ee3843cd22eaa04abcddbebcbc6abfc75ca4"
+    },
+    {
+      "path": "Scripts/Rendering/OriginalFxLib.Schema.cs",
+      "sha256": "d434cccbf077a67381deb0727f60bf812129f377282013989875485602d59382"
+    },
+    {
+      "path": "Scripts/Rendering/OriginalSpineGraphic.cs",
+      "sha256": "c0bb801f0fca0a5e15f0bca182d1ff2ad86696138b2262a9955ccc5339a7a5ef"
+    },
+    {
+      "path": "Scripts/Rendering/PortUiMaterials.cs",
+      "sha256": "d0b9e5bde0d55229bc8b42d8d42a1d70618db3f69c7ce89e6069c307fe4566b6"
+    },
+    {
+      "path": "Scripts/Rendering/SpineMeshBatch.cs",
+      "sha256": "35f64b9556722514ee8aac39f43f13c1f67ee34d90e2b9cd32f6dcf824a4432d"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Constructor.cs",
+      "sha256": "58b3b678d4dd5937ceed961a6b2ab3ae9fefe6c473d8c8ff0bb025ad6003d3c6"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Counters.cs",
+      "sha256": "a23feecc72d9ce12a1dccc09105009698f425f4049056a8dd16c83827635b634"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Equipment.cs",
+      "sha256": "09ffcc6564a51a8b334d15e193e1f288f36351ebb7b6b0b15a9ee468b5f0726d"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Hero.cs",
+      "sha256": "5013f8f34bb59fda1548dcb0fab7e408517041b3ec4879d74535bbfb2b54682a"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Migrations.cs",
+      "sha256": "f5642473c33dd64de6cb2e9f640e50c2d7b61a9bfacc1f3311d8001bf3375c1f"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Partners.cs",
+      "sha256": "b067ddb3a74b4e01d0fc1914a731a7b57d0977abfabe6ddc1073f411b7a2060b"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Persistence.cs",
+      "sha256": "cc3dcb49a0cc8bcd2b9e89a22ded1346ac27b05707eaf94729a4fe35c9a0ea69"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Schema.cs",
+      "sha256": "846b13cd71400babbfafa79527dc320d3d60db7bbea51762a687e53b80b7789a"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Seeding.cs",
+      "sha256": "a2984590d4c041fed97d746af86a048a2c410f75d877d3c7c8a16212647ec4cf"
+    },
+    {
+      "path": "Scripts/Assembly-CSharp/StateRecovery/OriginalState.Tracking.cs",
+      "sha256": "b87f26093fe1f5140e7f8b1d2740fbdf2dc2e1d58b4e6256f46d360660c4d7e3"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Animation.cs",
+      "sha256": "18ab23a65443dafba8ac8a0f3121c00562d23bc15a8629acd385fcd3537caa27"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/AnimationState.cs",
+      "sha256": "a9bcc82cc8efd1c5ec68385841c0584493fe7e58ccd0edad9191217cc76c5e1a"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/AnimationStateData.cs",
+      "sha256": "2a491c0f788afcedb1137ccfc163e8a1cb17bc7f58c0f1cc567b33008748eb74"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Atlas.cs",
+      "sha256": "1bb9d57534164fdb50a79a1f1e87115ef63edeba398eaef36701c014a7b27526"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/BlendMode.cs",
+      "sha256": "28f9c6d6aaf9092d63788d2ba956e5a6918da8d8d68ade71570409095cb3c7f4"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Bone.cs",
+      "sha256": "af12cc5f0116dd628486c556cd3b97358cdb2365b931a691743a5f9d24adf55b"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/BoneData.cs",
+      "sha256": "129871f3d3a8ff6f66899021cd8fda85d29af956efb432410cd901b26030abb0"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Event.cs",
+      "sha256": "848157dfeab9f67790d56555d999dc4e4a13c06fb7695fb5d8f3ce56642c3a14"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/EventData.cs",
+      "sha256": "6060295bbb604574c1a7c2393bef1e1599429e870c640b77f3aa518e9e390e3c"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/ExposedList.cs",
+      "sha256": "6e267fc1fa868e30fa9ee6304bba1cb7540d82f86261ba321f3b934877318455"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/IkConstraint.cs",
+      "sha256": "884d9e280f179f1b135590b64fc258d053f91a838b9c81db980d721b83fcd3bc"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/IkConstraintData.cs",
+      "sha256": "4cc9eb7ceaecac3dc6c43002d1ebb18b02f49354359f804fecbeb10fb3261e19"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Json.cs",
+      "sha256": "6a5197cdc17f71f09f6b4061fc9140dbff301bbdda2ce60ad8cea58e2f8400b2"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Skeleton.cs",
+      "sha256": "06b0ed13fd01b5d2aebd7bcfe99976d5b42f4f29e99adda581f34525ae07a375"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/SkeletonBinary.cs",
+      "sha256": "c409b3c514db1edf7d1a65bcc2ab5459be552d5b49f4c66271616b953a2327a0"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/SkeletonBounds.cs",
+      "sha256": "7bd55ead59e4065271cb770b50e028f2b6220675333ea739392aa7dde049fdbd"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/SkeletonData.cs",
+      "sha256": "55d186b987a30bbdd90455e07a2bf4c68f4b6b88e3b6ae632db9cc838cfb19b8"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/SkeletonJson.cs",
+      "sha256": "b887218809e0e22b9fd1cdea84a50be070b11e5fb74d901a04e9428432938d7d"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Skin.cs",
+      "sha256": "407cea736a2b7e583f45a6cb6e24d11d84001e1c1a802c74f8434a0c2e7979a9"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Slot.cs",
+      "sha256": "9e848ceb1f7ee83363b6fc806f110880372f4485a5766431160c904f9ae3231b"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/SlotData.cs",
+      "sha256": "5a9cc04793e2882fa707e67c0c21c6adf484ab9a55675a7349cf22bf5ab909f8"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/AtlasAttachmentLoader.cs",
+      "sha256": "1d9e38343eff4747a45e839ab59b62184280812b07f9d6fdb89a657bc2e30e39"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/Attachment.cs",
+      "sha256": "f891271ff495047829da8c3dd6242d9f2decce68438bd1e9c4940244a4277c5e"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/AttachmentLoader.cs",
+      "sha256": "f365515bd60d4d4c385653554b3c483a9e7584708c4ce22886ab6c7cab7b2f74"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/AttachmentType.cs",
+      "sha256": "91fbc607d190bf22bf8697a9a459eefdd83958d840d0029ea872b3b440a65d10"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/BoundingBoxAttachment.cs",
+      "sha256": "65d670edde9bc91dab482434391a9d17ef04aa43bf787f5cd64493ab3e43b369"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/MeshAttachment.cs",
+      "sha256": "5d50410bff46795c96dd38b83032c3ffe10249c2af9c9a250b38f195c0dd9333"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/RegionAttachment.cs",
+      "sha256": "6645be3afb1d1ba1eb81b0223a82a3c22f82d096c040b222f9a9067baee0a2e4"
+    },
+    {
+      "path": "ThirdParty/SpineLegacy/Attachments/SkinnedMeshAttachment.cs",
+      "sha256": "c5a072509a5a393dbbb7618b57db416d09e29826b1787cb67e1cd033cdeac2f7"
+    },
+    {
+      "path": "Resources/offlineport/gold_shop.txt",
+      "sha256": "84f5c1328242dc4e387a6b3bde8e261e37a2b39b2033f3f65a79cf5028da9738"
+    },
+    {
+      "path": "Resources/offlineport/third_party_notices.txt",
+      "sha256": "e9093ebc3d4c56a12e41cdeb9055534ac79fe6ff6cfc950d0e60569fa372bb37"
+    }
+  ],
+  "mismatches": []
+}

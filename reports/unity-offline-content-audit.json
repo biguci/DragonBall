@@ -1,0 +1,20 @@
+{
+    "success": true,
+    "checks": 198,
+    "heroes": 86,
+    "battles": 87,
+    "effectKinds": 6,
+    "items": 874,
+    "missingTextures": [
+        "a"
+    ],
+    "unsupportedCommands": [
+        "atkcount",
+        "bullettime",
+        "dmgcount",
+        "dmgcountaddhp",
+        "dmgrebound",
+        "actorclone"
+    ],
+    "error": ""
+}

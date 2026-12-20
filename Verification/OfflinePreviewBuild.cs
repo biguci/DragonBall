@@ -31,10 +31,13 @@ public static class OfflinePreviewBuild
         public int playModeChecks;
         public int heroes;
         public int stages;
+        public int contentChecks;
+        public int heroBattleFixtures;
+        public int effectKinds;
         public int errors;
         public double seconds;
-        public string[] features={"local-save-load","original-hero-cards","formation","inventory","weighted-summon-offline-fixture","stage-catalog"};
-        public string[] incomplete={"OriginalBattle gameplay","OriginalOnlyNavigation renderer","full FX renderer","duplicate hero conversion"};
+        public string[] features={"local-save-load","original-hero-cards","formation","inventory-874-items","weighted-summon-offline-fixture","playable-offline-campaign","rigged-spine-animation","six-effect-node-families","original-price-gold-shop-32","equipment-and-consumables","appearance-viewer"};
+        public string[] incomplete={"OriginalOnlyNavigation full UI","full native skill/buff/clone semantics","scripted custom ultimate choreography","native particle cfg152 parity","missing APK effect textures/definitions","all specialized item operations and shop tabs","additional native victory-star grading"};
     }
     static OfflinePreviewBuild()
     {
@@ -104,6 +107,13 @@ public static class OfflinePreviewBuild
             Require(OriginalState.Current.limitedPartner15.calls==oldCalls+1,"UI reload retains event progress");result.checks++;
             FindButton("Màn chơi").onClick.Invoke();FindButton("Trang sau").onClick.Invoke();result.checks++;
             Require(UnityEngine.Object.FindFirstObjectByType<ScrollRect>()!=null && UnityEngine.Object.FindFirstObjectByType<UnityEngine.EventSystems.EventSystem>()!=null,"touch scroll and event system");result.checks++;
+            FindButton("Shop").onClick.Invoke();Require(UnityEngine.Object.FindObjectsByType<RawImage>(FindObjectsSortMode.None).Length>0,"shop item icons");result.checks++;
+            FindButton("Màn chơi").onClick.Invoke();Require(preview.EnterStage(2000),"UI campaign entry");result.checks++;
+            var battle=preview.ActiveBattle;Require(battle && battle.phase==OriginalBattle.Phase.Fighting,"real battle component");result.checks++;
+            for(int i=0;i<9000 && !battle.AcceptsResult && battle.phase!=OriginalBattle.Phase.Invalid;i++)battle.AdvanceOffline(1f/30f);
+            Require(battle.AcceptsResult && battle.Won && battle.DamageEvents>0,"Play Mode fight and win");result.checks++;
+            Require(OriginalState.Current.StarOf(2000)>0,"win saved to State");result.checks++;
+            preview.CloseOverlay();Require(preview.ActiveBattle==null && UnityEngine.Object.FindObjectsByType<ScrollRect>(FindObjectsSortMode.None).Length>0,"return to menu");result.checks++;
             result.success=true;
         }
         catch(Exception e) {result.error=e.ToString();}
@@ -115,14 +125,17 @@ public static class OfflinePreviewBuild
         try
         {
             var smoke=JsonUtility.FromJson<SmokeResult>(File.ReadAllText(Path.Combine(Root,"offline-preview-smoke.json")));
-            if(!smoke.success || !smoke.actualPlayMode || smoke.checks<9) throw new BuildFailedException("Actual preview Play Mode checks have not passed");
+            if(!smoke.success || !smoke.actualPlayMode || smoke.checks<16) throw new BuildFailedException("Actual preview Play Mode battle checks have not passed");
+            var content=JsonUtility.FromJson<OfflineContentAudit.Result>(File.ReadAllText(Path.Combine(Root,"offline-content-audit.json")));
+            if(!content.success || content.checks<198 || content.heroes!=86 || content.battles<87 || content.effectKinds!=6 || content.items!=874)throw new BuildFailedException("Real Resources combat/content audit has not passed");
+            r.contentChecks=content.checks;r.heroBattleFixtures=content.heroes;r.effectKinds=content.effectKinds;
             var verified=OfflineStateIntegrationAudit.Verify();
             r.integrationChecks=verified.checks;r.playModeChecks=smoke.checks;r.heroes=verified.heroes;r.stages=verified.stages;
             if(!verified.success) throw new BuildFailedException(verified.error);
             if(!BuildPipeline.IsBuildTargetSupported(BuildTargetGroup.iOS,BuildTarget.iOS)) throw new BuildFailedException("iOS build module missing");
             MakeScene();
             PlayerSettings.companyName="biguci";PlayerSettings.productName="DragonBall Offline Preview";
-            PlayerSettings.bundleVersion="0.1";PlayerSettings.iOS.buildNumber="1";
+            PlayerSettings.bundleVersion="0.2";PlayerSettings.iOS.buildNumber="2";
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.iOS,"com.biguci.dragonball.preview");
             PlayerSettings.SetScriptingBackend(NamedBuildTarget.iOS,ScriptingImplementation.IL2CPP);
             PlayerSettings.SetManagedStrippingLevel(NamedBuildTarget.iOS,ManagedStrippingLevel.Low);

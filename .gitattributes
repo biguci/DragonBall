@@ -5,3 +5,4 @@ reports/native-recovery/** -text -whitespace
 RecoveredUnity/Assets/Scenes/** -text -whitespace
 RecoveredUnity/ProjectSettings/** -text -whitespace
 ci/cpp2il-fixes/*.patch -whitespace
+RecoveredUnity/Assets/ThirdParty/SpineLegacy/** -text -whitespace

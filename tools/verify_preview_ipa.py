@@ -24,7 +24,7 @@ def main():
     parser.add_argument('ipa', type=Path)
     parser.add_argument('--export-metadata', type=Path, required=True)
     parser.add_argument('--source-manifest', type=Path, required=True)
-    parser.add_argument('--output', type=Path, default=ROOT / 'reports/ipa-preview-0.1-verification.json')
+    parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     manifest = json.loads(args.source_manifest.read_text(encoding='utf-8'))
     preview = manifest.get('preview_validation') or {}
@@ -44,6 +44,8 @@ def main():
         app = plists[0].removesuffix('Info.plist')
         if info.get('CFBundleIdentifier') != 'com.biguci.dragonball.preview':
             raise ValueError('Wrong application bundle ID')
+        if preview.get('version') == '0.2-battle-preview' and info.get('CFBundleShortVersionString') != '0.2':
+            raise ValueError('Battle preview is not the current 0.2 application')
         if 'iPhoneOS' not in info.get('CFBundleSupportedPlatforms', []):
             raise ValueError('This is not a physical iPhone build')
         expected = {'UIInterfaceOrientationLandscapeLeft', 'UIInterfaceOrientationLandscapeRight'}

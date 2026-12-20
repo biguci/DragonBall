@@ -1,0 +1,24 @@
+{
+  "native_sha256": "2d2919ac46e667606eeb53570892151eef15b40e714bb5bd7559bd5c99d01e17",
+  "runtime_execution": false,
+  "methods": [
+    {
+      "owner": "OriginalOnlyNavigation",
+      "method": "StageCost16",
+      "RVA": 13680588,
+      "Offset": 13664204,
+      "Length": 32,
+      "sha256": "0cbe9ec8748024fab73a09a24c0e4d606b2575c17b9e08ed583a4acdc63e7d8f",
+      "instructions": [
+        "D0BFCC: cbz x1, #0xd0bfe4",
+        "D0BFD0: ldr w8, [x1, #0x18]",
+        "D0BFD4: mov w9, #6",
+        "D0BFD8: cmp w8, #0",
+        "D0BFDC: csel w0, w8, w9, gt",
+        "D0BFE0: ret ",
+        "D0BFE4: str x30, [sp, #-0x10]!",
+        "D0BFE8: bl #0xba0604"
+      ]
+    }
+  ]
+}

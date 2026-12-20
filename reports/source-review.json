@@ -23,13 +23,19 @@
     "OriginalGameData",
     "OriginalCustom92",
     "OriginalLimitedPartner15",
-    "OriginalLimitedPartnerConfig15"
+    "OriginalLimitedPartnerConfig15",
+    "OriginalCombatData",
+    "OriginalNativeCommands141",
+    "OriginalSkillMesh15",
+    "OriginalProgression13"
   ],
-  "remaining": "OriginalOnlyNavigation, OriginalBattle and full FX/rendering dependencies remain incomplete; State is now integrated. Explicit OfflinePreview scene is available for partial offline testing.",
+  "remaining": "OriginalBattle now has a functional offline campaign port with actual animations/effects and settlement. Full native skill/buff/clone/projectile parity, Navigation, specialized items and full-game scene remain incomplete.",
   "ported_offline_classes": [
     "TTRTRes",
     "TTRTSession",
-    "TTRTConfig"
+    "TTRTConfig",
+    "OriginalBattle",
+    "OriginalSpineGraphic"
   ],
   "offline_port_scope": "TTRTRes loads installed Resources. TTRTSession retains local profile/save keys and replaces TTRTNet.Queue with local Saved notification. TTRTConfig selects offline profile zones; Navigation zone-dependent static price mutations await Navigation recovery. No network login, cloud sync or patch transport is included.",
   "staged_recovery": {
@@ -49,7 +55,9 @@
       "root_native_members": 14,
       "unit_schema_and_constructor": true,
       "api_contract_compile_exit": 0,
-      "integrated_in_runtime": false
+      "integrated_in_runtime": true,
+      "runtime_path": "RecoveredUnity/Assets/Scripts/Battle",
+      "native_full_body_review": false
     }
   },
   "runtime_integration": {
@@ -72,20 +80,41 @@
         "HeroSkill",
         "offline skill catalog loader"
       ],
-      "effect_rendering_restored": false
+      "effect_rendering_restored": false,
+      "ported_effect_renderer": "RecoveredUnity/Assets/Scripts/Rendering/OfflineEffectPlayer.cs",
+      "tested_node_families": 6,
+      "native_particle_cfg152_parity": false
+    },
+    "OriginalBattle": {
+      "implementation": "offline-port-with-native-schema-and-reviewed-predicates",
+      "full_native_restoration": false,
+      "unity_content_checks": 198,
+      "hero_battle_fixtures": 86,
+      "campaign_fixtures_total": 87,
+      "content_report": "reports/unity-offline-content-audit.json",
+      "landscape_render": "reports/offline-battle-0.2.png",
+      "unsupported_commands_in_fixture": [
+        "atkcount",
+        "bullettime",
+        "dmgcount",
+        "dmgcountaddhp",
+        "dmgrebound",
+        "actorclone"
+      ]
     }
   },
   "preview": {
     "document": "OFFLINE_PREVIEW.md",
     "kind": "offline-preview",
     "all_gameplay_bodies_reviewed": false,
-    "actual_play_mode_checks": 10,
+    "actual_play_mode_checks": 16,
     "windows_ios_export": "Succeeded",
     "export_report": "reports/unity-offline-preview-export.json",
-    "ipa_status": "verified ARM64 iPhoneOS IPA; downloaded and copied to Downloads",
+    "ipa_status": "0.2 Xcode export succeeded; Mac compile pending",
     "orientation": "landscape-left-and-right",
-    "render": "reports/offline-preview-landscape.png",
-    "verification_report": "reports/ipa-preview-0.1-verification.json",
-    "actions_run_id": 50583506222
+    "render": "reports/offline-battle-0.2.png",
+    "verification_report": "reports/ipa-preview-0.2-verification.json",
+    "previous_verified_version": "0.1",
+    "version": "0.2-battle-preview"
   }
 }

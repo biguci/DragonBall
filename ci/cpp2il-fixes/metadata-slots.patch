@@ -1,3 +1,16 @@
+diff --git a/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs b/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs
+index da2ade9..46ad14f 100644
+--- a/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs
++++ b/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs
+@@ -15,7 +15,7 @@ public static class GenericInstanceFieldLayout
+             if (baseType.Fields.Any(f => !f.IsStatic))
+                 return null;
+ 
+-        var offset = 2L * pointerSize;
++        var offset = Cpp2IlApi.IsMeasuredDragonBallBinary && definition.IsValueType ? 0 : 2L * pointerSize;
+ 
+         foreach (var field in definition.Fields)
+         {
 diff --git a/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs b/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs
 index 8e2bf1a..6d6889c 100644
 --- a/Cpp2IL.Core/Analysis/KeyFunctionRecovery.cs
@@ -11,10 +24,96 @@ index 8e2bf1a..6d6889c 100644
      ];
  
 diff --git a/Cpp2IL.Core/Analysis/LocalVariables.cs b/Cpp2IL.Core/Analysis/LocalVariables.cs
-index 0c148d2..bede55e 100644
+index 0c148d2..69d8b5a 100644
 --- a/Cpp2IL.Core/Analysis/LocalVariables.cs
 +++ b/Cpp2IL.Core/Analysis/LocalVariables.cs
-@@ -386,6 +386,8 @@ public static class LocalVariables
+@@ -263,9 +263,85 @@ public static class LocalVariables
+             changed |= PropagateStaticFieldStorage(method);
+             changed |= TypeAddressedLocals(method);
+             changed |= PropagateTypesOnce(method);
++            if (Cpp2IlApi.IsMeasuredDragonBallBinary)
++                changed |= RefineCanonicalReferences(method);
+         }
+     }
+ 
++    // __Canon is the native shared reference representation, not a source type.
++    // Refine it only when an exact field type or an already-concrete alias fixes
++    // the generic arguments. Value-type arguments never replace __Canon here.
++    private static bool CanRefine(TypeAnalysisContext? from, TypeAnalysisContext? to)
++    {
++        if (from == null || to == null || from.FullName == to.FullName) return false;
++        if (from.FullName == "System.__Canon") return !to.IsValueType;
++        if (from is not GenericInstanceTypeAnalysisContext a || to is not GenericInstanceTypeAnalysisContext b
++            || a.GenericType.FullName != b.GenericType.FullName || a.GenericArguments.Count != b.GenericArguments.Count)
++            return false;
++        var changed = false;
++        for (var index = 0; index < a.GenericArguments.Count; index++)
++        {
++            if (a.GenericArguments[index].FullName == b.GenericArguments[index].FullName) continue;
++            if (!CanRefine(a.GenericArguments[index], b.GenericArguments[index])) return false;
++            changed = true;
++        }
++        return changed;
++    }
++
++    private static bool RefineCanonicalReferences(MethodAnalysisContext method)
++    {
++        var changed = false;
++        bool Refine(LocalVariable local, TypeAnalysisContext? expected)
++        {
++            if (!CanRefine(local.Type, expected)) return false;
++            local.Type = expected;
++            return true;
++        }
++        foreach (var instruction in method.ControlFlowGraph!.Instructions)
++        {
++            if (instruction is { OpCode: OpCode.Move, Operands: [FieldReference field, LocalVariable stored] })
++                changed |= Refine(stored, field.Field.FieldType);
++            else if (instruction is { OpCode: OpCode.Move, Operands: [LocalVariable destination, LocalVariable source] })
++            {
++                changed |= Refine(destination, source.Type);
++                changed |= Refine(source, destination.Type);
++            }
++            else if (instruction.OpCode == OpCode.Phi && instruction.Operands[0] is LocalVariable phi)
++            {
++                for (var index = 1; index < instruction.Operands.Count; index++)
++                    if (instruction.Operands[index] is LocalVariable input)
++                    {
++                        changed |= Refine(phi, input.Type);
++                        changed |= Refine(input, phi.Type);
++                    }
++            }
++            if (instruction is { OpCode: OpCode.Newobj, Operands: [LocalVariable allocated, var classOperand] }
++                && InstantiatedType(classOperand) is { } initialType && CanRefine(initialType, allocated.Type))
++            {
++                instruction.SetOperand(1, allocated.Type!);
++                changed = true;
++            }
++            if (!instruction.IsCall || instruction.Operands[0] is not ConcreteGenericMethodAnalysisContext called
++                || called.IsStatic || called.DeclaringType is not GenericInstanceTypeAnalysisContext owner) continue;
++            var receiverIndex = instruction.OpCode == OpCode.Call ? 2 : 1;
++            if (receiverIndex >= instruction.Operands.Count) continue;
++            var receiverType = instruction.Operands[receiverIndex] switch
++            {
++                LocalVariable local => local.Type,
++                AddressOf { Target: LocalVariable local } => local.Type,
++                _ => null
++            };
++            if (receiverType is not GenericInstanceTypeAnalysisContext concrete || !CanRefine(owner, concrete)) continue;
++            var rebound = new ConcreteGenericMethodAnalysisContext(called.BaseMethodContext,
++                concrete.GenericArguments, called.MethodGenericParameters);
++            instruction.SetOperand(0, rebound);
++            if (instruction.OpCode == OpCode.Call && instruction.Operands[1] is LocalVariable result)
++                changed |= Refine(result, rebound.ReturnType);
++            changed = true;
++        }
++        return changed;
++    }
++
+     // A type-metadata global load (Move local, typeof(T)) puts the runtime class pointer for T into
+     // the local - an Il2CppClass*, not an instance of T. That is known exactly from the instruction,
+     // so it is seeded as ground truth (overriding any prior guess) before the inference fixpoint,
+@@ -386,6 +462,8 @@ public static class LocalVariables
      private static bool PropagateStaticFieldStorage(MethodAnalysisContext method)
      {
          var staticFieldsOffset = method.AppContext.Binary.is32Bit ? StaticFieldsOffset32 : StaticFieldsOffset64;

@@ -670,7 +670,7 @@ index 0ba9188..ff15b6e 100644
                          // unconditional branch out of the method is a tail call
                          AddCallAt(target);
 diff --git a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
-index d47abce..b781353 100644
+index d47abce..37adb1c 100644
 --- a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 +++ b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 @@ -70,7 +70,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
@@ -682,9 +682,18 @@ index d47abce..b781353 100644
  
      public List<ParameterAnalysisContext> Parameters = [];
  
-@@ -407,6 +407,12 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+@@ -406,7 +406,21 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+ 
          InterfaceDispatchRecovery.Run(this);
  
++        // An unused native MethodInfo register is not a source argument. Drop
++        // known trailing operands while still in SSA, so their dead phis cannot
++        // assign a string pointer into a boolean local on another call path.
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary)
++        {
++            CallArgumentTrimmer.Run(this);
++            DeadCodeEliminator.Run(this);
++        }
          LocalVariables.ResolveTypesAndFields(this);
 +        if (StringSlotLoadRecovery.Run(this))
 +        {
@@ -695,7 +704,16 @@ index d47abce..b781353 100644
  
          // Needs the MethodInfo* receivers typed, so runs after resolution unlike the class-init guards
          MetadataInitGuardRemover.RunRgctx(this);
-@@ -433,6 +439,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+@@ -416,6 +430,8 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+         // Needs type resolved for delegate locals
+         DelegateInvokeRecovery.Run(this);
+         BooleanFlagSimplifier.Run(this);
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary)
++            CallArgumentTrimmer.Run(this);
+         DeadCodeEliminator.Run(this);
+ 
+         // Copy/constant propagation belongs in SSA, where one definition dominates all uses and phis
+@@ -433,6 +449,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
  
          // Phi removal leaves a copy per merged version, most of which can share one local
          CopyCoalescer.Run(this);
@@ -703,7 +721,7 @@ index d47abce..b781353 100644
  
          // Now out of SSA: clean up the per-edge copies that phi removal introduced (a local can have
          // several definitions merging at a join here, so this pass propagates conservatively), then
-@@ -460,6 +467,17 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+@@ -460,6 +477,17 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
          LocalVariables.RemoveUnused(this);
      }
  

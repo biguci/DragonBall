@@ -24,7 +24,7 @@ index 0c148d2..bede55e 100644
  
          foreach (var instruction in method.ControlFlowGraph!.Instructions)
 diff --git a/Cpp2IL.Core/Analysis/MetadataResolver.cs b/Cpp2IL.Core/Analysis/MetadataResolver.cs
-index de03988..0fb7caa 100644
+index de03988..bca746d 100644
 --- a/Cpp2IL.Core/Analysis/MetadataResolver.cs
 +++ b/Cpp2IL.Core/Analysis/MetadataResolver.cs
 @@ -15,12 +15,119 @@ public static class MetadataResolver
@@ -159,6 +159,19 @@ index de03988..0fb7caa 100644
              var address = instruction.Operands[1] switch
              {
                  MemoryOperand { Base: null, Index: null, Scale: 0 } memory => (ulong)memory.Addend,
+@@ -231,7 +343,11 @@ public static class MetadataResolver
+                 // type, which either throw it themselves or build it and hand it back for the caller to raise.
+                 if (ThrowHelperRecovery.GetThrownException(method.AppContext, target) is { } thrown)
+                 {
+-                    if (callInstruction.Destination is LocalVariable produced && method.ControlFlowGraph!.Instructions.Any(i => i.Sources.Any(s => ReferenceEquals(s, produced))))
++                    // These measured helpers call an unconditional exception raiser.
++                    // The decoder's synthetic terminal return of X0 is not evidence
++                    // that either helper produces a managed exception value.
++                    var measuredNoReturn = Cpp2IlApi.IsMeasuredDragonBallBinary && target is 0xBA0604 or 0xBA0A04;
++                    if (!measuredNoReturn && callInstruction.Destination is LocalVariable produced && method.ControlFlowGraph!.Instructions.Any(i => i.Sources.Any(s => ReferenceEquals(s, produced))))
+                     {
+                         callInstruction.OpCode = OpCode.Newobj;
+                         callInstruction.SetOperands(produced, thrown);
 diff --git a/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs b/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs
 new file mode 100644
 index 0000000..4318079

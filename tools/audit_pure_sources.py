@@ -37,7 +37,8 @@ def main():
     decoder = Cs(CS_ARCH_ARM64, CS_MODE_ARM)
     decoder.detail = True
     names = {'PatrolTask15', 'OriginalCocosTransform', 'OriginalCombatGeometry', 'OriginalMail14', 'OriginalFusionRules14',
-             'OriginalCombatRoles13', 'OriginalUiLayout142', 'OriginalBuildProfile14', 'OriginalBuildProfile14+Settings'}
+             'OriginalCombatRoles13', 'OriginalUiLayout142', 'OriginalBuildProfile14', 'OriginalBuildProfile14+Settings',
+             'OriginalBattleSettlement'}
     methods = json.loads((ROOT / 'reports/native-methods.json').read_text())
     evidence = []
     for method in methods:
@@ -68,13 +69,17 @@ def main():
     source = (ROOT / 'RecoveredUnity/Assets/Scripts/Assembly-CSharp/OriginalTasks12.cs').read_text()
     declared = {name: int(value) for name, value in re.findall(r'public const int (\w+) = (\d+);', source)}
     assert constants == declared and len(constants) == 25 and not task.MethodList
+    settlement_delays = struct.unpack('<ff', read_va(0x4EF4A0, 8))
+    assert settlement_delays == (struct.unpack('<f', struct.pack('<f', 3.8))[0],
+                                 struct.unpack('<f', struct.pack('<f', 2.2))[0])
     result = {'native_sha256': digest, 'methods': evidence, 'math_imports': imports,
+              'battle_settlement_delays': {'win': settlement_delays[0], 'lose': settlement_delays[1]},
               'readonly_constants': {hex(a): struct.unpack(fmt, read_va(a, size))[0] for a, fmt, size in
                  [(0x4EFB48, '<d', 8), (0x4EF8F8, '<d', 8), (0x4EFB08, '<d', 8), (0x4EF064, '<f', 4),
                   (0x4EEFDC, '<f', 4), (0x4EF22C, '<f', 4)]},
               'task_constants_verified_against_metadata': constants, 'unity_or_device_execution': False}
     (ROOT / 'reports/pure-source-evidence.json').write_text(json.dumps(result, indent=2), encoding='utf-8')
-    print(f'Verified {len(evidence)} native function bodies, 2 math imports, 6 readonly literals and all 25 task constants')
+    print(f'Verified {len(evidence)} native function bodies, 2 math imports, 6 readonly literals, 2 settlement delays and all 25 task constants')
 
 
 if __name__ == '__main__':

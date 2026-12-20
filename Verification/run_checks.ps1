@@ -31,6 +31,10 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Pure native-derived compilation failed: $LASTEXITCODE" }
     & '.\.local\PureNativeChecks.exe'
     if ($LASTEXITCODE -ne 0) { throw "Pure native-derived checks failed: $LASTEXITCODE" }
+    & $compiler /nologo /target:exe '/out:.local\SettlementChecks.exe' (Join-Path $source_root 'OriginalBattleSettlement.cs') 'Verification\SettlementChecks.cs'
+    if ($LASTEXITCODE -ne 0) { throw "Battle settlement compilation failed: $LASTEXITCODE" }
+    & '.\.local\SettlementChecks.exe'
+    if ($LASTEXITCODE -ne 0) { throw "Battle settlement checks failed: $LASTEXITCODE" }
 } finally {
     Pop-Location
 }

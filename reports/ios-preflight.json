@@ -1,7 +1,7 @@
 {
   "ready_for_ios_build": false,
   "blockers": [
-    "36 referenced managed script classes are not restored",
+    "35 referenced managed script classes are not restored",
     "Gameplay body restoration is not complete or reviewed"
   ],
   "missing_managed_script_classes": [
@@ -10,7 +10,6 @@
     "OriginalBattle",
     "OriginalBattleEffects15",
     "OriginalBattleInput14",
-    "OriginalBattleSettlement",
     "OriginalBmText",
     "OriginalCombatData",
     "OriginalCustom92",

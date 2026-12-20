@@ -1,0 +1,74 @@
+{
+  "tool_build_run": 50577852595,
+  "tool_build_commit": "c8d1891e16bc779ee8dec2f7dfe6bd5f30ddda05",
+  "tool_artifact": 17346043605,
+  "tool_artifact_sha256": "78abdcdcb44f13ea23a4f2d2438a75738ce07235c78aba9e8323775bf40b988f",
+  "native_recovery_exits": {
+    "OriginalOnlyNavigation": 0,
+    "OriginalBattle": 0
+  },
+  "ilspy_exits": {
+    "OriginalOnlyNavigation": 0,
+    "OriginalBattle": 0
+  },
+  "previous_ilspy_navigation_exit": 70,
+  "grid_callbacks_now_have_real_delegate_tail_returns": true,
+  "diagnostic_counts": {
+    "OriginalOnlyNavigation": {
+      "before": 12441,
+      "after": 12190
+    },
+    "OriginalBattle": {
+      "before": 2260,
+      "after": 2248
+    },
+    "BuildGrid_after": 35
+  },
+  "grid_cpp2il_successes": 2752,
+  "grid_cpp2il_total": 2753,
+  "known_skipped_method": "OriginalOnlyNavigation.StaminaTick9: stack state not settling",
+  "grid_manual_source": {
+    "root_methods": [
+      "BuildGrid",
+      "KeepScroll113"
+    ],
+    "native_callbacks": 5,
+    "contract_compile_exit": 0,
+    "actual_unity_rendering_verified": false,
+    "slot_image_alpha": 0.004,
+    "restores_scroll_only_with_same_layout_count_and_columns": true
+  },
+  "battle_manual_source": {
+    "root_members": 14,
+    "unit_constructor": true,
+    "contract_compile_exit": 0,
+    "not_complete": "Main battle update, damage/skills/animation/FX and full constructor remain unrecovered."
+  },
+  "sources": [
+    {
+      "path": "RecoverySources/OriginalOnlyNavigation/OriginalOnlyNavigation.Grid.cs",
+      "sha256": "0e2da69526f0f5c0257843bc30cab8d8881c596e7a0cb1920da71627235c5f0a"
+    },
+    {
+      "path": "RecoverySources/OriginalOnlyNavigation/OriginalOnlyNavigation.Scroll.cs",
+      "sha256": "4faefaec20970ce77cb5725e1e62fa3a970a77db243674786fbb8fef4aaa9b0e"
+    },
+    {
+      "path": "RecoverySources/OriginalBattle/OriginalBattle.State.cs",
+      "sha256": "c07659027f7f92d0f29280548a2cb8e6d7b0a4147e77c2f3f7295596d2b87ccc"
+    },
+    {
+      "path": "RecoverySources/OriginalBattle/OriginalBattle.Unit.cs",
+      "sha256": "8d13fdb4b05cd1f7ce62d6786a3b267755ebeda42a979609dd6ceb7948b50b1b"
+    }
+  ],
+  "runtime_classes_implemented": 19,
+  "missing_managed_classes": 35,
+  "gameplay_verified": false,
+  "ipa_built": false,
+  "limits": [
+    "Diagnostic reduction is not functional recovery.",
+    "Metadata DLLs were used for API compile checks only; they are not runtime implementations.",
+    "Clean Grid and Battle partial sources stay outside Unity Assets."
+  ]
+}

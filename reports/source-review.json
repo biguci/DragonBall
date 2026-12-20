@@ -17,7 +17,8 @@
     "OriginalFusionRules14",
     "OriginalCombatRoles13",
     "OriginalUiLayout142",
-    "OriginalBuildProfile14"
+    "OriginalBuildProfile14",
+    "OriginalBattleSettlement"
   ],
   "remaining": "OriginalOnlyNavigation, OriginalBattle, OriginalState and other required classes are not restored",
   "ported_offline_classes": [
@@ -39,6 +40,24 @@
         "TTRTSession"
       ],
       "evidence": "reports/native-recovery/original-state-review.json"
+    },
+    "OriginalOnlyNavigation": {
+      "path": "RecoverySources/OriginalOnlyNavigation",
+      "root_methods_implemented": [
+        "BuildGrid",
+        "KeepScroll113"
+      ],
+      "native_closure_bodies_reconstructed": 5,
+      "api_contract_compile_exit": 0,
+      "integrated_in_runtime": false,
+      "renderer_runtime_verified": false
+    },
+    "OriginalBattle": {
+      "path": "RecoverySources/OriginalBattle",
+      "root_native_members": 14,
+      "unit_schema_and_constructor": true,
+      "api_contract_compile_exit": 0,
+      "integrated_in_runtime": false
     }
   }
 }

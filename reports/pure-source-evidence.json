@@ -2,6 +2,281 @@
   "native_sha256": "2d2919ac46e667606eeb53570892151eef15b40e714bb5bd7559bd5c99d01e17",
   "methods": [
     {
+      "owner": "OriginalBattleSettlement",
+      "method": "get_Armed",
+      "RVA": 15029704,
+      "Offset": 15013320,
+      "Length": 8,
+      "native_sha256": "0e6de766d449fe554507239b6a7ad2c85106a33b67dea05075aa7cbb025dafb1",
+      "instructions": [
+        "E555C8: ldrb w0, [x0, #0x10]",
+        "E555CC: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "set_Armed",
+      "RVA": 15029712,
+      "Offset": 15013328,
+      "Length": 8,
+      "native_sha256": "709cfdb8cf8d9450da9e4670be6dc5bfcac51de1622affd99c00972c01312f6a",
+      "instructions": [
+        "E555D0: strb w1, [x0, #0x10]",
+        "E555D4: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "get_Resolving",
+      "RVA": 15029720,
+      "Offset": 15013336,
+      "Length": 8,
+      "native_sha256": "c9b2a0cdb85008af6a1f71226c45150e8385985933292dba021cda789b207e1c",
+      "instructions": [
+        "E555D8: ldrb w0, [x0, #0x11]",
+        "E555DC: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "set_Resolving",
+      "RVA": 15029728,
+      "Offset": 15013344,
+      "Length": 8,
+      "native_sha256": "7f4368e283de9fc30245506c4598edd5efe5c1ae0a937cd908391bc437836d97",
+      "instructions": [
+        "E555E0: strb w1, [x0, #0x11]",
+        "E555E4: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "get_Completed",
+      "RVA": 15029736,
+      "Offset": 15013352,
+      "Length": 8,
+      "native_sha256": "2b282cc809178c9ba8e2e83bec2cf6617cb0e3e7fa25de4e0c910e141c09494d",
+      "instructions": [
+        "E555E8: ldrb w0, [x0, #0x12]",
+        "E555EC: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "set_Completed",
+      "RVA": 15029744,
+      "Offset": 15013360,
+      "Length": 8,
+      "native_sha256": "7e35cbbbac831aa9539f9d5e822b13406f94b2da142c12247226e30367428d17",
+      "instructions": [
+        "E555F0: strb w1, [x0, #0x12]",
+        "E555F4: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "get_Won",
+      "RVA": 15029752,
+      "Offset": 15013368,
+      "Length": 8,
+      "native_sha256": "b03374b6ce48b909a344ad2f65d0ae641dabfb1bcbab96e16d8785481c3bfdb2",
+      "instructions": [
+        "E555F8: ldrb w0, [x0, #0x13]",
+        "E555FC: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "set_Won",
+      "RVA": 15029760,
+      "Offset": 15013376,
+      "Length": 8,
+      "native_sha256": "adeb719e475fe84b61d94597a1a8235f8ae0330a05bc47bf0758041e60ce52c7",
+      "instructions": [
+        "E55600: strb w1, [x0, #0x13]",
+        "E55604: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "get_DamageEvents",
+      "RVA": 15029768,
+      "Offset": 15013384,
+      "Length": 8,
+      "native_sha256": "ca9be5891608b757b7bc8d84905b452237de4af4115e73ad7cd6348b92859bf1",
+      "instructions": [
+        "E55608: ldr w0, [x0, #0x14]",
+        "E5560C: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "set_DamageEvents",
+      "RVA": 15029776,
+      "Offset": 15013392,
+      "Length": 8,
+      "native_sha256": "cf9ba67002cd8d3271068d0d8dcf883aea02f0e4e521c63f5083025bd8dfb1aa",
+      "instructions": [
+        "E55610: str w1, [x0, #0x14]",
+        "E55614: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "get_Elapsed",
+      "RVA": 15029784,
+      "Offset": 15013400,
+      "Length": 8,
+      "native_sha256": "0108b04079759d744f2a765f2891f8a9005c61d7a18a94d0391a40b6ae5a9aab",
+      "instructions": [
+        "E55618: ldr s0, [x0, #0x18]",
+        "E5561C: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "set_Elapsed",
+      "RVA": 15029792,
+      "Offset": 15013408,
+      "Length": 8,
+      "native_sha256": "06be03699aef771aa0a1d76c38301c3a9ce2864a246a8c0295924a81ac02b792",
+      "instructions": [
+        "E55620: str s0, [x0, #0x18]",
+        "E55624: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "Arm",
+      "RVA": 15029800,
+      "Offset": 15013416,
+      "Length": 32,
+      "native_sha256": "7afb8bc51ccda34bc70aafce252e306ed3e9aea507126d132b9b418e435c92f6",
+      "instructions": [
+        "E55628: cmp w1, #0",
+        "E5562C: mov x8, x0",
+        "E55630: str xzr, [x0, #0x10]",
+        "E55634: ccmp w2, #0, #4, gt",
+        "E55638: str wzr, [x8, #0x18]",
+        "E5563C: cset w0, gt",
+        "E55640: strb w0, [x8, #0x10]",
+        "E55644: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "RegisterDamage",
+      "RVA": 15029844,
+      "Offset": 15013460,
+      "Length": 44,
+      "native_sha256": "f78d0c1381a2a7aacea10ff06549b1603b70da520cbe130408eabf742c7eb1f7",
+      "instructions": [
+        "E55654: ldrb w8, [x0, #0x10]",
+        "E55658: cbz w8, #0xe55664",
+        "E5565C: ldrb w8, [x0, #0x11]",
+        "E55660: cbz w8, #0xe55668",
+        "E55664: ret ",
+        "E55668: ldrb w8, [x0, #0x12]",
+        "E5566C: cbnz w8, #0xe55664",
+        "E55670: ldr w8, [x0, #0x14]",
+        "E55674: add w8, w8, #1",
+        "E55678: str w8, [x0, #0x14]",
+        "E5567C: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "TryResolve",
+      "RVA": 15029888,
+      "Offset": 15013504,
+      "Length": 72,
+      "native_sha256": "dfb47997ee133e28e020b0ad70adcbc9f6f110438871a0c9b92d96297ca0169d",
+      "instructions": [
+        "E55680: ldrb w8, [x0, #0x10]",
+        "E55684: cbz w8, #0xe5569c",
+        "E55688: ldrb w8, [x0, #0x11]",
+        "E5568C: cbnz w8, #0xe55698",
+        "E55690: ldrb w8, [x0, #0x12]",
+        "E55694: cbz w8, #0xe556a4",
+        "E55698: mov w8, wzr",
+        "E5569C: mov w0, w8",
+        "E556A0: ret ",
+        "E556A4: tbz w1, #0, #0xe556b0",
+        "E556A8: ldr w8, [x0, #0x14]",
+        "E556AC: cbz w8, #0xe5569c",
+        "E556B0: and w9, w1, #1",
+        "E556B4: mov w8, #1",
+        "E556B8: str wzr, [x0, #0x18]",
+        "E556BC: strb w9, [x0, #0x13]",
+        "E556C0: strb w8, [x0, #0x11]",
+        "E556C4: b #0xe5569c"
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "Advance",
+      "RVA": 15029960,
+      "Offset": 15013576,
+      "Length": 116,
+      "native_sha256": "a26e1610f3eebf7af78e7fa222c5adfd248b738f8d37e729e27c0bcb293b8d90",
+      "instructions": [
+        "E556C8: ldrb w8, [x0, #0x11]",
+        "E556CC: cbz w8, #0xe55734",
+        "E556D0: fcmp s0, #0.0",
+        "E556D4: mov w8, wzr",
+        "E556D8: b.ls #0xe55734",
+        "E556DC: ldrb w9, [x0, #0x12]",
+        "E556E0: cbnz w9, #0xe55734",
+        "E556E4: fmov w8, s0",
+        "E556E8: ubfx w8, w8, #0x17, #8",
+        "E556EC: cmp w8, #0xfe",
+        "E556F0: b.hi #0xe55720",
+        "E556F4: ldr s1, [x0, #0x18]",
+        "E556F8: ldrb w8, [x0, #0x13]",
+        "E556FC: adrp x9, #0x4ef000",
+        "E55700: add x9, x9, #0x4a0",
+        "E55704: fadd s0, s1, s0",
+        "E55708: cmp w8, #0",
+        "E5570C: cset w8, eq",
+        "E55710: ldr s1, [x9, w8, uxtw #2]",
+        "E55714: fcmp s0, s1",
+        "E55718: str s0, [x0, #0x18]",
+        "E5571C: b.pl #0xe55728",
+        "E55720: mov w8, wzr",
+        "E55724: b #0xe55734",
+        "E55728: mov w8, #0x100",
+        "E5572C: sturh w8, [x0, #0x11]",
+        "E55730: mov w8, #1",
+        "E55734: mov w0, w8",
+        "E55738: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": "Cancel",
+      "RVA": 15029832,
+      "Offset": 15013448,
+      "Length": 12,
+      "native_sha256": "24a673afc4ae0c2712b2f346132f11472d2fc36b3ed9c01de67cf087b22822b9",
+      "instructions": [
+        "E55648: str wzr, [x0, #0x18]",
+        "E5564C: str xzr, [x0, #0x10]",
+        "E55650: ret "
+      ]
+    },
+    {
+      "owner": "OriginalBattleSettlement",
+      "method": ".ctor",
+      "RVA": 15030076,
+      "Offset": 15013692,
+      "Length": 8,
+      "native_sha256": "2368cf0f72346e96cac1ae9ac8d89df8269f4adc1ab28fb1138571b11de26059",
+      "instructions": [
+        "E5573C: mov x1, xzr",
+        "E55740: b #0x18c31cc"
+      ]
+    },
+    {
       "owner": "OriginalBuildProfile14",
       "method": "get_Current",
       "RVA": 15034944,
@@ -1114,6 +1389,10 @@
   "math_imports": {
     "0x1cc8400": "sincos",
     "0x1cc8410": "atan2"
+  },
+  "battle_settlement_delays": {
+    "win": 3.799999952316284,
+    "lose": 2.200000047683716
   },
   "readonly_constants": {
     "0x4efb48": 3.141592653589793,

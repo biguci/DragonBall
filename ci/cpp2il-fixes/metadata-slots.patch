@@ -491,8 +491,30 @@ index 7a0476d..a655b8a 100644
          InitializeResolvedAddresses();
      }
  
+diff --git a/Cpp2IL.Core/IlGenerator.cs b/Cpp2IL.Core/IlGenerator.cs
+index 8562038..a3acfd2 100644
+--- a/Cpp2IL.Core/IlGenerator.cs
++++ b/Cpp2IL.Core/IlGenerator.cs
+@@ -288,6 +288,17 @@ public static class IlGenerator
+                 break;
+ 
+             case OpCode.Move:
++                // A typed zero value for a generic struct is its default value,
++                // not an integer-to-struct conversion. This is IL emission only;
++                // it does not resolve unknown layouts or native stack aliases.
++                if (Cpp2IlApi.IsMeasuredDragonBallBinary
++                    && instruction.Operands is [LocalVariable { Type: GenericInstanceTypeAnalysisContext { IsValueType: true } zeroType } zeroLocal, Immediate { Value: 0 }]
++                    && locals.TryGetValue(zeroLocal, out var zeroSlot))
++                {
++                    instructions.Add(CilOpCodes.Ldloca, zeroSlot);
++                    instructions.Add(CilOpCodes.Initobj, zeroType.ToTypeSignature().ToTypeDefOrRef());
++                    break;
++                }
+                 if (instruction.Operands[0] is FieldReference field) // stfld takes instance before value so LoadOperand StoreToOperand doesn't work
+                 {
+                     if (!field.Field.IsStatic)
 diff --git a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
-index 0ba9188..e2c9169 100644
+index 0ba9188..89ebdb4 100644
 --- a/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 +++ b/Cpp2IL.Core/InstructionSets/NewArmV8InstructionSet.cs
 @@ -5,6 +5,7 @@ using Disarm;
@@ -583,7 +605,7 @@ index 0ba9188..e2c9169 100644
      private void ConvertInstructionStatement(Arm64Instruction instruction, List<Instruction> instructions, List<ulong> addresses, MethodAnalysisContext context)
      {
          var address = instruction.Address;
-@@ -226,9 +283,16 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -226,14 +283,36 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                      }
                  }
  
@@ -601,7 +623,27 @@ index 0ba9188..e2c9169 100644
  
                  call.AddOperands(CallingConventions.ResolveForManaged(ctx));
              }
-@@ -280,7 +344,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+             else
+             {
++                // These two shared native entries are exactly RET X30 in the
++                // measured image. Preserve X0 (an identity return is possible),
++                // instead of inventing an unknown call that clobbers it.
++                if (Cpp2IlApi.IsMeasuredDragonBallBinary && target is 0x1261ABC or 0x1281B44)
++                {
++                    var raw = (int)context.AppContext.Binary.MapVirtualAddressToRaw(target);
++                    var bytes = context.AppContext.Binary.GetRawBinaryContent();
++                    if (raw >= 0 && raw <= bytes.Length - 4
++                        && bytes[raw] == 0xC0 && bytes[raw + 1] == 0x03
++                        && bytes[raw + 2] == 0x5F && bytes[raw + 3] == 0xD6)
++                    {
++                        Add(address, OpCode.Move, new Register(null, "X0"), new Register(null, "X0"));
++                        return;
++                    }
++                }
+                 // Not a managed method, so we don't know its signature, preserve all argument registers
+                 var call = Add(address, OpCode.Call, Imm(target), new Register(null, "X0"));
+                 call.AddOperands(CallingConventions.ResolveForUnmanaged(context.AppContext, target));
+@@ -280,7 +359,10 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                  return new MemoryOperand(Reg(baseReg), Reg(instruction.MemAddendReg), offset, 1 << instruction.MemExtendOrShiftAmount);
  
              // a load through a register holding an ADRP page address is really an absolute load
@@ -613,7 +655,7 @@ index 0ba9188..e2c9169 100644
                  return new MemoryOperand(addend: (long)page + offset);
  
              return new MemoryOperand(Reg(baseReg), addend: offset);
-@@ -776,7 +843,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
+@@ -776,7 +858,8 @@ public class NewArmV8InstructionSet : Cpp2IlInstructionSet
                          break;
                      }
  

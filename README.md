@@ -1,6 +1,6 @@
 # DragonBall — khôi phục project iOS offline
 
-**Repo đã public; đủ Resources và 16 lớp C# đã khôi phục. Còn 38 lớp tham chiếu thiếu; chưa có game build được hoặc IPA.**
+**Chưa có IPA DragonBall chơi được. Project có 18 lớp đã có implementation, còn 36 lớp tham chiếu thiếu. Unity đã tải được đủ Resources; đường Windows → Mac → IPA đã kiểm chứng bằng project thử riêng.**
 
 APK nguồn: `DRAGONBALL.apk`, 492.466.263 byte, Unity `6000.6.7f1`, IL2CPP metadata `108`.
 SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
@@ -8,6 +8,8 @@ SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
 ## Source đã khôi phục
 
 - Scene thật: `RecoveredUnity/Assets/Scenes/LLNT_ORIGINAL_CLEAN_V14_1.unity`.
+- `OriginalBuildProfile14`: đọc/cached JSON cấu hình, defaults đã so với getter và constructor ARM64.
+- `TTRTRes`: provider iOS offline giữ API công khai, đọc Resources đã đóng gói; không tải bản vá mạng.
 - `OriginalBattleLua15`: cầu nối MoonSharp, công thức, hồi MP và vòng đời kỹ năng.
 - `OriginalCombatRules`: ba mảng vị trí đội hình, đọc trực tiếp từ native.
 - `OriginalLayout`, `OriginalNode`, `OriginalMailAttachment14`, `OriginalSummon141`,
@@ -22,7 +24,8 @@ SHA-256: `9f7f585c19892f271f5a7881ffbe71dc401f242952a719e9a0c93fd506d7fc9c`.
 - Project có đủ 8.771/8.771 đường dẫn Resources từ 8.777 serialized file; container phiên bản 23
   được chuyển sang 22 sau khi so sánh payload, type ID và external-reference paths.
 - Ba shader UI được dựng lại từ các variant GLES gốc, không dùng shader rỗng của exporter.
-  20/20 entry point HLSL biên dịch bằng Windows D3DCompiler; chưa kiểm tra Unity/Metal.
+  Cả ba đã qua Unity iOS/Metal với 20 chương trình unique trong project kiểm tra.
+  HLSL riêng cũng đạt 20/20 entry point bằng Windows D3DCompiler; chưa kiểm tra hình render iPhone.
 
 Các script gameplay rỗng do AssetRipper sinh ra không được đưa vào project.
 `reports/native-recovery/*.cs.txt` chỉ là tham chiếu decompile lỗi, không phải source build.
@@ -54,18 +57,19 @@ python tools/check_combat_lua.py
 python tools/preflight_ios.py
 ```
 
-- MS .NET Framework C# compiler: biên dịch 16 lớp C# trong các executable kiểm tra thành công.
-- Hình học, xoay, tuần tra, thư và ghép nguyên liệu: **54/54** trường hợp đạt.
-- `tools/audit_pure_sources.py`: so mã ARM64 của 13 hàm, hai import toán học, sáu literal và 25 hằng task với artifact gốc.
-- MoonSharp 2.0.0.0: **21/21 kiểm tra đạt**, gồm công thức và begin/end của kỹ năng.
-- Vị trí đội hình: đủ **15 Vector2** và hành vi tạo array mới mỗi lần đều đạt.
-- Lua nguyên bản: **263/263** không lỗi cú pháp; kiểm tra công thức runtime bằng Lupa: **9/9** đạt.
-- `actionlint v1.7.12`: workflow hợp lệ, exit code `0`.
-- `preflight_ios.py`: exit code **2**, đúng với project chưa hoàn tất:
-  **38 lớp MonoScript** chưa được khôi phục; **0 đường dẫn Resources còn thiếu**.
+- .NET Framework: 16 lớp không phụ thuộc API Unity được biên dịch trong các executable kiểm tra.
+- MoonSharp: **21/21**; đội hình: **15 Vector2** và array mới; dữ liệu/toán/hình học: **54/54** đạt.
+- Đối chiếu APK: **15 hàm native**, hai import toán, sáu literal và 25 hằng task.
+- Unity `6000.6.7f1` thật: **18 lớp runtime** và Editor script biên dịch được; provider offline và build profile đã kiểm tra bằng dữ liệu thật.
+- Unity tải được **8.771/8.771 Resources**, không sprite nào thiếu texture, không ghi nhận lỗi asset. Audit trả **2** vì scene thiếu script khởi động, không phải vì lỗi C# hoặc asset.
+- `OriginalState.Key`: 6 kiểm tra; `Current`: 9 kiểm tra; `Save`: 6 kiểm tra. Đây là thân hàm/getter thực đã decompile, được biên dịch trong fixtures riêng. Các cộng tác viên như `Load`/`PlayerPrefs` là test double; chưa khôi phục toàn bộ `OriginalState`.
+- Ba shader thật đã biên dịch cho **iOS/Metal**; báo cáo `reports/windows-metal-capability.json`.
+- Lua: **263/263** không lỗi cú pháp; công thức Lupa: **9/9** đạt.
+- `actionlint v1.7.12`: workflow hợp lệ.
+- `preflight_ios.py`: exit **2**, còn **36 lớp MonoScript** và toàn bộ gameplay chưa review đủ.
 
-Kiểm tra C# là thực thi .NET/MoonSharp độc lập, chưa phải Unity Editor hoặc iPhone.
-Vector2 fixture nằm ngoài `Assets` và chỉ mô hình hóa lưu trữ hai float.
+`reports/unity-project-audit.json` ghi kết quả project thật, khác với project chỉ kiểm tra toolchain.
+Chưa chạy gameplay hoặc kiểm tra trên iPhone.
 
 ## Trạng thái còn chặn game
 
@@ -74,18 +78,18 @@ implementation của nó chưa được khôi phục. `OriginalBattle`, `Origina
 cần thiết khác cũng chưa đủ. Các lớp dữ liệu và bridge đã khôi phục không thay thế
 những hệ thống này.
 
-Cpp2IL tạo được IL phục vụ phân tích nhưng còn lệnh `NoteDecompilerIssue`, kiểu sai và
-tham chiếu native chưa giải. Bản vá nâng giới hạn static constructor của
-`OriginalOnlyNavigation` từ 30.000 lên 300.000 byte để phân tích hàm dài 66.416 byte.
-Đầu ra giải mã chưa đủ đúng để dùng làm gameplay.
+Cpp2IL còn generic sharing, stack aggregate, EH và lệnh native chưa chuyển đúng. Bản vá
+được giới hạn theo SHA-256 binary đo được. Phiên bản v9 xử lý cả nested methods:
+`OriginalState` còn 203 `NoteDecompilerIssue`, `OriginalBattle` 2.260 và
+`OriginalOnlyNavigation` 12.441. Đây là số đánh dấu chẩn đoán, không phải số lỗi compiler
+hoặc phần trăm gameplay hoàn tất. ILSpy vẫn trả **70** ở `OriginalOnlyNavigation.BuildGrid`.
+DLL phân tích không được dùng làm dependency runtime.
 
-`ci/cpp2il-fixes/metadata-slots.patch` bổ sung indirect metadata, address folding,
-GC barrier/boxing và static field offset chỉ cho SHA-256 native đã đo. Cpp2IL vá được
-build thành công trên Actions. Chạy riêng `OriginalState` xử lý 53 hàm, exit 0, nhưng
-ILSpy vẫn có 339 `NoteDecompilerIssue`: con số "100% decompiled" của Cpp2IL không
-có nghĩa source hoàn chỉnh. Các DLL phân tích và stub không nằm trong Unity Assets.
-`OriginalBattle` còn 2.454 lỗi đánh dấu; `OriginalOnlyNavigation` còn 10.946.
-Đầu ra cả ba type được lưu tại `reports/native-recovery/*.diagnostic.cs.txt`.
+Đã sửa shared string-slot loads, ARM64 return buffer, generic reference refinement,
+no-return exception helpers, các entry RET đã kiểm chứng, FABS và lỗi SSA xóa khởi tạo
+local được lấy địa chỉ. Getter `OriginalState.Current` hết cast chuỗi thành bool;
+`Save` dùng đúng giá trị `DateTime.Now` thay vì `default(DateTime)`.
+Các phần đã review ở `reports/native-recovery/reviewed/`; bản chẩn đoán đầy đủ ở `v9/`.
 
 Chỉ mục metadata dùng tên đầy đủ của type lồng nhau, tránh gộp các lớp compiler-generated:
 **793 type / 3.959 method** trong `Assembly-CSharp`. Tất cả địa chỉ native hiện có
@@ -93,32 +97,36 @@ Chỉ mục metadata dùng tên đầy đủ của type lồng nhau, tránh gộ
 
 ## Build qua GitHub Actions
 
-`.github/workflows/ios-offline.yml` có ba job:
+License hiện tại hoạt động trên Windows. Nhập cùng file trên macOS qua Editor hoặc CLI
+vẫn bị Unity từ chối `Code 400: TimeStamp validation failed`; đồng hồ khớp máy chủ
+trong một giây. Không sửa file license hoặc đồng hồ. Kết quả được lưu trong
+`reports/unity-license-macos-cli.json`.
 
-1. Windows: biên dịch và chạy bộ kiểm tra C#.
-2. Ubuntu: kiểm tra source, scene và Resources còn thiếu; xuất báo cáo trạng thái.
-3. macOS: khi hai job trước đạt, cài Unity 6000.6.7f1 + iOS, kích hoạt license,
-   xuất Xcode project, chạy `xcodebuild`, đóng gói và kiểm tra IPA unsigned.
+Đã kiểm chứng đường build không cần chuyển license:
 
-Installer dùng Unity CLI **1.4.0**, kiểm tra SHA-256 binary theo manifest chính thức,
-changeset Editor **b22767f04f04** và dung lượng đĩa trước khi cài.
-Cài Unity Editor thật trên macOS runner đã thành công trong workflow kiểm tra license riêng.
-Job build cần secret `UNITY_LICENSE` hợp lệ cho máy build. Hiện source preflight chưa đạt,
-repo đã public và workflow đã được push/chạy. Run iOS `50524712125` dừng ở preflight;
-chưa chạy Unity/Xcode cho game. Secret `UNITY_LICENSE` đã được cập nhật trực tiếp từ file license Windows, không đưa vào Git.
-License cần được Unity cấp qua tài khoản và phương thức kích hoạt được hỗ trợ;
-đăng nhập GitHub không tự tạo license Unity.
-Unity Personal kích hoạt bằng đăng nhập Hub theo [hướng dẫn Unity](https://docs.unity.com/en-us/hub/manage-license).
+1. Unity Windows `6000.6.7f1` + iOS xuất Xcode bằng license đang hoạt động trên máy.
+2. `.github/workflows/build-xcode-export.yml` tải Xcode export theo asset ID và SHA-256.
+3. Mac chạy `xcodebuild`, kiểm tra Mach-O/iPhoneOS/UnityFramework và đóng gói IPA unsigned.
 
-[Lượt kiểm tra code đầy đủ mới nhất](https://github.com/biguci/DragonBall/actions/runs/50532979459):
-Windows C#/HLSL đạt; preflight còn 40 lớp, nên job build game bị skip.
-[Biên dịch công cụ khôi phục C# mới](https://github.com/biguci/DragonBall/actions/runs/50533255372) đạt.
-[Kiểm tra license thực trên macOS](https://github.com/biguci/DragonBall/actions/runs/50533146498):
-cài Editor đạt; Unity nhập license trả exit 1, `Code 400 — TimeStamp validation failed`.
-Chưa có project probe chạy thành công. Đây là lỗi đo được; chưa kết luận nguyên nhân là machine binding.
+[Run kiểm tra toolchain thành công](https://github.com/biguci/DragonBall/actions/runs/50572330057)
+đã tạo `CapabilityOnly-NOT-DragonBall-unsigned.ipa` từ scene camera riêng, **không phải game**.
+File đó không đưa vào Downloads. `reports/xcode-capability-ci.json` ghi rõ scope và hash.
+Ba shader thật được kiểm tra riêng sau đó bằng Unity/Metal.
 
-Artifact IPA, khi build thật thành công, mang tên `DragonBall-offline-unsigned.ipa`;
-cần ký trước khi cài lên iPhone. Chưa có artifact này trong repo hoặc trên máy.
+Khi source game hoàn chỉnh, chạy `tools/preflight_ios.py` trước khi gọi
+`BuildIos.Perform` trên Windows. `tools/publish_xcode_export.py` đóng gói bản xuất
+thành draft release input và tự dispatch workflow Mac; công cụ từ chối publish bản
+`restored-game` khi preflight hoặc source review chưa đạt. Workflow cần `contents:write`
+để đọc draft release asset theo quyền GitHub; checkout không lưu credential.
+
+Tuyến cũ `.github/workflows/ios-offline.yml` vẫn kiểm tra C#/HLSL và readiness trước
+khi build bằng Unity trên Mac (tuyến này cần license Mac phù hợp).
+[Run source mới nhất](https://github.com/biguci/DragonBall/actions/runs/50573472170):
+C#/HLSL đạt, preflight còn36 lớp, build game bị skip.
+[Build công cụ mới nhất](https://github.com/biguci/DragonBall/actions/runs/50572826378) đạt.
+
+Chưa có `DragonBall-offline-unsigned.ipa`. IPA unsigned thật, khi có, vẫn cần ký để cài
+lên iPhone; hiện chưa có kiểm tra gameplay trên thiết bị.
 
 Nguồn API/công cụ: [Unity CLI](https://docs.unity.com/en-us/unity-cli/use-unity-cli),
 [Editor install commands](https://docs.unity.com/en-us/unity-cli/reference/editor-project-commands),

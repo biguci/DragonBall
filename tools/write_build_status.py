@@ -3,62 +3,72 @@ import argparse
 from datetime import datetime
 import json
 from pathlib import Path
-import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Save the measured night-build status to reports and Downloads')
+    parser = argparse.ArgumentParser(description='Save measured restoration and toolchain outcomes; never label a capability IPA as the game')
     parser.add_argument('--downloads', type=Path, default=Path.home() / 'Downloads')
+    parser.add_argument('--game-run-id', type=int, required=True)
+    parser.add_argument('--recovery-run-id', type=int, required=True)
     args = parser.parse_args()
-    activation = json.loads((ROOT / '.tools/license-probe-diagnostics/unity-activation-ci.json').read_text())
-    preflight = json.loads((ROOT / 'reports/ios-preflight.json').read_text())
-    reviewed = json.loads((ROOT / 'reports/source-review.json').read_text())
+    preflight = json.loads((ROOT / 'reports/ios-preflight.json').read_text(encoding='utf-8-sig'))
+    reviewed = json.loads((ROOT / 'reports/source-review.json').read_text(encoding='utf-8-sig'))
+    audit = json.loads((ROOT / 'reports/unity-project-audit.json').read_text(encoding='utf-8-sig'))
+    capability = json.loads((ROOT / 'reports/xcode-capability-ci.json').read_text(encoding='utf-8-sig'))
+    metal = json.loads((ROOT / 'reports/windows-metal-capability.json').read_text(encoding='utf-8-sig'))
+    if preflight['ready_for_ios_build']:
+        parser.error('Restoration is now ready: inspect the actual game build before using this incomplete-game status writer')
+    implemented = len(reviewed['restored_classes']) + len(reviewed.get('ported_offline_classes', []))
     result = {'recorded_at': datetime.now().astimezone().isoformat(),
               'repository': 'https://github.com/biguci/DragonBall',
-              'ipa_created': False, 'ipa_downloaded': False, 'device_tested': False,
-              'unity_license_secret_uploaded': True,
-              'license_ci_run': 'https://github.com/biguci/DragonBall/actions/runs/50533146498',
-              'license_ci_artifact_sha256': 'bd48dc4ddae43d97ad4e1d3b0862e1595d2b57d20223ab81a4ac11d12a08b13a',
-              'activation_result': activation,
-              'game_ci_run': 'https://github.com/biguci/DragonBall/actions/runs/50532979459',
-              'recovery_tool_ci_run': 'https://github.com/biguci/DragonBall/actions/runs/50533255372',
+              'game_ipa_created': False, 'game_ipa_downloaded': False, 'device_tested': False,
+              'license_route': 'Licensed Windows Editor exports Xcode; macOS compiles without importing the Windows license.',
+              'game_ci_run': f'https://github.com/biguci/DragonBall/actions/runs/{args.game_run_id}',
+              'recovery_tool_ci_run': f'https://github.com/biguci/DragonBall/actions/runs/{args.recovery_run_id}',
               'restored_classes': reviewed['restored_classes'],
+              'ported_offline_classes': reviewed.get('ported_offline_classes', []),
+              'implemented_classes': implemented,
               'preflight': preflight,
-              'verified_framework_checks': {'bridge': 21, 'formation_positions': 15, 'geometry_data_fusion': 32},
+              'unity_project_audit': audit,
+              'metal_compile_probe': metal,
+              'capability_ci': capability,
+              'verified_framework_checks': {'bridge': 21, 'formation_positions': 15, 'pure_native_derived': 54},
+              'state_member_checks': {name: json.loads((ROOT / ('reports/state-' + name + '-check.json')).read_text(encoding='utf-8-sig'))
+                                      for name in ('key', 'cache', 'save')},
               'verified_hlsl_entrypoints': 20,
               'remaining_core_types': ['OriginalState', 'OriginalBattle', 'OriginalOnlyNavigation'],
-              'limitations': ['Framework checks do not establish Unity/device behavior.',
-                              'TimeStamp validation failed is the observed licensing error; its root cause is not established.',
+              'limitations': ['The compiled capability IPA is not the DragonBall game and was not copied to Downloads.',
+                              'Windows license import on macOS still fails TimeStamp validation; its root cause is not established.',
                               'Cpp2IL diagnostic files are incomplete and are excluded from Unity Assets.']}
     (ROOT / 'reports/night-build-status.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     target = args.downloads / ('DragonBall-build-status-' + datetime.now().strftime('%Y%m%d-%H%M%S') + '.txt')
-    text = f'''CHƯA CÓ IPA ĐỂ TEST
+    text = f'''CHƯA CÓ IPA DRAGONBALL CHƠI ĐƯỢC
 Ghi nhận: {result['recorded_at']}
 Repo: {result['repository']}
 
-Đã đưa file license lên GitHub Actions Secret UNITY_LICENSE.
-macOS đã cài được Unity Editor thật, nhưng nhập license trả exit 1:
-Code 400 — TimeStamp validation failed.
-CI: {result['license_ci_run']}
+Unity Windows đã xuất Xcode thành công bằng license trên máy.
+Mac đã build và đóng gói IPA kiểm tra bằng Xcode, không phải nhập license Windows.
+IPA kiểm tra chỉ có scene thử, KHÔNG phải game DragonBall, không đưa vào Downloads.
+CI kiểm tra toolchain: {capability['workflow_url']}
 
-Source hiện có {len(reviewed['restored_classes'])} lớp đã khôi phục, còn {len(preflight['missing_managed_script_classes'])} lớp tham chiếu thiếu.
-Resources: 8.771/8.771 đường dẫn; scene đã khôi phục.
+Source có {implemented} lớp đã có implementation ({len(reviewed['restored_classes'])} khôi phục, {len(reviewed.get('ported_offline_classes', []))} provider offline), còn {len(preflight['missing_managed_script_classes'])} lớp tham chiếu thiếu.
+Unity Editor thật đã biên dịch {audit['source_classes_compiled']} lớp và tải được {audit['loadedResources']}/{audit['requestedResources']} Resources.
+Không phát hiện sprite thiếu texture; scene vẫn thiếu component khởi động OriginalOnlyNavigation.
 Ba lớp chính OriginalState, OriginalBattle, OriginalOnlyNavigation chưa hoàn chỉnh.
-Kiểm tra C#/MoonSharp: 21 đạt; vị trí: 15 đạt; hình học/dữ liệu/ghép: 32 đạt.
-HLSL: 20 entry point biên dịch đạt. Chưa kiểm tra Unity/Metal/iPhone.
+Kiểm tra C#/MoonSharp:21 đạt; vị trí:15 đạt; dữ liệu/toán/hình học:54 đạt.
+OriginalState: getter Key6, getter Current9, thân hàm Save6 kiểm tra độc lập đạt.
+Các cộng tác viên trong kiểm tra State là test doubles, không chứng minh toàn bộ game đã được khôi phục.
+Ba shader thật đã qua Unity iOS/Metal; chưa kiểm tra hình render hoặc gameplay trên iPhone.
 CI source: {result['game_ci_run']}
 
-Chưa có Unity game build, Xcode build hoặc IPA thành công.
-Không có file IPA được tải về. File này chỉ là báo cáo kết quả thật.
+Chưa có build game DragonBall hoàn chỉnh hoặc IPA game để tải về.
+File này là báo cáo; không phải IPA thay thế.
 Chi tiết và điểm tiếp tục: HANDOFF.md và reports/night-build-status.json trong repo.
 '''
     with target.open('x', encoding='utf-8-sig') as stream:
         stream.write(text)
-    output = ROOT / 'reports/native-recovery/v6'
-    output.mkdir(exist_ok=True)
-    shutil.copyfile(ROOT / '.local/patched-v6-OriginalState.cs', output / 'OriginalState.diagnostic.cs.txt')
     print(str(target))
 
 

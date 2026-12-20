@@ -1,31 +1,12 @@
 {
-  "recorded_at": "2026-12-20T03:06:56.937640+07:00",
+  "recorded_at": "2026-12-20T10:08:21.177762+07:00",
   "repository": "https://github.com/biguci/DragonBall",
-  "ipa_created": false,
-  "ipa_downloaded": false,
+  "game_ipa_created": false,
+  "game_ipa_downloaded": false,
   "device_tested": false,
-  "unity_license_secret_uploaded": true,
-  "license_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50533146498",
-  "license_ci_artifact_sha256": "bd48dc4ddae43d97ad4e1d3b0862e1595d2b57d20223ab81a4ac11d12a08b13a",
-  "activation_result": {
-    "license_import_exit": 1,
-    "project_probe_exit": null,
-    "project_created": false,
-    "game_project_compiled": false,
-    "redacted_activation_diagnostic": [
-      "[Licensing::Client] Error: Code 400 while processing request (status: TimeStamp validation failed)",
-      "[[long-token]] Exiting without the bug reporter. Application will exit with return code 1"
-    ],
-    "diagnostic_flags": {
-      "license_invalid": false,
-      "license_activation_failed": false,
-      "machine_mismatch": false,
-      "license_missing": false,
-      "manual_activation_unsupported": false
-    }
-  },
-  "game_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50532979459",
-  "recovery_tool_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50533255372",
+  "license_route": "Licensed Windows Editor exports Xcode; macOS compiles without importing the Windows license.",
+  "game_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50573472170",
+  "recovery_tool_ci_run": "https://github.com/biguci/DragonBall/actions/runs/50572826378",
   "restored_classes": [
     "OriginalBattleLua15",
     "OriginalCombatRules",
@@ -40,12 +21,19 @@
     "OriginalCombatGeometry",
     "OriginalTasks12",
     "OriginalMail14",
-    "OriginalFusionRules14"
+    "OriginalFusionRules14",
+    "OriginalCombatRoles13",
+    "OriginalUiLayout142",
+    "OriginalBuildProfile14"
   ],
+  "ported_offline_classes": [
+    "TTRTRes"
+  ],
+  "implemented_classes": 18,
   "preflight": {
     "ready_for_ios_build": false,
     "blockers": [
-      "40 referenced managed script classes are not restored",
+      "36 referenced managed script classes are not restored",
       "Gameplay body restoration is not complete or reviewed"
     ],
     "missing_managed_script_classes": [
@@ -56,9 +44,7 @@
       "OriginalBattleInput14",
       "OriginalBattleSettlement",
       "OriginalBmText",
-      "OriginalBuildProfile14",
       "OriginalCombatData",
-      "OriginalCombatRoles13",
       "OriginalCustom92",
       "OriginalEffect",
       "OriginalFrameAnim",
@@ -82,22 +68,132 @@
       "OriginalSpineGraphic",
       "OriginalState",
       "OriginalTimeline",
-      "OriginalUiLayout142",
       "OriginalUiRenderer",
       "TTRTDisplay",
       "TTRTEvents",
       "TTRTLive",
-      "TTRTLogin",
-      "TTRTRes"
+      "TTRTLogin"
     ],
     "unresolved_source_files": [],
     "missing_resource_paths": [],
     "scene_present": true
   },
+  "unity_project_audit": {
+    "editorVersion": "6000.6.7f1",
+    "scriptCompilationSucceeded": true,
+    "requestedResources": 8771,
+    "loadedResources": 8771,
+    "missingResources": [],
+    "spritesWithoutTextures": [],
+    "missingSceneScripts": [
+      "LLNT ORIGINAL SOURCE UI ONLY"
+    ],
+    "errors": [],
+    "gameplayExecuted": false,
+    "offlineResourceProviderVerified": true,
+    "buildProfileVerified": true,
+    "unity_exit_code": 2,
+    "source_classes_compiled": 18,
+    "scope": "Actual restored Assets/Packages/ProjectSettings in Unity; audit exits2 because original startup implementation is absent"
+  },
+  "metal_compile_probe": {
+    "editorVersion": "6000.6.7f1",
+    "host": "WindowsEditor",
+    "iosModuleSupported": true,
+    "buildResult": "Succeeded",
+    "exception": "",
+    "xcodeProjectExists": true,
+    "errors": 0,
+    "buildSeconds": 25.5152114,
+    "recoveredShaderNames": [
+      "LLNT/UIAdditive",
+      "LLNT/UINative141",
+      "LLNT/UISequence15"
+    ],
+    "recoveredShaderErrors": [],
+    "graphicsApis": [
+      "Metal"
+    ],
+    "editor_exit": 0,
+    "game_build": false,
+    "ipa_created": false,
+    "recovered_runtime_included": true,
+    "recovered_shaders_included": true
+  },
+  "capability_ci": {
+    "workflow_run": 50572330057,
+    "workflow_url": "https://github.com/biguci/DragonBall/actions/runs/50572330057",
+    "xcode_build": "succeeded",
+    "export": {
+      "kind": "capability-only",
+      "unity_version": "6000.6.7f1",
+      "ready_for_ios_build": false,
+      "all_gameplay_bodies_reviewed": false,
+      "source_commit": "ff05333a5ba7d90411e26a6d7804fd821ca1b40a",
+      "license_transfer_to_mac": false
+    },
+    "ipa": {
+      "file": "CapabilityOnly-NOT-DragonBall-unsigned.ipa",
+      "bytes": 10566936,
+      "sha256": "24a1131ba7d82259875b02a993c44dc98135ff5ee2706ad21beebcd6435a1fa3",
+      "signing": "unsigned; requires signing before device installation",
+      "bundle_id": "local.capability.unityios"
+    },
+    "mach_o_cpu_type": "0x100000c",
+    "physical_iphoneos": [
+      "iPhoneOS"
+    ],
+    "artifact_sha256_verified": true,
+    "ipa_zip_verified": true,
+    "gameplay_executed": false,
+    "is_dragonball_game": false,
+    "downloaded_to_user_downloads": false
+  },
   "verified_framework_checks": {
     "bridge": 21,
     "formation_positions": 15,
-    "geometry_data_fusion": 32
+    "pure_native_derived": 54
+  },
+  "state_member_checks": {
+    "key": {
+      "type": "OriginalState",
+      "member": "Key",
+      "native_rva": "0xE7DABC",
+      "getter_sha256": "8018e365b66a65eb0004b820deaa78ee365938af362f3204ecd34e1aaef49e7b",
+      "compiler_exit": 0,
+      "checks_exit": 0,
+      "checks_count": 6,
+      "game_type_restored": false,
+      "unity_or_ios_execution": false,
+      "evidence": "reports/native-recovery/reviewed/OriginalState.Key.cs.txt"
+    },
+    "cache": {
+      "type": "OriginalState",
+      "member": "Current",
+      "native_rva": "0xE6C838",
+      "getter_sha256": "20758e4f3736d2e0204042f7258ffd439f6f42ff1126358c50529cb6104959c2",
+      "compiler_exit": 0,
+      "checks_exit": 0,
+      "checks_count": 9,
+      "load_body_is_test_double": true,
+      "game_type_restored": false,
+      "unity_or_ios_execution": false,
+      "evidence": "reports/native-recovery/reviewed/OriginalState.Current.cs.txt"
+    },
+    "save": {
+      "type": "OriginalState",
+      "member": "Save",
+      "native_rva": "0xE7EC0C",
+      "body_sha256": "3eb88b0d44b17edcc9c909c16f5ed68327b7b733b8640366e05dad22bd02ef6b",
+      "compiler_exit": 0,
+      "checks_exit": 0,
+      "checks_count": 6,
+      "collaborators_are_test_doubles": true,
+      "actual_system_datetime_used": true,
+      "game_type_restored": false,
+      "unity_or_ios_execution": false,
+      "evidence": "reports/native-recovery/reviewed/OriginalState.Save.cs.txt"
+    }
   },
   "verified_hlsl_entrypoints": 20,
   "remaining_core_types": [
@@ -106,8 +202,8 @@
     "OriginalOnlyNavigation"
   ],
   "limitations": [
-    "Framework checks do not establish Unity/device behavior.",
-    "TimeStamp validation failed is the observed licensing error; its root cause is not established.",
+    "The compiled capability IPA is not the DragonBall game and was not copied to Downloads.",
+    "Windows license import on macOS still fails TimeStamp validation; its root cause is not established.",
     "Cpp2IL diagnostic files are incomplete and are excluded from Unity Assets."
   ]
 }

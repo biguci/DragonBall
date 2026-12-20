@@ -13,7 +13,9 @@
     "exit_code": 0,
     "moonsharp_checks_passed": 21,
     "native_vector_slots_checked": 15,
-    "fresh_arrays_passed": true
+    "fresh_arrays_passed": true,
+    "framework_classes_compiled": 16,
+    "pure_native_checks_passed": 54
   },
   "lua_syntax": {
     "exit_code": 0,
@@ -31,11 +33,37 @@
   "ios_preflight": {
     "exit_code": 2,
     "ready": false,
-    "missing_script_classes": 46,
-    "missing_resource_paths": 8723
+    "missing_script_classes": 36,
+    "missing_resource_paths": 0
   },
-  "unity_editor_compilation": false,
-  "github_workflow_executed": false,
+  "unity_editor_compilation": true,
+  "github_workflow_executed": true,
   "ios_ipa_built": false,
-  "gameplay_observed": false
+  "gameplay_observed": false,
+  "unity_editor_scope": {
+    "runtime_classes_compiled": 18,
+    "full_game_implementation_complete": false,
+    "evidence": "reports/unity-project-audit.json"
+  },
+  "unity_resources": {
+    "requested": 8771,
+    "loaded": 8771,
+    "sprites_without_texture": 0,
+    "audit_exit": 2,
+    "missing_startup_component": true
+  },
+  "unity_metal_shader_compilation": {
+    "shaders": 3,
+    "unique_programs": 20,
+    "exit_code": 0,
+    "evidence": "reports/windows-metal-capability.json"
+  },
+  "state_member_isolated_checks": {
+    "Key": 6,
+    "Current": 9,
+    "Save": 6,
+    "whole_state_class_restored": false
+  },
+  "capability_ipa_built": true,
+  "capability_scope": "Camera scene only, not DragonBall; never delivered as the game"
 }

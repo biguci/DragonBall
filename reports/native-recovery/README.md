@@ -24,3 +24,12 @@ tên nested dạng `+`; source chẩn đoán v3 được tạo trước sửa b�
 `../unresolved-native-thunks.json` đối chiếu 119 target với lệnh ARM64 và relocation ELF.
 11 target đã xác nhận là PLT import, gồm `__cxa_begin_catch` và `__cxa_end_catch`.
 Xóa lời gọi này không khôi phục được try/catch/finally: CFG/EH của IL2CPP vẫn cần giải.
+
+## Lượt v9 và các member đã review
+
+`../managed-recovery-v9.json` ghi hash và coverage của lượt mới: State203, Battle2260,
+Navigation12441 dấu chẩn đoán; Navigation.BuildGrid vẫn ILSpy70. Các bộ đếm này
+không đo phần trăm phục hồi vì coverage, dead code và suy luận kiểu thay đổi giữa các lượt.
+Ba file `reviewed/OriginalState.Key.cs.txt`, `OriginalState.Current.cs.txt` và
+`OriginalState.Save.cs.txt` là member riêng đã qua6/9/6 kiểm tra, không phải toàn bộ class.
+Fixtures nằm ngoài Unity Assets.

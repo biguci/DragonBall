@@ -1,0 +1,34 @@
+{
+  "license_import_exit": 6,
+  "project_probe_exit": null,
+  "project_created": false,
+  "game_project_compiled": false,
+  "activation_method": "cli",
+  "clock_checks": [
+    {
+      "source": "https://license.unity3d.com/",
+      "local_utc": "2026-12-20T02:02:53.194766+00:00",
+      "server_date": "Sun, 20 Dec 2026 02:02:53 GMT",
+      "server_minus_local_seconds": -0.194766,
+      "round_trip_seconds": 0.450688
+    },
+    {
+      "source": "https://api.github.com/",
+      "local_utc": "2026-12-20T02:02:53.645490+00:00",
+      "server_date": "Sun, 20 Dec 2026 02:02:53 GMT",
+      "server_minus_local_seconds": -0.64549,
+      "round_trip_seconds": 0.062068
+    }
+  ],
+  "redacted_activation_diagnostic": [
+    "  \"errors\": [",
+    "      \"message\": \"Unable to activate the license (code 400: TimeStamp validation failed).\""
+  ],
+  "diagnostic_flags": {
+    "license_invalid": false,
+    "license_activation_failed": false,
+    "machine_mismatch": false,
+    "license_missing": false,
+    "manual_activation_unsupported": false
+  }
+}

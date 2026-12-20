@@ -610,3 +610,56 @@ index 27d1e9b..2a01be1 100644
  
          if (!methodDefinition.IsManagedMethodWithBody())
              return;
+diff --git a/Cpp2IL.Core/Utils/TypeSizes.cs b/Cpp2IL.Core/Utils/TypeSizes.cs
+index 27c2bd8..f0ff77b 100644
+--- a/Cpp2IL.Core/Utils/TypeSizes.cs
++++ b/Cpp2IL.Core/Utils/TypeSizes.cs
+@@ -1,4 +1,6 @@
+ using Cpp2IL.Core.Model.Contexts;
++using System;
++using System.Reflection;
+ 
+ namespace Cpp2IL.Core.Utils;
+ 
+@@ -13,6 +15,41 @@ public static class TypeSizes
+         if (type.Definition?.RawSizes is { instance_size: var boxed } && boxed > header)
+             return boxed - header;
+ 
++        if (Cpp2IlApi.IsMeasuredDragonBallBinary && type is GenericInstanceTypeAnalysisContext generic
++            && generic.IsValueType && generic.GenericType.Definition is { } definition
++            && (generic.DefaultAttributes & TypeAttributes.LayoutMask) == TypeAttributes.SequentialLayout)
++        {
++            long offset = 0, largestAlignment = 1;
++            var count = 0;
++            foreach (var field in generic.GenericType.Fields)
++            {
++                if (field.IsStatic) continue;
++                if (++count > 64) return 0;
++                var concrete = new ConcreteGenericFieldAnalysisContext(field, generic).FieldType;
++                long size;
++                if (concrete is GenericParameterTypeAnalysisContext) return 0;
++                if (!concrete.IsValueType || concrete is PointerTypeAnalysisContext)
++                    size = pointerSize;
++                else
++                    size = concrete.FullName switch
++                    {
++                        "System.Boolean" or "System.Byte" or "System.SByte" => 1,
++                        "System.Int16" or "System.UInt16" or "System.Char" => 2,
++                        "System.Int32" or "System.UInt32" or "System.Single" => 4,
++                        "System.Int64" or "System.UInt64" or "System.Double" => 8,
++                        "System.IntPtr" or "System.UIntPtr" => pointerSize,
++                        _ => 0
++                    };
++                if (size == 0) return 0;
++                var alignment = definition.PackingSize == 0 ? size : Math.Min(size, definition.PackingSize);
++                largestAlignment = Math.Max(largestAlignment, alignment);
++                offset = (offset + alignment - 1) & ~(alignment - 1);
++                offset += size;
++            }
++            if (count > 0)
++                return (offset + largestAlignment - 1) & ~(largestAlignment - 1);
++        }
++
+         return 0;
+     }
+ }

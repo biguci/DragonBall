@@ -1,0 +1,12 @@
+{
+  "type": "OriginalState",
+  "member": "Key",
+  "native_rva": "0xE7DABC",
+  "getter_sha256": "8018e365b66a65eb0004b820deaa78ee365938af362f3204ecd34e1aaef49e7b",
+  "compiler_exit": 0,
+  "checks_exit": 0,
+  "checks_count": 6,
+  "game_type_restored": false,
+  "unity_or_ios_execution": false,
+  "evidence": "reports/native-recovery/reviewed/OriginalState.Key.cs.txt"
+}

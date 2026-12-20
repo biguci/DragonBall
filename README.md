@@ -19,6 +19,10 @@ APK nguồn `DRAGONBALL.apk`: 492.466.263 byte, Unity `6000.6.7f1`, metadata `10
 - TTRTSession/Config/Res dùng save và Resources offline; không có luồng đăng nhập/mạng. Đủ 8.771 đường dẫn Resources đã xuất, 263 Lua gốc và MoonSharp thực.
 - Review đầy đủ tại `reports/source-review.json`; full-game preflight còn 25 lớp thiếu và luôn giữ `all_gameplay_bodies_reviewed=false`.
 
+## IPA0.3 đã build
+
+[Actions50602697862](https://github.com/biguci/DragonBall/actions/runs/50602697862) đã thành công. IPA `DragonBall-Offline-Preview-0.3-landscape-unsigned.ipa` (150.332.040byte) đã được tải về Downloads trên máy test. SHA-256 `65875303113735e980654e980897770a78d613922c74878ba718abfaaba19d8b`. ARM64/iPhoneOS, iOS15+, version0.3/build3, landscape; CRC, hash, summary macOS và metadata đều khớp export. [Bằng chứng](reports/ipa-preview-0.3-verification.json). File unsigned, cần ký trước khi cài; chưa test iPhone thật. Source runtime của IPA: `8728ddcc84123177e48dde14d44db38f5b9fc6d8`.
+
 ## Xác minh
 
 0.3 thêm31 kiểm tra chiến đấu chuyên biệt và16 kiểm tra vật phẩm. Unity thật đạt198 kiểm tra nội dung, 87 trận fixture/86 nhân vật, sáu loại effect; Play Mode16 đạt. Spine241 file/1.209 animation có hình học hữu hạn. Các kết quả này không thay cho test iPhone hoặc xác nhận tất cả cơ chế gốc.
@@ -29,6 +33,6 @@ python tools/preflight_ios.py
 ./tools/build_offline_preview.ps1 -BuildProject E:/DragonBallBuildTools/OfflinePreviewBuild
 ```
 
-Báo cáo: `reports/unity-offline-content-audit.json`, `reports/unity-offline-preview-smoke.json`, `reports/preview-0.2-source-snapshot.json`. [Actions 0.2](https://github.com/biguci/DragonBall/actions/runs/50589465666) đã thành công. IPA `DragonBall-Offline-Preview-0.2-landscape-unsigned.ipa` (150.275.545 byte) đã tải về Downloads và xác minh ARM64/iPhoneOS, hướng ngang, CRC, hash, metadata khớp export hiện tại. Báo cáo: `reports/ipa-preview-0.2-verification.json`. Bản0.1 đã giao được giữ riêng tại `reports/ipa-preview-0.1-verification.json` (State/UI, chưa Battle).
+Báo cáo: `reports/unity-offline-content-audit.json`, `reports/unity-offline-preview-smoke.json`, `reports/preview-0.2-source-snapshot.json`. [Actions 0.2](https://github.com/biguci/DragonBall/actions/runs/50589465666) đã thành công. IPA `DragonBall-Offline-Preview-0.2-landscape-unsigned.ipa` (150.275.545 byte) đã tải về Downloads và xác minh ARM64/iPhoneOS, hướng ngang, CRC, hash, metadata khớp bản xuất0.2. Báo cáo: `reports/ipa-preview-0.2-verification.json`. Bản0.1 đã giao được giữ riêng tại `reports/ipa-preview-0.1-verification.json` (State/UI, chưa Battle).
 
 IPA được đóng gói unsigned và cần ký trước khi cài iPhone. Chưa test trên thiết bị thật.

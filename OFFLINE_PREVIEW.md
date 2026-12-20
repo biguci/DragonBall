@@ -37,3 +37,7 @@ python tools/publish_xcode_export.py E:/DragonBallBuildTools/OfflinePreviewBuild
 ```
 
 Script chạy advanced combat, inventory, content audit, Play Mode và State integration trước export. Actions `build-xcode-export.yml` xác minh manifest/SHA-256, biên dịch ARM64 iPhoneOS và đóng gói `DragonBall-Offline-Preview-0.3-landscape-unsigned.ipa`. IPA unsigned cần ký bằng Sideloadly/AltStore trước khi cài. Không có chứng chỉ Apple trong repo.
+
+## Kết quả build0.3
+
+Unity export thành công,121.153s/0errors/exit0. Mac [Actions50602697862](https://github.com/biguci/DragonBall/actions/runs/50602697862), job156141009160 thành công; log có `BUILD SUCCEEDED`. Gói IPA150.332.040byte đã tải vào `C:/Users/AdminT/Downloads/DragonBall-Offline-Preview-0.3-landscape-unsigned.ipa`, kèm `.ipa.sha256` và `DragonBall-Offline-Preview-0.3-HUONG-DAN-TEST.txt`. Metadata SHA256 `910c130ee7078fd9109d7eedf5c420aa9f7d31eb0f92e3dbde7a5eaf9a4aaa81` khớp export; hash IPA `65875303113735e980654e980897770a78d613922c74878ba718abfaaba19d8b`. Chưa ký và chưa quan sát trên iPhone. Các phần còn thiếu bên trên vẫn giữ nguyên.

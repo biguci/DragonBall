@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/biguci/DragonBall",
+  "public": true,
+  "run": {
+    "id": 50602697862,
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/biguci/DragonBall/actions/runs/50602697862",
+    "head_sha": "8728ddcc84123177e48dde14d44db38f5b9fc6d8"
+  },
+  "ipa_artifact": {
+    "id": 17356174274,
+    "name": "DragonBall-Offline-Preview-0.3-landscape-unsigned-IPA",
+    "size_in_bytes": 150252535,
+    "digest": "sha256:604c89009337581c55a6542a7955798e9126d14bae9867893e779c66079b1fbe",
+    "expired": false
+  },
+  "checked_utc": "2026-12-20T08:42:07.084324+00:00"
+}

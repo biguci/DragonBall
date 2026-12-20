@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "run_id": 50602697862,
+  "job_id": 156141009160,
+  "source_commit": "8728ddcc84123177e48dde14d44db38f5b9fc6d8",
+  "evidence_artifact_id": 17356462380,
+  "evidence_zip_sha256": "6395c38a261c0a50221eb7977e41fce5860c3e358f2cc011f2547e34729f61cc",
+  "xcode_log_sha256": "e20751d2bc1140e13864e6edac912ae982cd54caf59c6149d5ec47e47da2f348",
+  "xcode_build_succeeded": true,
+  "build_input_manifest_matches_published_export": true,
+  "all_gameplay_bodies_reviewed": false
+}

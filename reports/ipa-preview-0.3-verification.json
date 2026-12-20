@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "kind": "offline-preview",
+  "file": "DragonBall-Offline-Preview-0.3-landscape-unsigned.ipa",
+  "bytes": 150332040,
+  "sha256": "65875303113735e980654e980897770a78d613922c74878ba718abfaaba19d8b",
+  "bundle_id": "com.biguci.dragonball.preview",
+  "version": "0.3",
+  "build": "3",
+  "minimum_ios": "15.0",
+  "orientations": [
+    "UIInterfaceOrientationLandscapeRight",
+    "UIInterfaceOrientationLandscapeLeft"
+  ],
+  "app_executable": {
+    "cpu": "ARM64",
+    "cpu_subtype": 0,
+    "macho_file_type": 2
+  },
+  "unity_framework": {
+    "cpu": "ARM64",
+    "cpu_subtype": 0,
+    "macho_file_type": 6
+  },
+  "metadata_matches_current_unity_export": true,
+  "metadata_sha256": "910c130ee7078fd9109d7eedf5c420aa9f7d31eb0f92e3dbde7a5eaf9a4aaa81",
+  "embedded_provisioning_profile": false,
+  "source_commit": "8728ddcc84123177e48dde14d44db38f5b9fc6d8",
+  "input_asset_id": 909741088,
+  "input_sha256": "ff6869de5d0ef50046ed9d54931684b23d543521d1b5c5e0bb41cce634a739aa",
+  "integration_checks": 137,
+  "play_mode_checks": 16,
+  "advanced_battle_checks": 31,
+  "inventory_checks": 16,
+  "items": 889,
+  "incomplete": [
+    "OriginalOnlyNavigation full UI",
+    "remaining specialized skill/buff commands and full native battle parity",
+    "native particle cfg152 parity",
+    "missing APK effect textures/definitions",
+    "remaining material crafting, progression operations and shop tabs",
+    "15 index-only item records lack full definitions",
+    "additional native victory-star grading",
+    "physical iPhone gameplay validation"
+  ],
+  "device_gameplay_observed": false,
+  "signing": "unsigned; sign before installing on an iPhone",
+  "download_path": "C:\\Users\\AdminT\\Downloads\\DragonBall-Offline-Preview-0.3-landscape-unsigned.ipa",
+  "downloads_copy_hash_verified": true,
+  "github_run_id": 50602697862,
+  "github_job_id": 156141009160,
+  "ipa_artifact_id": 17356174274,
+  "artifact_zip_sha256": "604c89009337581c55a6542a7955798e9126d14bae9867893e779c66079b1fbe",
+  "matches_macos_package_summary": true,
+  "guide_path": "C:\\Users\\AdminT\\Downloads\\DragonBall-Offline-Preview-0.3-HUONG-DAN-TEST.txt"
+}

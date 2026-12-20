@@ -1,8 +1,8 @@
 diff --git a/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs b/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs
-index 1c00727..dd5a342 100644
+index 1c00727..b53b8da 100644
 --- a/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs
 +++ b/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs
-@@ -6,19 +6,20 @@ using Cpp2IL.Core.Utils;
+@@ -6,59 +6,83 @@ using Cpp2IL.Core.Utils;
  
  namespace Cpp2IL.Core.Analysis;
  
@@ -25,33 +25,39 @@ index 1c00727..dd5a342 100644
 +            if (instruction.OpCode is not (OpCode.IndirectCall or OpCode.IndirectJump))
                  continue;
  
-             if (GetInvokeImplLoad(instruction, instructions) is not { } memory)
-@@ -27,13 +28,31 @@ public static class DelegateInvokeRecovery
-             if (memory.Addend != invokeImplOffset || memory.Index != null || memory.Scale != 0)
+-            if (GetInvokeImplLoad(instruction, instructions) is not { } memory)
++            var delegateLocal = GetInvokeImplLoad(instruction, instructions) switch
++            {
++                MemoryOperand { Base: LocalVariable local, Index: null, Scale: 0 } memory
++                    when memory.Addend == invokeImplOffset => local,
++                FieldReference { Field.Name: "invoke_impl", Field.DeclaringType.FullName: "System.Delegate" } field
++                    when field.Offset == invokeImplOffset => field.Local,
++                _ => null
++            };
++            if (delegateLocal?.Type is not { } delegateType)
                  continue;
  
--            if (memory.Base is not LocalVariable delegateLocal || delegateLocal.Type is not { IsDelegate: true } delegateType)
-+            if (memory.Base is not LocalVariable delegateLocal || delegateLocal.Type is not { } delegateType)
-                 continue;
- 
--            if (delegateType.Methods.FirstOrDefault(m => m.Name == "Invoke") is not { } invoke)
+-            if (memory.Addend != invokeImplOffset || memory.Index != null || memory.Scale != 0)
 +            var definition = delegateType is GenericInstanceTypeAnalysisContext generic ? generic.GenericType : delegateType;
 +            if (!definition.IsDelegate || definition.Methods.FirstOrDefault(m => m.Name == "Invoke") is not { } baseInvoke)
                  continue;
  
--            RewriteAsInvoke(instruction, delegateLocal, invoke);
+-            if (memory.Base is not LocalVariable delegateLocal || delegateLocal.Type is not { IsDelegate: true } delegateType)
 +            MethodAnalysisContext invoke = delegateType is GenericInstanceTypeAnalysisContext instance
 +                ? new ConcreteGenericMethodAnalysisContext(baseInvoke, instance.GenericArguments, [])
 +                : baseInvoke;
 +            var isTailCall = instruction.OpCode == OpCode.IndirectJump;
 +            var block = blocks.First(b => b.Instructions.Contains(instruction));
-+            if (isTailCall && (block.Instructions.Last() != instruction
++            if (isTailCall && (block.Instructions.LastOrDefault(i => i.OpCode != OpCode.Nop) != instruction
 +                || method.IsVoid != invoke.IsVoid
 +                || (!method.IsVoid && method.ReturnType.FullName != invoke.ReturnType.FullName)))
-+                continue;
-+
+                 continue;
+ 
+-            if (delegateType.Methods.FirstOrDefault(m => m.Name == "Invoke") is not { } invoke)
 +            if (!RewriteAsInvoke(instruction, delegateLocal, invoke, isTailCall))
-+                continue;
+                 continue;
+-
+-            RewriteAsInvoke(instruction, delegateLocal, invoke);
 +            if (isTailCall)
 +            {
 +                block.AddInstruction(new Instruction(-1, OpCode.Return,
@@ -61,8 +67,25 @@ index 1c00727..dd5a342 100644
          }
      }
  
-@@ -54,11 +73,14 @@ public static class DelegateInvokeRecovery
-         return definition is { OpCode: OpCode.Move, Operands: [_, MemoryOperand loaded] } ? loaded : null;
+     // The address being called, whether it is still a separate load or has been inlined
+-    private static MemoryOperand? GetInvokeImplLoad(Instruction call, List<Instruction> instructions)
++    private static IOperand? GetInvokeImplLoad(Instruction call, List<Instruction> instructions)
+     {
+         if (call.Operands.Count == 0)
+             return null;
+ 
+-        if (call.Operands[0] is MemoryOperand folded)
+-            return folded;
++        if (call.Operands[0] is MemoryOperand or FieldReference)
++            return call.Operands[0];
+ 
+         if (call.Operands[0] is not LocalVariable target)
+             return null;
+ 
+         var definition = instructions.FirstOrDefault(i => ReferenceEquals(i.Destination, target));
+ 
+-        return definition is { OpCode: OpCode.Move, Operands: [_, MemoryOperand loaded] } ? loaded : null;
++        return definition is { OpCode: OpCode.Move, Operands.Count: 2 } ? definition.Operands[1] : null;
      }
  
 -    private static void RewriteAsInvoke(Instruction call, LocalVariable delegateLocal, MethodAnalysisContext invoke)
@@ -78,7 +101,7 @@ index 1c00727..dd5a342 100644
  
          if (invoke.IsVoid)
              call.RemoveOperandAt(1);
-@@ -66,9 +88,9 @@ public static class DelegateInvokeRecovery
+@@ -66,9 +90,9 @@ public static class DelegateInvokeRecovery
          call.OpCode = invoke.IsVoid ? OpCode.CallVoid : OpCode.Call;
          call.SetOperand(0, invoke);
  

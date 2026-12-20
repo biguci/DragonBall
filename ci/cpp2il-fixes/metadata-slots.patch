@@ -1,3 +1,96 @@
+diff --git a/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs b/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs
+index 1c00727..dd5a342 100644
+--- a/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs
++++ b/Cpp2IL.Core/Analysis/DelegateInvokeRecovery.cs
+@@ -6,19 +6,20 @@ using Cpp2IL.Core.Utils;
+ 
+ namespace Cpp2IL.Core.Analysis;
+ 
+-//Recovers IndirectCall (call reg) for delegate invoke back to actual calls on Invoke
++// Recovers typed delegate invokes, including verified tail calls through invoke_impl.
+ public static class DelegateInvokeRecovery
+ {
+     public static void Run(MethodAnalysisContext method)
+     {
+-        var instructions = method.ControlFlowGraph!.Blocks.SelectMany(block => block.Instructions).ToList();
++        var blocks = method.ControlFlowGraph!.Blocks;
++        var instructions = blocks.SelectMany(block => block.Instructions).ToList();
+ 
+         // Il2CppObject is two pointers (klass, monitor), then method_ptr, then invoke_impl.
+         var invokeImplOffset = (method.AppContext.Binary.is32Bit ? 4 : 8) * 3;
+ 
+         foreach (var instruction in instructions)
+         {
+-            if (instruction.OpCode != OpCode.IndirectCall)
++            if (instruction.OpCode is not (OpCode.IndirectCall or OpCode.IndirectJump))
+                 continue;
+ 
+             if (GetInvokeImplLoad(instruction, instructions) is not { } memory)
+@@ -27,13 +28,31 @@ public static class DelegateInvokeRecovery
+             if (memory.Addend != invokeImplOffset || memory.Index != null || memory.Scale != 0)
+                 continue;
+ 
+-            if (memory.Base is not LocalVariable delegateLocal || delegateLocal.Type is not { IsDelegate: true } delegateType)
++            if (memory.Base is not LocalVariable delegateLocal || delegateLocal.Type is not { } delegateType)
+                 continue;
+ 
+-            if (delegateType.Methods.FirstOrDefault(m => m.Name == "Invoke") is not { } invoke)
++            var definition = delegateType is GenericInstanceTypeAnalysisContext generic ? generic.GenericType : delegateType;
++            if (!definition.IsDelegate || definition.Methods.FirstOrDefault(m => m.Name == "Invoke") is not { } baseInvoke)
+                 continue;
+ 
+-            RewriteAsInvoke(instruction, delegateLocal, invoke);
++            MethodAnalysisContext invoke = delegateType is GenericInstanceTypeAnalysisContext instance
++                ? new ConcreteGenericMethodAnalysisContext(baseInvoke, instance.GenericArguments, [])
++                : baseInvoke;
++            var isTailCall = instruction.OpCode == OpCode.IndirectJump;
++            var block = blocks.First(b => b.Instructions.Contains(instruction));
++            if (isTailCall && (block.Instructions.Last() != instruction
++                || method.IsVoid != invoke.IsVoid
++                || (!method.IsVoid && method.ReturnType.FullName != invoke.ReturnType.FullName)))
++                continue;
++
++            if (!RewriteAsInvoke(instruction, delegateLocal, invoke, isTailCall))
++                continue;
++            if (isTailCall)
++            {
++                block.AddInstruction(new Instruction(-1, OpCode.Return,
++                    invoke.IsVoid ? [] : new List<IOperand> { instruction.Operands[1] }));
++                block.CalculateBlockType();
++            }
+         }
+     }
+ 
+@@ -54,11 +73,14 @@ public static class DelegateInvokeRecovery
+         return definition is { OpCode: OpCode.Move, Operands: [_, MemoryOperand loaded] } ? loaded : null;
+     }
+ 
+-    private static void RewriteAsInvoke(Instruction call, LocalVariable delegateLocal, MethodAnalysisContext invoke)
++    private static bool RewriteAsInvoke(Instruction call, LocalVariable delegateLocal, MethodAnalysisContext invoke, bool isTailCall)
+     {
+         if (invoke.AppContext.InstructionSet.CallingConventionResolver is not { } callingConventions
+             || !callingConventions.HasRawArgumentLayout(call, invoke.AppContext))
+-            return;
++            return false;
++
++        if (isTailCall && !invoke.IsVoid)
++            call.SetOperand(1, new LocalVariable("delegateTailCallResult", callingConventions.ReturnRegister(invoke)));
+ 
+         if (invoke.IsVoid)
+             call.RemoveOperandAt(1);
+@@ -66,9 +88,9 @@ public static class DelegateInvokeRecovery
+         call.OpCode = invoke.IsVoid ? OpCode.CallVoid : OpCode.Call;
+         call.SetOperand(0, invoke);
+ 
+-        // the receiver register holds invoke_impl_this rather than the delegate itself
+-        call.SetOperand(invoke.IsVoid ? 1 : 2, delegateLocal);
+-
++        // Remapping checks the original register layout; replacing X0 first invalidates that check.
+         callingConventions.RemapRawArguments(call, invoke);
++        call.SetOperand(invoke.IsVoid ? 1 : 2, delegateLocal);
++        return true;
+     }
+ }
 diff --git a/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs b/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs
 index da2ade9..46ad14f 100644
 --- a/Cpp2IL.Core/Analysis/GenericInstanceFieldLayout.cs

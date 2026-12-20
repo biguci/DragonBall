@@ -24,7 +24,7 @@ index 0c148d2..bede55e 100644
  
          foreach (var instruction in method.ControlFlowGraph!.Instructions)
 diff --git a/Cpp2IL.Core/Analysis/MetadataResolver.cs b/Cpp2IL.Core/Analysis/MetadataResolver.cs
-index de03988..bd4a5d9 100644
+index de03988..0fb7caa 100644
 --- a/Cpp2IL.Core/Analysis/MetadataResolver.cs
 +++ b/Cpp2IL.Core/Analysis/MetadataResolver.cs
 @@ -15,12 +15,119 @@ public static class MetadataResolver
@@ -147,6 +147,132 @@ index de03988..bd4a5d9 100644
      private static void ResolveStringLiteralAccessors(MethodAnalysisContext method)
      {
          var libContext = method.AppContext.LibCpp2IlContext;
+@@ -76,6 +183,11 @@ public static class MetadataResolver
+             if (instruction.Operands[0] is not LocalVariable)
+                 continue;
+ 
++            // A GOT entry holds the address of the usage slot, not its loaded value.
++            // The measured image also merges such addresses before a shared LDR.
++            if (Cpp2IlApi.IsMeasuredDragonBallBinary && instruction.Operands[1] is Immediate)
++                continue;
++
+             var address = instruction.Operands[1] switch
+             {
+                 MemoryOperand { Base: null, Index: null, Scale: 0 } memory => (ulong)memory.Addend,
+diff --git a/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs b/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs
+new file mode 100644
+index 0000000..4318079
+--- /dev/null
++++ b/Cpp2IL.Core/Analysis/StringSlotLoadRecovery.cs
+@@ -0,0 +1,108 @@
++using System.Collections.Generic;
++using System.Linq;
++using System.Reflection;
++using Cpp2IL.Core.Graphs;
++using Cpp2IL.Core.ISIL;
++using Cpp2IL.Core.Model.Contexts;
++
++namespace Cpp2IL.Core.Analysis;
++
++// Lift a shared load of a string slot through SSA phi nodes. Some predecessors
++// supply a metadata slot, others a static-field address. All origins must resolve
++// before any mutation is committed; cycles and unrecognized pointer forms stay raw.
++public static class StringSlotLoadRecovery
++{
++    private sealed class Plan(Instruction definition, Block block, IOperand? value, Plan[]? inputs)
++    {
++        public Instruction Definition = definition;
++        public Block Block = block;
++        public IOperand? Value = value;
++        public Plan[]? Inputs = inputs;
++    }
++
++    public static bool Run(MethodAnalysisContext method)
++    {
++        if (!Cpp2IlApi.IsMeasuredDragonBallBinary) return false;
++        var definitions = new Dictionary<LocalVariable, (Instruction Instruction, Block Block)>();
++        foreach (var block in method.ControlFlowGraph!.Blocks)
++            foreach (var instruction in block.Instructions)
++                if (instruction.Destination is LocalVariable local)
++                    definitions[local] = (instruction, block);
++        var plans = new Dictionary<LocalVariable, Plan>();
++        var active = new HashSet<LocalVariable>();
++
++        Plan? Resolve(LocalVariable pointer, int depth = 0)
++        {
++            if (plans.TryGetValue(pointer, out var prior)) return prior;
++            if (depth > 64 || !active.Add(pointer)) return null;
++            try
++            {
++                if (!definitions.TryGetValue(pointer, out var found)) return null;
++                var instruction = found.Instruction;
++                Plan? plan = null;
++                if (instruction is { OpCode: OpCode.Move, Operands: [_, LocalVariable alias] })
++                    plan = Resolve(alias, depth + 1);
++                else if (instruction is { OpCode: OpCode.Move, Operands: [_, Immediate address] }
++                         && method.AppContext.LibCpp2IlContext.GetLiteralByAddress(address.UnsignedValue) is { } literal)
++                    plan = new Plan(instruction, found.Block, new StringLiteral(literal), null);
++                else if (instruction is { OpCode: OpCode.Add, Operands: [_, LocalVariable storage, Immediate offset] }
++                         && storage.Type is StaticFieldStorageTypeAnalysisContext staticStorage)
++                {
++                    var field = staticStorage.OwnerType.Fields.FirstOrDefault(f => f.IsStatic
++                        && (f.Attributes & FieldAttributes.Literal) == 0 && f.BackingData?.FieldOffset == offset.Value
++                        && f.FieldType.FullName == "System.String");
++                    if (field != null)
++                        plan = new Plan(instruction, found.Block, new FieldReference(field, storage, (int)offset.Value), null);
++                }
++                else if (instruction.OpCode == OpCode.Phi)
++                {
++                    var children = new List<Plan>();
++                    for (var index = 1; index < instruction.Operands.Count; index++)
++                    {
++                        if (instruction.Operands[index] is not LocalVariable input || Resolve(input, depth + 1) is not { } child)
++                            return null;
++                        children.Add(child);
++                    }
++                    if (children.Count > 0)
++                        plan = new Plan(instruction, found.Block, null, children.ToArray());
++                }
++                if (plan != null) plans[pointer] = plan;
++                return plan;
++            }
++            finally { active.Remove(pointer); }
++        }
++
++        var emitted = new Dictionary<Plan, LocalVariable>();
++        LocalVariable Emit(Plan plan)
++        {
++            if (emitted.TryGetValue(plan, out var prior)) return prior;
++            var index = method.Locals.Count;
++            var value = new LocalVariable("slotString" + index, new Register(null, "SLOT_STRING_" + index, 0),
++                method.AppContext.SystemTypes.SystemStringType);
++            method.Locals.Add(value);
++            emitted[plan] = value;
++            Instruction load;
++            if (plan.Inputs == null)
++                load = new Instruction(-1, OpCode.Move, value, plan.Value!);
++            else
++            {
++                var operands = new List<IOperand> { value };
++                operands.AddRange(plan.Inputs.Select(Emit));
++                load = new Instruction(-1, OpCode.Phi, operands);
++            }
++            plan.Block.Instructions.Insert(plan.Block.Instructions.IndexOf(plan.Definition) + 1, load);
++            return value;
++        }
++
++        var changed = false;
++        foreach (var instruction in method.ControlFlowGraph.Instructions.ToList())
++        {
++            if (instruction is not { OpCode: OpCode.Move, Operands: [LocalVariable _, MemoryOperand
++                { Base: LocalVariable pointer, Index: null, Scale: 0, Addend: 0 }] }) continue;
++            if (Resolve(pointer) is not { } plan) continue;
++            instruction.SetOperand(1, Emit(plan));
++            changed = true;
++        }
++        return changed;
++    }
++}
 diff --git a/Cpp2IL.Core/Cpp2IlApi.cs b/Cpp2IL.Core/Cpp2IlApi.cs
 index 591c9b8..65419f6 100644
 --- a/Cpp2IL.Core/Cpp2IlApi.cs
@@ -323,7 +449,7 @@ index 0ba9188..c7c55e0 100644
                          // unconditional branch out of the method is a tail call
                          AddCallAt(target);
 diff --git a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
-index d47abce..518bbc1 100644
+index d47abce..b781353 100644
 --- a/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 +++ b/Cpp2IL.Core/Model/Contexts/MethodAnalysisContext.cs
 @@ -70,7 +70,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
@@ -335,15 +461,20 @@ index d47abce..518bbc1 100644
  
      public List<ParameterAnalysisContext> Parameters = [];
  
-@@ -407,6 +407,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+@@ -407,6 +407,12 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
          InterfaceDispatchRecovery.Run(this);
  
          LocalVariables.ResolveTypesAndFields(this);
++        if (StringSlotLoadRecovery.Run(this))
++        {
++            DeadCodeEliminator.Run(this);
++            LocalVariables.ResolveTypesAndFields(this);
++        }
 +        WriteDiagnosticTrace("typed-ssa");
  
          // Needs the MethodInfo* receivers typed, so runs after resolution unlike the class-init guards
          MetadataInitGuardRemover.RunRgctx(this);
-@@ -433,6 +434,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+@@ -433,6 +439,7 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
  
          // Phi removal leaves a copy per merged version, most of which can share one local
          CopyCoalescer.Run(this);
@@ -351,7 +482,7 @@ index d47abce..518bbc1 100644
  
          // Now out of SSA: clean up the per-edge copies that phi removal introduced (a local can have
          // several definitions merging at a join here, so this pass propagates conservatively), then
-@@ -460,6 +462,17 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
+@@ -460,6 +467,17 @@ public class MethodAnalysisContext : HasGenericParameters, IMethodInfoProvider,
          LocalVariables.RemoveUnused(this);
      }
  
